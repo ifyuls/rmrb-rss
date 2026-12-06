@@ -1,0 +1,1294 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>人民日报 - 每日全文订阅</title>
+    <link>https://paper.people.com.cn/</link>
+    <description>基于 Python 自动化高并发抓取的人民日报全版面全正文 RSS</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 05 Dec 2026 03:41:45 +0000</lastBuildDate>
+    <item>
+      <title>[01版：要闻] 新时代贵州“桥”变</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194798.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 新时代贵州“桥”变 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  马跃峰  苏  滨&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　“只有逢山开路、遇水架桥，以一往无前的精神破除一切障碍，扫除一切拦路虎，才能推动事业行稳致远。”&lt;/p&gt;&lt;p&gt;　　——习近平&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　“地无三尺平”的贵州，新时代已是万“桥”飞架——&lt;/p&gt;&lt;p&gt;　　建成1.3万座公路桥，世界前100座高桥，近半在贵州，有形的桥铺就坦途；&lt;/p&gt;&lt;p&gt;　　无中生有，成为“东数西算”国家八大算力枢纽节点之一，无形的“桥”连接八方；&lt;/p&gt;&lt;p&gt;　　沿西部陆海新通道走出去，深度融入长江经济带发展，开放的“桥”不负期许。&lt;/p&gt;&lt;p&gt;　　“永远要有逢山开路、遇河架桥的精神”。&lt;/p&gt;&lt;p&gt;　　12月3日，黄百铁路控制性工程——红水河铁路大桥，红色钢管拱凌空舒展。泵机轰鸣间，高标号混凝土从拱脚直达高空。连续泵送近12小时，跨度570米、高度200米的钢管被一次性注满，大桥加速“长”出承重脊梁。&lt;/p&gt;&lt;p&gt;　　黄百铁路北连贵州黄桶，南达广西百色，续接右江，转平陆运河，打开黔地最便捷出海通道。&lt;/p&gt;&lt;p&gt;　　高桥起，山门开。勠力攻坚，贵州“桥”变。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　精神之桥&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“精神所在，就是力量所在”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　盼桥通，望路平。曾经的贵州，“连峰际天兮，飞鸟不通。”125.8万个山头，全国唯一没有平原支撑的省份，深谷切割、闭塞难行。一代代建设者在绝境中架起希望——&lt;/p&gt;&lt;p&gt;　　秦汉五尺道，明代葛镜桥；红军长征，百姓卸门板，搭浮桥；新中国，江界河大桥首创桁式拱桥型，六广河大桥开创贵州建设大跨连续刚构桥先河。&lt;/p&gt;&lt;p&gt;　　“精神所在，就是力量所在。”&lt;/p&gt;&lt;p&gt;　　绝壁摩云，江风穿谷。地处北盘江流域的花江大峡谷，犹如“地球裂缝”。&lt;/p&gt;&lt;p&gt;　　峡谷之间，双桥对望。&lt;/p&gt;&lt;p&gt;　　一座花江铁索桥，仅71米长，离水面约70米。1935年4月，红军死守铁索桥，掩护主力抢渡北盘江。&lt;/p&gt;&lt;p&gt;　　一座花江峡谷大桥，主跨1420米，距水面625米。2025年9月建成通车，“横竖都是世界第一”。&lt;/p&gt;&lt;p&gt;　　跨越九十载，贵州“桥”变，变的是跨度、高度，不变的是“逢山开路、遇河架桥”的精神。&lt;/p&gt;&lt;p&gt;　　新征程是党和人民的新长征。走好新的长征路，理想信念宗旨是精神之基、力量之源。&lt;/p&gt;&lt;p&gt;　　参与建设100多座桥，贵州交通投资集团总工程师韩洪举，2022年遇上“硬骨头”：花江峡谷大桥所在山区，雾气重、温差大，钢缆备受考验。&lt;/p&gt;&lt;p&gt;　　抓住创新“牛鼻子”，多方携手攻关，3条智慧索股嵌入主缆。湿度超过45%，除湿机自动启动，降低锈蚀风险。&lt;/p&gt;&lt;p&gt;　　“攻克峡谷强风、复杂地质等世界级难题，建造12座世界级高桥，领跑世界山区峡谷桥梁建造技术。”韩洪举信念坚定。&lt;/p&gt;&lt;p&gt;　　走好新的长征路，准确识变、科学应变、主动求变是思想方法和工作方法。&lt;/p&gt;&lt;p&gt;　　川黔交界，赤水河红军大桥巍然挺立。四渡赤水，浮桥不再，新桥卧波，一头连着历史，一头启迪当下。&lt;/p&gt;&lt;p&gt;　　习近平总书记指出，“看清形势、适应趋势，发挥优势、破解瓶颈”。&lt;/p&gt;&lt;p&gt;　　思想的力量，既指引“过河”的任务，又指导解决“桥或船”的问题。&lt;/p&gt;&lt;p&gt;　　四川凉山，理塘河特大桥施工现场，贵州超高强度缆索顺利架设。一根根钢丝，拧成“钢铁脊梁”。&lt;/p&gt;&lt;p&gt;　　“过去产品少、技术弱，拼价格。”贵州钢绳集团技术中心副主任陆萍说，市场在变，创新不停，新产品“上天”伴神舟遨游，“进山”托世界高桥。&lt;/p&gt;&lt;p&gt;　　走好新的长征路，不怕牺牲、敢于斗争、善于斗争，铸就共产党人的精神品格。&lt;/p&gt;&lt;p&gt;　　长征期间，红军进行了600余次战役战斗，攀越40余座高山险峰。&lt;/p&gt;&lt;p&gt;　　新长征路上，要攻下一个个新的“娄山关”“腊子口”。&lt;/p&gt;&lt;p&gt;　　遵义市播州区团结村大发渠党性教育陈列馆，老支书黄大发留下一份入党志愿书：“帮群众当好勤务员，不怕牺牲……”&lt;/p&gt;&lt;p&gt;　　以前的团结村，山高石头多，水比肉金贵。上世纪60年代起，黄大发带领村民，绕大山，穿险崖，修建“过水桥”。奋战30余年，9400米水渠在绝壁蜿蜒。&lt;/p&gt;&lt;p&gt;　　“天渠”之上，又见“天桥”。&lt;/p&gt;&lt;p&gt;　　4年前，黄大发走上大发渠特大桥，含着热泪宣布通车，“苦干，实干，拼命干。日子越过越红火！”&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　民心之桥&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“深深植根人民，始终拥有坚实根基”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　一个村，90余年，默默守护红军桥。&lt;/p&gt;&lt;p&gt;　　1934年12月，红军长征途经黎平县少寨，与村民一道抢修受损木桥。当地订立乡规，世代保护。&lt;/p&gt;&lt;p&gt;　　透过桥，看见为民初心——&lt;/p&gt;&lt;p&gt;　　“深深植根人民，始终拥有坚实根基”，习近平总书记精辟概括中国共产党的六大优秀特质，这是其中之一。&lt;/p&gt;&lt;p&gt;　　峭壁似屏，碧水如练，毕节黔西市新仁苗族乡化屋村宛若画廊。&lt;/p&gt;&lt;p&gt;　　“过去出山，靠‘手扒岩’。”全村贫困发生率曾高达63.6%，村民杨龙靠苦干脱了贫。&lt;/p&gt;&lt;p&gt;　　因山而困，因桥而兴。&lt;/p&gt;&lt;p&gt;　　斜拉桥、提篮拱桥……鸭池河上，新桥高耸，辐射乌江源百里画廊等旅游景区。&lt;/p&gt;&lt;p&gt;　　2021年春节前夕，习近平总书记来到化屋村，深情寄语，“希望乡亲们继续努力奋斗，把乡村产业发展得更好，把乡村建设得更美。”&lt;/p&gt;&lt;p&gt;　　“听了总书记的话，我就想，能不能先干起来！”备受鼓舞的杨龙回村开民宿，今年前11个月赚了近25万元。他的故事被拍进电视剧《乌蒙深处》，取景地成为打卡地。&lt;/p&gt;&lt;p&gt;　　透过桥，看见人民力量——&lt;/p&gt;&lt;p&gt;　　贵阳贯城河“揭盖”复涌，89岁的义务巡河员雷月琴，是见证者也是推动者。&lt;/p&gt;&lt;p&gt;　　曾经，水体污染，臭气外溢，母亲河被盖上厚厚水泥板。龙井桥等文化地标，消失于人们视野。&lt;/p&gt;&lt;p&gt;　　1994年，雷月琴第一次手绘城市河流污染图，交给相关部门，答复是“回家等信”。2004年，提交第二张图，石沉大海。“这辈子，怕再也难见河水变清……”&lt;/p&gt;&lt;p&gt;　　2012年，更翔实的手绘图寄到贵阳市委。很快，有了回音。&lt;/p&gt;&lt;p&gt;　　建地下再生水厂，转变低水平治理……变化，雷月琴看在眼里。2020年6月，她递交入党申请书，2022年7月光荣入党。&lt;/p&gt;&lt;p&gt;　　2024年初，贯城河“揭盖”。桥的复原成了焦点。&lt;/p&gt;&lt;p&gt;　　媒体征集、市民参与、群众评议，老桥再现。&lt;/p&gt;&lt;p&gt;　　北门桥，设老城北门历史图景；玉带桥，钢结构精巧，融汇古今意韵；龙井桥，亭台丝网构造，灯光流转、美轮美奂。&lt;/p&gt;&lt;p&gt;　　透过桥，看见实干实绩——&lt;/p&gt;&lt;p&gt;　　不久前，贵州“村超”第三届国际足球赛举办。榕江县城，榕江一桥，车水马龙。&lt;/p&gt;&lt;p&gt;　　2022年，榕江一桥迟迟建不好。县领导立军令状，攻坚9个月，大桥通车。&lt;/p&gt;&lt;p&gt;　　“桥”修通，“路”怎么走？&lt;/p&gt;&lt;p&gt;　　全民参与“找乐子”，融合创新“塑牌子”，发展经济“富日子”。5次尝试，“村超”成功出圈。&lt;/p&gt;&lt;p&gt;　　赛场内，多耶舞、芦笙舞轮番登场。赛场外，品牛瘪锅，赴长桌宴，情意绵长。乡村产业、民族团结、国际友谊，化作“足球+文旅”鲜活具象。&lt;/p&gt;&lt;p&gt;　　身穿红马甲，党员服务队化身客流引导员、赛事服务生、文旅推介官。今年以来，截至12月4日，全县接待游客1050.89万人次，同比增长11.78%；今年上半年，村集体经济收入达8361.05万元，同比增长69.09%。&lt;/p&gt;&lt;p&gt;　　贵州“村字号”，成为观察中国式现代化的新窗口、本地群众增强文化自信的试验场。&lt;/p&gt;&lt;p&gt;　　“连心的桥，靠共产党员来夯实。”黔东南苗族侗族自治州副州长、榕江县委书记徐勃感慨。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　发展之桥&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“坚持以高质量发展统揽全局”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　行至六盘水市，贵州初好农业科技开发有限公司院内，满载刺梨饮品的挂车即将出发。只需1天，可达河南郑州云仓。&lt;/p&gt;&lt;p&gt;　　“从贵州县城到上海、北京，过去要一周，现在只需一两天。”总经理刘晟笑言，仅云仓一项，年新增营收5000多万元。&lt;/p&gt;&lt;p&gt;　　新时代，桥起群山，不沿海、不沿江、不沿边的贵州，物流之“桥”打通发展堵点。&lt;/p&gt;&lt;p&gt;　　“十五五”规划纲要部署12项主要战略任务，“建设现代化产业体系  巩固壮大实体经济根基”居首。构建现代化基础设施体系，是题中之义。&lt;/p&gt;&lt;p&gt;　　“物流网从有到优，算力网、新型电网从通到畅。”贵州省社会科学院院长黄勇说，“建设‘六张网’，硬投资强筋骨，软建设通气血。”&lt;/p&gt;&lt;p&gt;　　算力规模达181百亿亿次/秒，投用全球首条400G算力通道……“数字之桥”通达“云端”。&lt;/p&gt;&lt;p&gt;　　青海—贵州特高压直流输电通道加速落地，湘黔、渝黔联网工程正在实施……“电力之桥”承载产业。&lt;/p&gt;&lt;p&gt;　　贵安新区，中科富创（贵州）智能技术有限公司智能大屏上，数据实时更新。1000多公里外，山西长治潞铁现代智慧物流产业园，运煤专列定位，无人装卸开启。公司副总经理刘磊说：“用人工智能管理园区，效率提升，产能翻番。”&lt;/p&gt;&lt;p&gt;　　党的十八大以来，习近平总书记三赴贵州，殷切寄望数字经济发展。&lt;/p&gt;&lt;p&gt;　　抢抓发展机遇，做强做优“数智贵州”，融入全国统一大市场。“十五五”时期，贵州以智算为重点发展算力产业，以建设高质量数据集为重点发展数据产业，以行业大模型为重点发展人工智能产业。&lt;/p&gt;&lt;p&gt;　　推动旅游产业化，打造世界级旅游目的地，桥旅融合成为特色牌。&lt;/p&gt;&lt;p&gt;　　花江峡谷大桥，桥旅同步设计、建设。通行一年，过车80多万辆次。服务区年接待游客超330万人次，营收过亿元。&lt;/p&gt;&lt;p&gt;　　下桥，进贞丰县小花江村。民宿小院，抬头见桥。经营者林国权看准商机，短短2年，9间房扩至36间。村民相继开出25家民宿、11家农家乐，昔日闭塞山村，变成“黄金宝地”。&lt;/p&gt;&lt;p&gt;　　“开放也是重要的营商环境”“积极对接粤港澳大湾区、成渝地区双城经济圈建设”。&lt;/p&gt;&lt;p&gt;　　思想引领，大道如砥。&lt;/p&gt;&lt;p&gt;　　“遵义基地生产，重庆分公司接单，深圳总部研发。”遵义巴斯巴科技发展有限公司总经理屈水平说，深耕新能源车高压连接系统，获300多项专利，公司成长为国家级高新技术企业。&lt;/p&gt;&lt;p&gt;　　建设对接成渝地区双城经济圈、粤港澳大湾区“桥头堡”，以“总部+基地”“研发+制造”等新模式，致力破除地方保护、“内卷式”竞争。&lt;/p&gt;&lt;p&gt;　　今年前三季度，贵州引进成渝地区双城经济圈重大项目38个，总投资115.5亿元；引进粤港澳大湾区重大项目47个，总投资237.3亿元。&lt;/p&gt;&lt;p&gt;　　有形之桥，冲破山锁；无形之桥，融通山海。&lt;/p&gt;&lt;p&gt;　　“要弘扬长征精神和遵义会议精神，以昂扬斗志走好新时代的长征路。”&lt;/p&gt;&lt;p&gt;　　“坚持以高质量发展统揽全局”“在中国式现代化进程中展现贵州新风采”，习近平总书记的殷殷嘱托催人奋进。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  马跃峰  苏  滨&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194798&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194798.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194798.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 新时代贵州“桥”变 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194798.html#[01版：要闻] 新时代贵州“桥”变</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 兜住最困难的群众  接住最急迫的需求（“十五五”开好局起好步）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194799.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 兜住最困难的群众  接住最急迫的需求（“十五五”开好局起好步） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  吴储岐&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　前阵子，社会救助协理员帮老刘办理了提高补助水平的申请。老刘是内蒙古通辽市辽河镇的村民，几个月前，他把地流转给别人种，家里人均收入比刚领低保时少了。目前，镇民政办已完成审批。&lt;/p&gt;&lt;p&gt;　　老刘和儿子一起生活，以前主要靠种地过日子。今年春节后，一场大病打乱了这个家的生活节奏：老刘确诊肺癌。手术后，收入少了，治病又要花钱，儿子还在备战高考。一头是自己的病，一头是孩子的学业，日子一下子吃紧。社会救助协理员走访时，发现了他家的难处。工作人员随即上门，核实情况、帮忙申请低保。低保审批通过后，父子俩领上了低保金，还获得5184元临时救助，生活有了托底。&lt;/p&gt;&lt;p&gt;　　治病、生活、求学，几重压力叠加；低保、临时救助、医疗救助、教育救助，几项政策合力保障。&lt;/p&gt;&lt;p&gt;　　习近平总书记强调：“对困难群众，我们要格外关注、格外关爱、格外关心，帮助他们排忧解难。”社会救助事关困难群众基本生活和衣食冷暖，是保障基本民生、促进社会公平、维护社会稳定的兜底性、基础性制度安排。&lt;/p&gt;&lt;p&gt;　　7月1日起，《中华人民共和国社会救助法》正式施行，为基本民生保障提供更加坚实的法治支撑。近年来，我国加快健全分层分类社会救助体系，拓展救助范围，完善主动发现机制，发展服务类社会救助，一张兜底保障网越织越密。&lt;/p&gt;&lt;p&gt;　　开局之年，各地进一步完善政策、优化服务。&lt;/p&gt;&lt;p&gt;　　——识别更细，让救助精准起来。&lt;/p&gt;&lt;p&gt;　　广西贺州市八步区铺门镇笛口村，小罗一家住在一座老旧砖房里。爷爷奶奶体弱多病，父亲在广东务工，母亲在当地加工厂打零工，姐姐上大学，妹妹读小学。小罗是重度残疾人，也凭着努力考上了大学。&lt;/p&gt;&lt;p&gt;　　一次数据比对中，当地民政工作人员注意到了小罗的信息。随后，工作人员入户了解他的残疾等级、劳动能力、升学情况，又逐项核实全家人口、就业、收入、支出等情况。按照有关政策，小罗一家被认定为最低生活保障边缘家庭，小罗本人参照“单人户”纳入最低生活保障范围。&lt;/p&gt;&lt;p&gt;　　认定困难群众，不能只看家庭总收入。家有重病、重度残疾成员，刚性支出往往更重；有的家庭收入略高于低保标准，也可能因医疗、教育等支出承压。现实生活中，困难的成因和程度各有不同。把不同困难情形识别得更细，相应的救助政策衔接才能更加及时。&lt;/p&gt;&lt;p&gt;　　近年来，各地完善低保对象、特困人员、低保边缘家庭、刚性支出困难家庭等认定办法，健全低保渐退、就业成本扣减、“单人户”纳入低保等政策措施，推动专项救助向更多困难群众延伸。&lt;/p&gt;&lt;p&gt;　　——向前一步，让服务及时跟上。&lt;/p&gt;&lt;p&gt;　　福建南平市松溪县花桥乡社会事务办工作人员进村入户开展社会救助政策宣传摸排时，得知车上村村民魏某身患重病，需要长期治疗。魏某夫妇年事已高、劳动能力较弱，家中主要靠儿子务农维持生活。持续的医疗支出，让原本不宽裕的家庭愈发吃力。&lt;/p&gt;&lt;p&gt;　　工作人员和村干部掌握情况后，主动上门核实家庭情况，启动救助绿色通道，全程协助办理。随后，魏某一家被纳入农村最低生活保障范围，每月领取806元低保金。&lt;/p&gt;&lt;p&gt;　　从进村入户摸排发现困难，到上门帮办落实保障，救助的脚步往前走了一步。救助关口前移，才能更早发现那些尚未开口的求助。&lt;/p&gt;&lt;p&gt;　　如今，全国低收入人口动态监测信息平台已经建成，依托家庭经济状况核对、监测预警等，加强信息共享和数据比对；乡镇、街道全面建立“一门受理、协同办理”机制，部省市县四级社会救助服务热线达3700多条。&lt;/p&gt;&lt;p&gt;　　——多帮一程，让日子安稳下来。&lt;/p&gt;&lt;p&gt;　　今年以来，山东威海经济技术开发区西苑街道祥台社区居民闫女士一家接连遭遇变故。幼子确诊罕见疾病，需要长期康复治疗。此后不久，一家人在返乡途中遭遇交通事故，丈夫腰部重伤，无法再从事长途货运，家庭主要收入来源中断。医疗、生活、照料的压力一下子压了过来。&lt;/p&gt;&lt;p&gt;　　大数据比对监测到这个家庭医疗支出骤增，系统发出预警。街道工作人员随即上门核实情况、协助申报，闫女士一家被纳入低保保障范围。&lt;/p&gt;&lt;p&gt;　　基本生活有了保障，帮扶又往前走了一程。孩子康复费用较高，工作人员帮助申请1.5万元慈善救助金；了解到孩子上下学接送不便，又链接社会资源，提供每日免费接送服务。&lt;/p&gt;&lt;p&gt;　　低保金、慈善救助、接送服务，对应着这个家庭眼下的难事。&lt;/p&gt;&lt;p&gt;　　困难群众的需求往往相互交织。除了基本生活保障，有的人还需要照护，有的人需要康复、出行等服务，有的家庭需要慈善力量再帮一把。&lt;/p&gt;&lt;p&gt;　　近年来，各地开展服务类社会救助试点，探索建立服务需求评估指标体系、编制服务类社会救助供给清单，推动社会救助向“物质+服务”综合救助拓展。政府救助与慈善帮扶衔接机制不断完善，“救急难”信息对接服务系统加快建设，更多社会力量参与困难群众帮扶。&lt;/p&gt;&lt;p&gt;　　“‘十五五’时期，我们将以贯彻实施社会救助法为契机，进一步健全分层分类的社会救助体系，完善低收入人口动态监测和常态化救助帮扶机制，积极发展服务类社会救助，推动各项救助政策更加精准、可及。”民政部社会救助司相关负责同志表示。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  吴储岐&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194799&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194799.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194799.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 兜住最困难的群众  接住最急迫的需求（“十五五”开好局起好步） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194799.html#[01版：要闻] 兜住最困难的群众  接住最急迫的需求（“十五五”开好局起好步）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 纪念杨汝岱同志诞辰100周年座谈会在京举行</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194800.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 纪念杨汝岱同志诞辰100周年座谈会在京举行 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 王沪宁出席 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月4日电  纪念杨汝岱同志诞辰100周年座谈会4日在京举行。中共中央政治局常委、全国政协主席王沪宁出席座谈会，并在会前会见了杨汝岱同志亲属。&lt;/p&gt;&lt;p&gt;　　杨汝岱同志是我国农业和经济建设战线的杰出领导人，中国共产党第十三届中央政治局委员，中国人民政治协商会议第八届、九届全国委员会副主席，中共四川省委原书记。&lt;/p&gt;&lt;p&gt;　　全国政协副主席胡春华在座谈会上缅怀了杨汝岱同志的光辉一生，强调要学习他信念坚定、对党忠诚的政治品格，实事求是、开拓创新的科学精神，心系基层、情系人民的赤子情怀，发扬民主、团结共事的优良作风，深刻领悟“两个确立”的决定性意义，做到“两个维护”，为推进强国建设、民族复兴伟业而团结奋斗。&lt;/p&gt;&lt;p&gt;　　全国政协副主席兼秘书长王东峰主持座谈会。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 王沪宁出席 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194800&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194800.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194800.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 纪念杨汝岱同志诞辰100周年座谈会在京举行 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194800.html#[01版：要闻] 纪念杨汝岱同志诞辰100周年座谈会在京举行</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] “让每一分钱都花在治病救人上”（贯彻五中全会精神一线见闻）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194801.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 北京数智赋能医保基金管理突出问题整治—— &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; “让每一分钱都花在治病救人上”（贯彻五中全会精神一线见闻） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  王昊男&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　同一盒药，竟能被卖两次？不久前，“北京医保基金事后监管平台”发现丰台区某药店一条异常线索。随即，联合调查启动。&lt;/p&gt;&lt;p&gt;　　不到一天，情况摸清：药店负责人的亲属利用医保资格在医疗机构开药后，将药品放至自家药店。&lt;/p&gt;&lt;p&gt;　　丰台区医保局副局长林映辰说，这类藏在“人情圈子”里的现象，现场巡查很难识别，“市里通过数据分析下达疑点线索，让基层监管精准有效。”&lt;/p&gt;&lt;p&gt;　　党的二十届五中全会《决定》提出：“常态化整治群众身边不正之风和腐败问题，围绕就业、养老、社保、住房、教育、医疗、‘三农’等领域问题深化治理”。针对医保基金管理领域问题，北京建立纪委、财政、医保“三方联合调度”机制，以数智赋能深化整治。&lt;/p&gt;&lt;p&gt;　　打开“北京医保基金事后监管平台”，国家智能监管本地化模块、执法子系统、“三医”场景分析系统、反欺诈专区……4个子系统、9个功能模块，涵盖医保领域16个业务应用场景。&lt;/p&gt;&lt;p&gt;　　“平台配置了51个风控模型，通过对多部门的数据分析，能准确识别组团就医、超量开药、重复开药等隐蔽风险。”北京市医保局副局长马峥介绍。&lt;/p&gt;&lt;p&gt;　　“以药品为例，依托药品追溯码，每盒药从出厂、配送到销售，都有迹可查。”北京市药监局药械流通处处长温灵犀说，“药走到哪里，数据和监管就跟到哪里。”&lt;/p&gt;&lt;p&gt;　　数智赋能，一条码绘成一张网。流通环节，“码预警”系统自动比对药品出入库数据，“疑码不入、无入不出、重码不付”；销售环节，售药必扫码，同一盒药第二次出现，系统立刻“亮灯”；“三医”场景分析，医疗、医保、医药协同：同一个人高频超量开具重点监控药品，同一家机构集中开药，系统自动提醒异常信息。&lt;/p&gt;&lt;p&gt;　　事后查得准，事前更要防得牢。北京的做法是：既盯药，也盯人。&lt;/p&gt;&lt;p&gt;　　系统如何盯？医生演示，若给成人开小儿止咳药，点击提交，电脑立刻提醒该药品为儿童专用。&lt;/p&gt;&lt;p&gt;　　北京市医保中心副主任玄律介绍，北京坚持关口前移，建设“医保基金事前提醒系统”，该系统可对接北京市智能审核规则库的75类规则，44.4万条知识点。“医生开的每一项检查、每一盒药，都会在规则里过一遍。”&lt;/p&gt;&lt;p&gt;　　在朝阳区麦子店社区卫生服务中心，社工李海艳熟练打开“京通”小程序，进入健康服务板块、点击“个人信息展示”、出示动态口令。简单几步操作，就帮一位老年患者开到了降压药。&lt;/p&gt;&lt;p&gt;　　监管越来越严，代开药为何反而更便捷？&lt;/p&gt;&lt;p&gt;　　“以前代开药，限定直系亲属等特定关系人。我们正探索扩大代开药人员范围，通过打通数据、实名认证等方式，既加强监管，也方便有需要的群众就医购药。”北京市卫生健康委医政处处长李晓北介绍，这项改革正在西城区和朝阳区试点，成熟后将推广至全市。&lt;/p&gt;&lt;p&gt;　　医保基金是群众的“救命钱”。北京市纪委监委第二监督检查室副主任蔡海霞说：“深入学习贯彻党的二十届五中全会精神，我们将进一步推动完善智能监管体系，让每一分钱都花在治病救人上。” &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  王昊男&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 北京数智赋能医保基金管理突出问题整治—— &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194801&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194801.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194801.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; “让每一分钱都花在治病救人上”（贯彻五中全会精神一线见闻） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194801.html#[01版：要闻] “让每一分钱都花在治病救人上”（贯彻五中全会精神一线见闻）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 西藏因地制宜集聚发展势能</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194802.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 西藏因地制宜集聚发展势能 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  卞民德&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　平均海拔5200米的西藏安多县，地处藏北电力通道最末端，往年这个时节，供暖与生活用电极为吃紧。&lt;/p&gt;&lt;p&gt;　　难题即将迎刃而解。西藏开投安多土硕100兆瓦光热+800兆瓦光伏一体化项目，已进入冲刺阶段。投产后，光热电站白天储热、夜晚发电，可满足安多县及周边约5万户家庭的用电需求。&lt;/p&gt;&lt;p&gt;　　光热转换，照见西藏高质量发展的生动实践。&lt;/p&gt;&lt;p&gt;　　作为国家重要生态安全屏障，西藏生态保护红线面积60.78万平方公里，占全区国土面积的50.54%。近年来，西藏主要经济指标增速居全国前列，但产业受限、底子薄弱等问题依然存在。&lt;/p&gt;&lt;p&gt;　　2025年8月，习近平总书记在听取西藏自治区党委和政府工作汇报时指明方向：“西藏发展有自身特点，要从实际出发推动高质量发展。”&lt;/p&gt;&lt;p&gt;　　一株班公柳，见证特色优势化为发展优势。&lt;/p&gt;&lt;p&gt;　　阿里地区日土县班公湖畔，班公柳已生息数千年。它耐高寒、耐干旱、成活率高，尤其适合高原绿化。&lt;/p&gt;&lt;p&gt;　　原本少林缺绿的日土县，近年来一手抓科技支撑、一手抓产销体系，稳步培育起班公柳种植产业。&lt;/p&gt;&lt;p&gt;　　“销售收入从4年前的839万元增长到今年的1217万元，市场拓展到自治区外高原地区，既富民增收，又促经济增长。”日土县委书记达瓦次仁说。&lt;/p&gt;&lt;p&gt;　　日喀则市的青稞、岗巴羊，山南市的矮化苹果、葡萄酒，昌都市的荞麦、红皮土豆……特色产品跨越高山，走向更广阔的市场，加快成长为骨血丰满的大产业。&lt;/p&gt;&lt;p&gt;　　锚定特色优势，未来5年，西藏着力优化全产业链布局，做好“粮头食尾”“畜头肉尾”“农头工尾”文章，推动特色农牧业向现代化转型、向优发展。&lt;/p&gt;&lt;p&gt;　　一台风机，转出资源利用新图景。&lt;/p&gt;&lt;p&gt;　　11月24日，华电西藏琼结风电基地一期15万千瓦风电项目首批机组并网发电。这是西藏在建装机规模最大的风电基地项目，项目全面投产后，预计年发电量达3.94亿千瓦时。&lt;/p&gt;&lt;p&gt;　　项目所在地山南市琼结县，地处喜马拉雅山区风能资源富集区，场区平均风速超过8米/秒。&lt;/p&gt;&lt;p&gt;　　华电新能源集团股份有限公司西藏分公司党委书记、执行董事蒋理介绍，在冬季水电枯水期和晚间光伏发电无出力时，该项目可发挥补位作用，缓解电力供应“丰余枯缺”矛盾。&lt;/p&gt;&lt;p&gt;　　西藏地域辽阔，水风光热资源丰沛。群山间、河谷中，风轮旋转，激流奔涌，光伏板整齐排列，清洁能源惠及千家万户、赋能绿色发展。截至“十四五”末，西藏清洁能源装机突破1180万千瓦、占比超96%。&lt;/p&gt;&lt;p&gt;　　为把资源优势转化为经济优势，“十五五”时期，西藏坚持水风光热互补、源网荷储一体协同，加快构建清洁低碳、安全高效的新型能源体系，奋力建设国家清洁能源基地。&lt;/p&gt;&lt;p&gt;　　跳起摸高干事业，满弓紧弦启新程。&lt;/p&gt;&lt;p&gt;　　推动藏医药、天然饮用水、林下资源等开发利用，促进文旅产业融合发展，加快发展氢氧产业、绿色建工建材和高原装备制造业……刚闭幕的西藏自治区第十一次党代会明确，坚定不移走符合西藏实际的高质量发展之路。&lt;/p&gt;&lt;p&gt;　　因地制宜，整合资源力量，集聚发展势能，雪域高原正稳步走向富裕、走向繁荣。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  卞民德&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194802&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194802.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194802.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 西藏因地制宜集聚发展势能 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194802.html#[01版：要闻] 西藏因地制宜集聚发展势能</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 图片报道</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194803.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 图片报道 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/504b2339-00bd-44f2-8238-d567510938b3.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p&gt; 　　内蒙古扎兰屯市公安局组织民警、生态义警队员，联合团市委志愿服务队伍，深入辖区村屯开展志愿服务活动。通过帮助群众收储秋粮、森林巡护、法治宣传等方式，助力解决群众急难愁盼问题，夯实林区社会治安和生态安全防线。图为12月4日，扎兰屯市卧牛河镇大坝村村民家院内，民警及志愿者在帮助农户收储玉米。&lt;/p&gt;&lt;p&gt;　　韩颖群摄（人民视觉） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194803&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194803.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194803.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 图片报道 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194803.html#[01版：要闻] 图片报道</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 9.9万亿元让创新有保险（经济新方位）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194804.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 前三季度科技活动获保险保障金额同比增63.9% &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 9.9万亿元让创新有保险（经济新方位） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  屈信明&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　近年来，新产业、新业态不断走进人们的生活。从经营主体敢创新、有底气，到消费者愿使用、有保障，科技保险更好护航科技创新全链条，激发创新活力。今年前三季度，科技保险为科技活动提供风险保障9.9万亿元，同比增长63.9%。&lt;/p&gt;&lt;p&gt;　　《中共中央国务院关于发展新质生产力的意见》提出，“加大金融创新产品供给”“发展覆盖科技创新全链条的保险产品”。今年以来，科技活动获得哪些新保障？如何更好为科技创新织密织牢保障网？记者进行了采访。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　锚定重点领域，加强全周期风险保障&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　科技创新环节多、链条长，加强科技型企业全生命周期金融服务，满足创新活动各环节的风险保障需求，才能更好呵护“种子”萌芽生长。&lt;/p&gt;&lt;p&gt;　　“公司创新开展的超百通道侵入式脑机接口系统临床试验，需通过手术将电极植入大脑皮层。侵入式技术可能有手术创伤、免疫排斥等风险，企业要为临床试验受试者提供风险保障。”北京智冉医疗科技有限公司相关负责人说。&lt;/p&gt;&lt;p&gt;　　一张临床试验责任保险保单，成为推进临床试验的“通行证”。中国人寿集团旗下财险公司生物医药领域专业核保团队评估该款器械特征、对比研判承保风险，定制脑机接口临床试验的风险保障方案，提高了对受试者的保障水平。&lt;/p&gt;&lt;p&gt;　　“样品变成品”来之不易，“成品变商品”同样离不开保险助力。&lt;/p&gt;&lt;p&gt;　　上海一家半导体公司实现高端集成电路离子注入机全栈自研与规模化量产。“设备‘造出来’不等于‘用起来’。”该公司负责人直言自主创新痛点。&lt;/p&gt;&lt;p&gt;　　“离子注入机是芯片制造的一项关键装备，单台设备完成一轮验证需要近3个月，任何微小偏差都可能导致晶圆报废。”该公司负责人说，下游企业担心做“吃螃蟹的人”风险高，这也是“首台（套）”设备在推广过程中常常面临的困境。&lt;/p&gt;&lt;p&gt;　　“首台（套）”保险是对症良方。通俗地讲，就是一款创新设备在“试用”过程中出了问题或造成损失，保险公司能对用户进行赔付。据了解，首台（套）、首批次保险机制为重大技术装备、重点新材料提供超万亿元风险保障。今年，首台（套）保险相关补偿政策进一步完善，支持方式灵活，申报流程优化。&lt;/p&gt;&lt;p&gt;　　今年年初，四部门印发《关于加快推动科技保险高质量发展  有力支撑高水平科技自立自强的若干意见》（以下简称《意见》），提出“建立涵盖科技创新全链条、全周期的保险产品和服务体系，加大对国家重大科技任务和科技型中小企业的支持力度，拓展对科技创新重点领域和关键环节的保险保障范围”。&lt;/p&gt;&lt;p&gt;　　锚定重点领域，更好满足全链条保障需求，各地各保险机构持续发力。今年前9月，中国人寿财险开发科技保险50余款。平安产险积极开发研发中断等保险，截至今年9月，提供风险保障同比增长75%。&lt;/p&gt;&lt;p&gt;　　各地因地制宜创新特色产品服务。今年6月，安徽金融监管局会同相关部门推动量子科技共保体正式运行。浙江金融监管局指导保险机构推出具身智能机器人综合保险等产品，今年上半年，辖内机构为科技活动提供保险保障同比增长97％。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　保险价值延展，经营主体拥有更多获得感&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　从科技保险市场情况看，新供给激发新需求，针对性强、供需适配的科技保险受到市场欢迎，经营主体投保意愿提升，保费规模和风险保障金额增长亦在情理之中。&lt;/p&gt;&lt;p&gt;　　保单增信为中小企业融资增添“敲门砖”。“‘研发保+研发贷’支持研发项目高效推进。”西安空天数智科技股份有限公司相关负责人说。&lt;/p&gt;&lt;p&gt;　　据介绍，研发费用损失险为企业因人才流失、设备故障等导致的研发失败提供补偿；同时，银行依据保险覆盖率动态核定授信额度，精准匹配轻资产科创企业资金需求。有了保险增信，该企业申请信用贷款流程简化、效率提高。&lt;/p&gt;&lt;p&gt;　　优化风险减量服务也是提升保险价值的重要抓手。“企业研发过程中，保险公司根据相关经验给予风险规避建议，定期监测项目进展，一旦出现不可抗力导致研发停滞，就快速启动理赔程序，最大限度减少企业损失和银行风险。”平安产险党委委员、副总经理徐华说，嵌入企业研发流程的陪伴式服务受到市场欢迎。&lt;/p&gt;&lt;p&gt;　　随着营商环境持续优化，经营主体合规经营、管理风险的意识也在提升。&lt;/p&gt;&lt;p&gt;　　近日，人保财险在江苏无锡等地为6家企业签发商标侵权责任保险，对企业因疏忽或过失侵犯第三方注册商标专用权依法应承担的经济赔偿责任、法律费用等提供风险保障。一家投保企业负责人表示，有专属保险兜底，品牌发展更踏实。&lt;/p&gt;&lt;p&gt;　　“科技保险要从保资产延伸至保过程，从保结果延伸至保探索，从‘经济补偿’延伸至‘风险减量’和‘赋能增信’。”金融监管总局相关负责人说。&lt;/p&gt;&lt;p&gt;　　业内人士认为，在现行科研经费管理制度下，保险费用缺少列支科目。科研机构、高校及一些重点实验室即便有风险保障需求，也难以投保。如果在科研经费管理制度中明确科技保险费用列支渠道和标准，专项风险保障服务将更好落地。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　在精准风险定价、有效分散风险上下更大功夫&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　加快高水平科技自立自强、引领发展新质生产力是“十五五”时期重点任务。更好适应培育新质生产力需求，提升科技保险供给水平的重要性愈加凸显。业内人士表示，要提升科技保险创新能力和服务水平，重点是在精准风险定价、有效分散风险上下更大功夫。&lt;/p&gt;&lt;p&gt;　　“对保险业来说，懂行业才能懂风险。”中国社科院保险与经济发展研究中心副主任王向楠说。&lt;/p&gt;&lt;p&gt;　　一方面，不少保险机构加大人才培养及科技应用力度。中国人寿财险已设立60多个科技保险支公司及专营团队，同时优化容错考核举措，让一线业务人员在科技保险领域敢闯敢为。平安产险研发推出科技成果价值评估模型相关系统，致力于对研发项目风险进行精准评估。&lt;/p&gt;&lt;p&gt;　　另一方面，加强跨行业协同和数据共享，为科技保险创新营造更好环境。《意见》明确提出，支持重点区域利用现有科技金融服务平台，对接和整合各方数据资源，在科技保险数据要素归集、规范和共享方面先行先试。&lt;/p&gt;&lt;p&gt;　　“与传统财险业务相比，量子科技、脑机接口、具身智能等前沿领域风险特征差异较大，单一保险机构积累的数据不足以支撑精准定价。”一家保险机构相关负责人说，期待加快搭建完善行业级科技风险数据集成和公共服务共享平台，“行业数据、保险数据双向赋能，提升行业整体风险管理能力，形成数据互通、良性循环的发展生态。”&lt;/p&gt;&lt;p&gt;　　业内人士表示，科技创新活动不确定性强，科技保险经营压力也相对较大。从实践看，通过共保、再保险等形式分散承保风险、提升承保能力是有效举措。近年来，北京商业航天保险共保体、重庆低空经济共保体等有针对性地为相关行业强化保险保障。&lt;/p&gt;&lt;p&gt;　　“共保体这种‘抱团保’的机制有利于分散风险，深层逻辑是在行业层面建立一种‘集体学习’的通道，通过首席承保人模式和多机构参与，让风险数据在机构间流动，让定价能力在实战中积累。”中国人寿财险科技保险部总经理谢静说。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  屈信明&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 前三季度科技活动获保险保障金额同比增63.9% &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194804&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194804.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194804.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 9.9万亿元让创新有保险（经济新方位） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194804.html#[02版：要闻] 9.9万亿元让创新有保险（经济新方位）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 自贸港持续释放开放效益（活力中国调研行）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194805.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 新药获批提速、水产良种热销、通关效率提升…… &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 自贸港持续释放开放效益（活力中国调研行） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  曹文轩  钱一彬  董泽扬&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　一款海外创新药，从引进国内到注册获批要多久？答案通常是3至5年。&lt;/p&gt;&lt;p&gt;　　海南海口国家高新区药谷工业园区里的先声药业，却给出令人惊喜的回答：1年5个月。&lt;/p&gt;&lt;p&gt;　　走进这家药企，展台上一只巴掌大的西林瓶引人注目，它的名字叫科赛拉。这瓶小小的抗癌新药，为国内小细胞肺癌患者“穿”上化疗前的“防弹衣”，也串起了一段从“漂洋过海”到“海口制造”，再到“反向出海”的旅程。&lt;/p&gt;&lt;p&gt;　　“依托博鳌乐城国际医疗旅游先行区的‘特许医疗’政策，科赛拉的国内外获批时间差大幅缩短。”先声药业集团总裁周云曙介绍，今年上半年，先声药业与科赛拉原研企业达成协议，“海口造”科赛拉预计2027年向欧美市场供货。&lt;/p&gt;&lt;p&gt;　　在海南自贸港，各方立足比较优势，深挖资源要素价值，正持续激发出海新动能。&lt;/p&gt;&lt;p&gt;　　位于澄迈县的海南生态软件园游戏出海众创空间里，一块电子大屏上数据跳动。峰值时，来自多国的近6万名玩家同时在线。目前，当地累计聚集游戏企业2000余家。&lt;/p&gt;&lt;p&gt;　　一座县城，为什么瞄准游戏出海？&lt;/p&gt;&lt;p&gt;　　“游戏版号初审省内就能办结，依托跨境数据试点和国际海缆，可合规连通海外、保障低时延，还有出海公共服务平台配套、相关税收优惠等。”海南出海信息科技有限公司公共事务总监贺盟蒙介绍。&lt;/p&gt;&lt;p&gt;　　“服务器、美术外包、办公场地，平台全都安排好，上下楼就是上下游，初创团队拓展海外市场可以轻装上阵。”公司总经理刘天元说。&lt;/p&gt;&lt;p&gt;　　如今，越来越多中小企业选择从海南自贸港出发，触达更多海外用户。海南游戏出海公共服务平台旗下的海外游玩平台已累计部署出海游戏336款，海外注册用户超4300万，玩家来自192个国家和地区。&lt;/p&gt;&lt;p&gt;　　新兴产业发芽，传统产业开花。距生态软件园数十公里的临高县，海南宝路水产科技有限公司是另一番景象。&lt;/p&gt;&lt;p&gt;　　技术人员正忙着将米粒大小的电子芯片植入麻醉后的罗非鱼腹腔，为它们建立“身份档案”。20余年来，这家企业累计完成22代系统选育、建成3300个家系，如今鱼苗年产量约10亿尾。&lt;/p&gt;&lt;p&gt;　　“封关后，出口通关时间大幅缩短，鱼苗存活率上去了。”公司总裁赵章定介绍，今年他们向东南亚、非洲、中东等地出口约2000万尾鱼苗，订单排到了2027年底，越南基地也已落地。公司将继续扩产，冲刺20亿尾产能。&lt;/p&gt;&lt;p&gt;　　一尾鱼的远游，映照产业开放的纵深。今年前三季度，海南货物进出口2854.37亿元、同比增长49.8%，其中出口1380.5亿元、增长112.4%。&lt;/p&gt;&lt;p&gt;　　开放的步伐，离不开通道互联互通。海南加快软硬件能力建设，织密跨境流通网络，畅通内外循环。&lt;/p&gt;&lt;p&gt;　　10月22日，近400米长、载箱量约1.9万标箱的“中海大西洋”轮在多艘拖轮簇拥下，缓缓驶入洋浦国际集装箱码头5号泊位。船身贴近岸线，开港以来的靠泊纪录被刷新了。&lt;/p&gt;&lt;p&gt;　　截至目前，“中国洋浦港”船籍港登记在册船舶达113艘，总运力逾966.15万载重吨，规模居全国自贸试验区（自贸港）前列。洋浦港已开通航线69条，其中内贸30条、外贸39条，涵盖东南亚、中东等地。&lt;/p&gt;&lt;p&gt;　　“航线和通道不断延伸，枢纽辐射范围持续扩大，洋浦服务于西部陆海新通道和高质量共建‘一带一路’的枢纽作用更加凸显。”国家发展改革委国际合作中心对外联络处处长鲍淑君说。&lt;/p&gt;&lt;p&gt;　　从洋浦港向南，三亚凤凰国际机场口岸出入境大厅人来人往。“这里的通关效率很高。”捷克旅客切内克·杜菲克点赞。&lt;/p&gt;&lt;p&gt;　　凤凰边检站执勤一队副队长周佳男介绍，查验大厅设置智能填卡台和志愿服务队，口岸还推行入境卡网上填报、团队签证线上申办及查验辅助软件，单人通关时间缩短至30秒，单架航班查验时间压缩约30分钟。&lt;/p&gt;&lt;p&gt;　　从一盒新药、一尾鱼苗，到一艘巨轮、一趟航班，海南依托自贸港开放优势，以制度破题、以产业筑基、以通道聚势，持续拓展开放的广度与深度。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  曹文轩  钱一彬  董泽扬&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 新药获批提速、水产良种热销、通关效率提升…… &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194805&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194805.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194805.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 自贸港持续释放开放效益（活力中国调研行） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194805.html#[02版：要闻] 自贸港持续释放开放效益（活力中国调研行）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 牙膏有了强制性国家标准（信息服务台）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194806.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 种类繁多、功效不一，消费者容易挑花眼 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 牙膏有了强制性国家标准（信息服务台） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  申少铁&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　防蛀、抗敏、美白、护龈、抗牙石……如今牙膏种类繁多，声称的功效各不相同，不少消费者容易挑花眼。&lt;/p&gt;&lt;p&gt;　　我国是世界上最大的牙膏生产和消费国。据中国口腔清洁护理用品工业协会统计，我国牙膏市场规模已经突破500亿元，牙膏生产企业316家，较去年底增长2.3%。我国牙膏产品在海外需求旺盛，今年前三季度，牙膏出口量同比增长11.4%，出口额同比增长17.3%。但牙膏行业长期缺乏强制性通用安全标准。&lt;/p&gt;&lt;p&gt;　　12月4日，国家药监局组织起草的首个牙膏强制性国家标准《牙膏  安全通用技术要求》发布。此外，《牙膏分类目录》也将于明年5月1日起正式施行。&lt;/p&gt;&lt;p&gt;　　技术要求管的是牙膏的安全底线，对牙膏的感官、理化指标、微生物限量、有害物质限量等技术指标都提出了明确要求。针对儿童牙膏，技术要求特别提出其外观形态不应与食品、药品相混淆，须标注单次使用限量及“不能食用”“谨防吞咽”等警示，禁止标注或宣称“可食用”。&lt;/p&gt;&lt;p&gt;　　标签管理上，技术要求明确牙膏销售包装必须标注产品名称、全成分、净含量、使用期限及必要的安全警示用语；添加氟化物的牙膏拟被要求标明氟添加量，儿童牙膏则需标注单次使用限量，并使用“注意”或“警告”引导语标注“应当在成人监护下使用”等警示。&lt;/p&gt;&lt;p&gt;　　牙膏分哪些种类？功效有何不同？&lt;/p&gt;&lt;p&gt;　　《牙膏分类目录》按功效将牙膏分为基础清洁类、防龋类、抑牙菌斑类、抗牙本质敏感类、减轻牙龈问题类、去渍美白类、抗牙石类、减轻口臭类等8类。&lt;/p&gt;&lt;p&gt;　　牙膏不是药品，不能治病。2021年正式施行的《化妆品监督管理条例》明确规定，牙膏产品参照普通化妆品进行管理。国家药监局化妆品标委会副秘书长余振喜介绍，《牙膏分类目录》明确了不同功效牙膏对应的机理，对相应的宣称用语提出明确要求，尤其强调无论哪种牙膏都不得标注明示或暗示具有医疗作用的内容。&lt;/p&gt;&lt;p&gt;　　《牙膏分类目录》对8类牙膏的功效宣称用语，主要提出3种不同要求：基础清洁作为所有牙膏的最基本功能属性，这类牙膏的功效宣称用语必须严格限于《牙膏分类目录》所列用语，备案人不得自行增减或更改，避免因过度修饰或夸大而误导消费者；防龋、抑牙菌斑、减轻牙龈问题、抗牙本质敏感这4类牙膏功效宣称用语，允许使用分类目录限定的相同或相近表述；去渍美白、减轻口臭和抗牙石这3类牙膏的功效宣称用语，允许根据产品实际自主设计。&lt;/p&gt;&lt;p&gt;　　此外，《牙膏分类目录》对两类使用人群提出不同要求：适用于12岁和12岁以下儿童的牙膏，只能宣称基础清洁类和防龋类功效；适用于12岁以上人群的牙膏，可以宣称所有功效。&lt;/p&gt;&lt;p&gt;　　可见，如果商家声称牙膏可以治疗口腔疾病，存在虚假宣传的嫌疑，消费者要警惕。&lt;/p&gt;&lt;p&gt;　　消费者如何挑选适合自己的牙膏？&lt;/p&gt;&lt;p&gt;　　牙科专家建议，消费者应根据自己的年龄和牙齿实际状况、存在问题来选择合适的牙膏。比如防龋优先选用含氟牙膏；牙齿有冷热酸甜敏感问题，可以选择抗牙本质敏感的牙膏；儿童牙膏必须选择有小金盾标识的。值得注意的是，牙膏仅仅是口腔清洁护理产品，不具备治疗口腔疾病的功效。如果出现持续牙痛或反复牙龈出血，一定要到正规医疗机构就诊。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  申少铁&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 种类繁多、功效不一，消费者容易挑花眼 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194806&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194806.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194806.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 牙膏有了强制性国家标准（信息服务台） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194806.html#[02版：要闻] 牙膏有了强制性国家标准（信息服务台）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 图片报道</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194807.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 图片报道 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/49d9de0f-6ad9-43f2-8269-db5672102bd9.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p&gt; 　　安徽省安庆市岳西县立足产业发展实际，聚焦低效工业用地盘活整治，通过清理闲置土地、改造低效厂房、引进优质产业项目等举措，不断提升土地节约集约利用水平。图为近日，岳西经开区低效工业用地提质增效项目装备制造产业园建设现场，工人们在施工。&lt;/p&gt;&lt;p&gt;　　吴均奇摄（人民视觉） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194807&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194807.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194807.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 图片报道 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194807.html#[02版：要闻] 图片报道</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 新时代贵州“桥”变</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194808.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 新时代贵州“桥”变 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  马跃峰  苏  滨&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　“只有逢山开路、遇水架桥，以一往无前的精神破除一切障碍，扫除一切拦路虎，才能推动事业行稳致远。”&lt;/p&gt;&lt;p&gt;　　——习近平&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　“地无三尺平”的贵州，新时代已是万“桥”飞架——&lt;/p&gt;&lt;p&gt;　　建成1.3万座公路桥，世界前100座高桥，近半在贵州，有形的桥铺就坦途；&lt;/p&gt;&lt;p&gt;　　无中生有，成为“东数西算”国家八大算力枢纽节点之一，无形的“桥”连接八方；&lt;/p&gt;&lt;p&gt;　　沿西部陆海新通道走出去，深度融入长江经济带发展，开放的“桥”不负期许。&lt;/p&gt;&lt;p&gt;　　“永远要有逢山开路、遇河架桥的精神”。&lt;/p&gt;&lt;p&gt;　　12月3日，黄百铁路控制性工程——红水河铁路大桥，红色钢管拱凌空舒展。泵机轰鸣间，高标号混凝土从拱脚直达高空。连续泵送近12小时，跨度570米、高度200米的钢管被一次性注满，大桥加速“长”出承重脊梁。&lt;/p&gt;&lt;p&gt;　　黄百铁路北连贵州黄桶，南达广西百色，续接右江，转平陆运河，打开黔地最便捷出海通道。&lt;/p&gt;&lt;p&gt;　　高桥起，山门开。勠力攻坚，贵州“桥”变。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　精神之桥&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“精神所在，就是力量所在”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　盼桥通，望路平。曾经的贵州，“连峰际天兮，飞鸟不通。”125.8万个山头，全国唯一没有平原支撑的省份，深谷切割、闭塞难行。一代代建设者在绝境中架起希望——&lt;/p&gt;&lt;p&gt;　　秦汉五尺道，明代葛镜桥；红军长征，百姓卸门板，搭浮桥；新中国，江界河大桥首创桁式拱桥型，六广河大桥开创贵州建设大跨连续刚构桥先河。&lt;/p&gt;&lt;p&gt;　　“精神所在，就是力量所在。”&lt;/p&gt;&lt;p&gt;　　绝壁摩云，江风穿谷。地处北盘江流域的花江大峡谷，犹如“地球裂缝”。&lt;/p&gt;&lt;p&gt;　　峡谷之间，双桥对望。&lt;/p&gt;&lt;p&gt;　　一座花江铁索桥，仅71米长，离水面约70米。1935年4月，红军死守铁索桥，掩护主力抢渡北盘江。&lt;/p&gt;&lt;p&gt;　　一座花江峡谷大桥，主跨1420米，距水面625米。2025年9月建成通车，“横竖都是世界第一”。&lt;/p&gt;&lt;p&gt;　　跨越九十载，贵州“桥”变，变的是跨度、高度，不变的是“逢山开路、遇河架桥”的精神。&lt;/p&gt;&lt;p&gt;　　新征程是党和人民的新长征。走好新的长征路，理想信念宗旨是精神之基、力量之源。&lt;/p&gt;&lt;p&gt;　　参与建设100多座桥，贵州交通投资集团总工程师韩洪举，2022年遇上“硬骨头”：花江峡谷大桥所在山区，雾气重、温差大，钢缆备受考验。&lt;/p&gt;&lt;p&gt;　　抓住创新“牛鼻子”，多方携手攻关，3条智慧索股嵌入主缆。湿度超过45%，除湿机自动启动，降低锈蚀风险。&lt;/p&gt;&lt;p&gt;　　“攻克峡谷强风、复杂地质等世界级难题，建造12座世界级高桥，领跑世界山区峡谷桥梁建造技术。”韩洪举信念坚定。&lt;/p&gt;&lt;p&gt;　　走好新的长征路，准确识变、科学应变、主动求变是思想方法和工作方法。&lt;/p&gt;&lt;p&gt;　　川黔交界，赤水河红军大桥巍然挺立。四渡赤水，浮桥不再，新桥卧波，一头连着历史，一头启迪当下。&lt;/p&gt;&lt;p&gt;　　习近平总书记指出，“看清形势、适应趋势，发挥优势、破解瓶颈”。&lt;/p&gt;&lt;p&gt;　　思想的力量，既指引“过河”的任务，又指导解决“桥或船”的问题。&lt;/p&gt;&lt;p&gt;　　四川凉山，理塘河特大桥施工现场，贵州超高强度缆索顺利架设。一根根钢丝，拧成“钢铁脊梁”。&lt;/p&gt;&lt;p&gt;　　“过去产品少、技术弱，拼价格。”贵州钢绳集团技术中心副主任陆萍说，市场在变，创新不停，新产品“上天”伴神舟遨游，“进山”托世界高桥。&lt;/p&gt;&lt;p&gt;　　走好新的长征路，不怕牺牲、敢于斗争、善于斗争，铸就共产党人的精神品格。&lt;/p&gt;&lt;p&gt;　　长征期间，红军进行了600余次战役战斗，攀越40余座高山险峰。&lt;/p&gt;&lt;p&gt;　　新长征路上，要攻下一个个新的“娄山关”“腊子口”。&lt;/p&gt;&lt;p&gt;　　遵义市播州区团结村大发渠党性教育陈列馆，老支书黄大发留下一份入党志愿书：“帮群众当好勤务员，不怕牺牲……”&lt;/p&gt;&lt;p&gt;　　以前的团结村，山高石头多，水比肉金贵。上世纪60年代起，黄大发带领村民，绕大山，穿险崖，修建“过水桥”。奋战30余年，9400米水渠在绝壁蜿蜒。&lt;/p&gt;&lt;p&gt;　　“天渠”之上，又见“天桥”。&lt;/p&gt;&lt;p&gt;　　4年前，黄大发走上大发渠特大桥，含着热泪宣布通车，“苦干，实干，拼命干。日子越过越红火！”&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　民心之桥&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“深深植根人民，始终拥有坚实根基”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　一个村，90余年，默默守护红军桥。&lt;/p&gt;&lt;p&gt;　　1934年12月，红军长征途经黎平县少寨，与村民一道抢修受损木桥。当地订立乡规，世代保护。&lt;/p&gt;&lt;p&gt;　　透过桥，看见为民初心——&lt;/p&gt;&lt;p&gt;　　“深深植根人民，始终拥有坚实根基”，习近平总书记精辟概括中国共产党的六大优秀特质，这是其中之一。&lt;/p&gt;&lt;p&gt;　　峭壁似屏，碧水如练，毕节黔西市新仁苗族乡化屋村宛若画廊。&lt;/p&gt;&lt;p&gt;　　“过去出山，靠‘手扒岩’。”全村贫困发生率曾高达63.6%，村民杨龙靠苦干脱了贫。&lt;/p&gt;&lt;p&gt;　　因山而困，因桥而兴。&lt;/p&gt;&lt;p&gt;　　斜拉桥、提篮拱桥……鸭池河上，新桥高耸，辐射乌江源百里画廊等旅游景区。&lt;/p&gt;&lt;p&gt;　　2021年春节前夕，习近平总书记来到化屋村，深情寄语，“希望乡亲们继续努力奋斗，把乡村产业发展得更好，把乡村建设得更美。”&lt;/p&gt;&lt;p&gt;　　“听了总书记的话，我就想，能不能先干起来！”备受鼓舞的杨龙回村开民宿，今年前11个月赚了近25万元。他的故事被拍进电视剧《乌蒙深处》，取景地成为打卡地。&lt;/p&gt;&lt;p&gt;　　透过桥，看见人民力量——&lt;/p&gt;&lt;p&gt;　　贵阳贯城河“揭盖”复涌，89岁的义务巡河员雷月琴，是见证者也是推动者。&lt;/p&gt;&lt;p&gt;　　曾经，水体污染，臭气外溢，母亲河被盖上厚厚水泥板。龙井桥等文化地标，消失于人们视野。&lt;/p&gt;&lt;p&gt;　　1994年，雷月琴第一次手绘城市河流污染图，交给相关部门，答复是“回家等信”。2004年，提交第二张图，石沉大海。“这辈子，怕再也难见河水变清……”&lt;/p&gt;&lt;p&gt;　　2012年，更翔实的手绘图寄到贵阳市委。很快，有了回音。&lt;/p&gt;&lt;p&gt;　　建地下再生水厂，转变低水平治理……变化，雷月琴看在眼里。2020年6月，她递交入党申请书，2022年7月光荣入党。&lt;/p&gt;&lt;p&gt;　　2024年初，贯城河“揭盖”。桥的复原成了焦点。&lt;/p&gt;&lt;p&gt;　　媒体征集、市民参与、群众评议，老桥再现。&lt;/p&gt;&lt;p&gt;　　北门桥，设老城北门历史图景；玉带桥，钢结构精巧，融汇古今意韵；龙井桥，亭台丝网构造，灯光流转、美轮美奂。&lt;/p&gt;&lt;p&gt;　　透过桥，看见实干实绩——&lt;/p&gt;&lt;p&gt;　　不久前，贵州“村超”第三届国际足球赛举办。榕江县城，榕江一桥，车水马龙。&lt;/p&gt;&lt;p&gt;　　2022年，榕江一桥迟迟建不好。县领导立军令状，攻坚9个月，大桥通车。&lt;/p&gt;&lt;p&gt;　　“桥”修通，“路”怎么走？&lt;/p&gt;&lt;p&gt;　　全民参与“找乐子”，融合创新“塑牌子”，发展经济“富日子”。5次尝试，“村超”成功出圈。&lt;/p&gt;&lt;p&gt;　　赛场内，多耶舞、芦笙舞轮番登场。赛场外，品牛瘪锅，赴长桌宴，情意绵长。乡村产业、民族团结、国际友谊，化作“足球+文旅”鲜活具象。&lt;/p&gt;&lt;p&gt;　　身穿红马甲，党员服务队化身客流引导员、赛事服务生、文旅推介官。今年以来，截至12月4日，全县接待游客1050.89万人次，同比增长11.78%；今年上半年，村集体经济收入达8361.05万元，同比增长69.09%。&lt;/p&gt;&lt;p&gt;　　贵州“村字号”，成为观察中国式现代化的新窗口、本地群众增强文化自信的试验场。&lt;/p&gt;&lt;p&gt;　　“连心的桥，靠共产党员来夯实。”黔东南苗族侗族自治州副州长、榕江县委书记徐勃感慨。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　发展之桥&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“坚持以高质量发展统揽全局”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　行至六盘水市，贵州初好农业科技开发有限公司院内，满载刺梨饮品的挂车即将出发。只需1天，可达河南郑州云仓。&lt;/p&gt;&lt;p&gt;　　“从贵州县城到上海、北京，过去要一周，现在只需一两天。”总经理刘晟笑言，仅云仓一项，年新增营收5000多万元。&lt;/p&gt;&lt;p&gt;　　新时代，桥起群山，不沿海、不沿江、不沿边的贵州，物流之“桥”打通发展堵点。&lt;/p&gt;&lt;p&gt;　　“十五五”规划纲要部署12项主要战略任务，“建设现代化产业体系  巩固壮大实体经济根基”居首。构建现代化基础设施体系，是题中之义。&lt;/p&gt;&lt;p&gt;　　“物流网从有到优，算力网、新型电网从通到畅。”贵州省社会科学院院长黄勇说，“建设‘六张网’，硬投资强筋骨，软建设通气血。”&lt;/p&gt;&lt;p&gt;　　算力规模达181百亿亿次/秒，投用全球首条400G算力通道……“数字之桥”通达“云端”。&lt;/p&gt;&lt;p&gt;　　青海—贵州特高压直流输电通道加速落地，湘黔、渝黔联网工程正在实施……“电力之桥”承载产业。&lt;/p&gt;&lt;p&gt;　　贵安新区，中科富创（贵州）智能技术有限公司智能大屏上，数据实时更新。1000多公里外，山西长治潞铁现代智慧物流产业园，运煤专列定位，无人装卸开启。公司副总经理刘磊说：“用人工智能管理园区，效率提升，产能翻番。”&lt;/p&gt;&lt;p&gt;　　党的十八大以来，习近平总书记三赴贵州，殷切寄望数字经济发展。&lt;/p&gt;&lt;p&gt;　　抢抓发展机遇，做强做优“数智贵州”，融入全国统一大市场。“十五五”时期，贵州以智算为重点发展算力产业，以建设高质量数据集为重点发展数据产业，以行业大模型为重点发展人工智能产业。&lt;/p&gt;&lt;p&gt;　　推动旅游产业化，打造世界级旅游目的地，桥旅融合成为特色牌。&lt;/p&gt;&lt;p&gt;　　花江峡谷大桥，桥旅同步设计、建设。通行一年，过车80多万辆次。服务区年接待游客超330万人次，营收过亿元。&lt;/p&gt;&lt;p&gt;　　下桥，进贞丰县小花江村。民宿小院，抬头见桥。经营者林国权看准商机，短短2年，9间房扩至36间。村民相继开出25家民宿、11家农家乐，昔日闭塞山村，变成“黄金宝地”。&lt;/p&gt;&lt;p&gt;　　“开放也是重要的营商环境”“积极对接粤港澳大湾区、成渝地区双城经济圈建设”。&lt;/p&gt;&lt;p&gt;　　思想引领，大道如砥。&lt;/p&gt;&lt;p&gt;　　“遵义基地生产，重庆分公司接单，深圳总部研发。”遵义巴斯巴科技发展有限公司总经理屈水平说，深耕新能源车高压连接系统，获300多项专利，公司成长为国家级高新技术企业。&lt;/p&gt;&lt;p&gt;　　建设对接成渝地区双城经济圈、粤港澳大湾区“桥头堡”，以“总部+基地”“研发+制造”等新模式，致力破除地方保护、“内卷式”竞争。&lt;/p&gt;&lt;p&gt;　　今年前三季度，贵州引进成渝地区双城经济圈重大项目38个，总投资115.5亿元；引进粤港澳大湾区重大项目47个，总投资237.3亿元。&lt;/p&gt;&lt;p&gt;　　有形之桥，冲破山锁；无形之桥，融通山海。&lt;/p&gt;&lt;p&gt;　　“要弘扬长征精神和遵义会议精神，以昂扬斗志走好新时代的长征路。”&lt;/p&gt;&lt;p&gt;　　“坚持以高质量发展统揽全局”“在中国式现代化进程中展现贵州新风采”，习近平总书记的殷殷嘱托催人奋进。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  马跃峰  苏  滨&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194808&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194808.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194808.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 新时代贵州“桥”变 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194808.html#[02版：要闻] 新时代贵州“桥”变</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 为全球南方探索现代化道路带来重要启迪</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194809.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 《习近平谈治国理政》第五卷阿拉伯文版埃及推介会在开罗举行 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 为全球南方探索现代化道路带来重要启迪 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  焦  翔  宦  翔  沈小晓&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　《习近平谈治国理政》第五卷阿拉伯文版埃及推介会近日在开罗举行。与会嘉宾认为，《习近平谈治国理政》第五卷系统呈现了中国式现代化的最新实践，全面彰显了中国愿同世界各国携手推进现代化的坚定意愿，为包括埃及在内的全球南方探索适合本国国情的现代化道路带来重要启迪，也为推进全球治理改革和完善、推动构建人类命运共同体注入思想动力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“这是了解中国的关键密码”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　本次活动由中国国务院新闻办公室、中国外文局、中国驻埃及大使馆和埃及内阁信息与决策支持中心共同主办。&lt;/p&gt;&lt;p&gt;　　埃及前总理埃萨姆·谢拉夫表示，中国式现代化的理论与实践始终贯穿《习近平谈治国理政》第五卷，揭示了现代化是一个相互联系的完整体系：愿景指明方向，创新开拓潜能，制度将发展机遇转化为实际成果。“埃及和其他全球南方国家可以立足自身国情，借鉴中国在制定长期发展规划、推动项目建设与制度建设相结合等方面的成功经验，探索适合自身的发展道路。”他说。&lt;/p&gt;&lt;p&gt;　　埃及新闻总署副署长娜什瓦·阿卜杜勒—哈米德表示，中国式现代化为发展中国家探索现代化道路提供重要借鉴。面对日益激烈的经济科技竞争以及供应链、能源和气候等挑战，中国的发展实践表明，国家发展不仅需要资源禀赋，更需要清晰的战略规划、高效的执行能力以及知识和创新的支撑。《习近平谈治国理政》第五卷为深入研究这些问题提供了重要参考。&lt;/p&gt;&lt;p&gt;　　埃及翻译家，中国政府友谊奖、中华图书特殊贡献奖获得者侯赛因·伊斯梅尔表示，《习近平谈治国理政》第五卷中关于围绕坚持和加强党中央集中统一领导的内容令人印象深刻。“不久前召开的中国共产党二十届五中全会彰显了中共持之以恒推进全面从严治党的担当，对于提升长期执政能力、推动中国式现代化事业具有重要意义，也为世界各国政党加强自身建设、探索符合本国国情的发展道路提供了有益参考。”伊斯梅尔说。&lt;/p&gt;&lt;p&gt;　　埃及新闻总署前副署长艾哈迈德·萨拉姆认为，执政党管党治党的基调越严，引领国家发展越有保障。中国共产党不断加强组织建设，推动自我净化、自我完善、自我革新、自我提高，持续增强政治领导力、思想引领力、群众组织力、社会号召力的经验非常宝贵，值得各国政党思考和借鉴。&lt;/p&gt;&lt;p&gt;　　“读懂今天的中国，必须读懂中国共产党。这是了解中国的关键密码。”中国驻埃及大使廖力强表示，《习近平谈治国理政》第五卷阿拉伯文版首次正式发布，为阿拉伯世界进一步了解中国的发展道路和政策理念打开了新的一扇窗，提供了“理解中国式现代化的钥匙”“把握中国之治的关键”“读懂中国发展带来的机遇”“应对世界百年变局的中国方案”等丰富视角。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“携手推进埃中命运共同体建设”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　与会嘉宾结合《习近平谈治国理政》第五卷，围绕深化中埃、中阿关系发展，交流思想、凝聚共识。&lt;/p&gt;&lt;p&gt;　　“习近平主席对埃及的重要访问体现了两国全面战略伙伴关系的深厚基础。”埃及内阁信息与决策支持中心主任顾问穆罕默德·阿卜杜勒—马克苏德表示，埃方重视借鉴中国治国理政和现代化建设经验，“希望依托共建‘一带一路’等合作平台，持续深化各领域务实合作，携手推进埃中命运共同体建设”。&lt;/p&gt;&lt;p&gt;　　“习近平主席提出的四大全球倡议，蕴含发展优先、以人民为中心等宝贵思想。”埃及今日消息报业集团董事长伊斯拉姆·阿费菲表示，埃中两国的发展理念相似，发展意味着人人享有发展权利，不让任何人掉队。&lt;/p&gt;&lt;p&gt;　　埃及外交部前副部长、埃及中国友好协会副会长阿里·希夫尼认为，本次推介会是埃中两国思想文化交流的又一重要活动，体现了双方的共同认识：知识共享、对话交流与经验互鉴是增进国家之间和人民之间相互理解的重要桥梁。&lt;/p&gt;&lt;p&gt;　　“从《习近平谈治国理政》第五卷中，我们再次读到了十分亲切的语言。埃中两国拥有古老文明和灿烂文化，我们从彼此的语言中获得启发，也深有共鸣。”埃及希克迈特文化产业集团总裁艾哈迈德·赛义德表示，“习近平主席的著作在阿拉伯国家备受欢迎，一个重要原因在于书中讨论的正是我们关注的话题。埃中双方都在探索自己的发展道路，也都可以从对方的发展中获益。”&lt;/p&gt;&lt;p&gt;　　中建埃及分公司海外媒体主管拉尼姆·马哈尔讲述了自己从儿时因接触中国春联而萌生学习中文兴趣，到进入大学中文系学习，再到投身埃中文化交流与传播工作的故事。“研读《习近平谈治国理政》第五卷，我更加认识到，埃中、阿中是践行四大全球倡议的天然伙伴。我将继续向埃及各界讲好中国故事，也把埃及悠久的历史文明和人民的热情分享给更多中国朋友。”马哈尔说。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“阿中合作潜力巨大、前景广阔”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　面对“世界怎么了、我们怎么办”的时代之问，中国答案是推动构建人类命运共同体。《习近平谈治国理政》第五卷生动反映了推动这一重要理念不断从美好愿景转化为丰富实践的历程，引发与会嘉宾强烈共鸣。&lt;/p&gt;&lt;p&gt;　　埃及外交事务委员会主任伊扎特·萨阿德认为，全球南方在完善全球治理中发挥的作用日益受到关注。广大发展中国家积极参与全球治理，推动提升在国际事务中的代表性和话语权，中国在这一进程中发挥了引领作用。“习近平主席提出的构建人类命运共同体理念和四大全球倡议，致力于维护全球南方国家共同利益，受到包括埃及在内的各方积极支持。”&lt;/p&gt;&lt;p&gt;　　阿拉伯国家联盟亚澳事务司司长穆罕默德·本·西迪克表示，《习近平谈治国理政》第五卷阿拉伯文版进一步丰富了阿拉伯语思想库，将为关注中国事务人士提供重要参考。“习近平主席提出的一系列全球性倡议深受阿方认同和赞赏。阿中合作潜力巨大、前景广阔。”西迪克说。&lt;/p&gt;&lt;p&gt;　　中国外文局副局长余应福表示，在中埃两国元首战略引领下，中埃全面战略伙伴关系持续深化，特别是在联合国、中阿、中非等国际组织和合作机制中加强政策协调、对话沟通，共同维护发展中国家正当权益，促进全球南方团结合作，为构建更加公正合理的全球治理体系、推动构建人类命运共同体树立了典范。&lt;/p&gt;&lt;p&gt;　　“研读《习近平谈治国理政》第五卷，既要理解中国理念的深刻内涵，也要关注其在中国治理和国际合作中的实践。”外交学院党委书记、人类命运共同体研究中心秘书长王世廷介绍，“近年来，外交学院承办了多期埃及青年外交官研修班，双方围绕全球治理、全球南方合作和中埃命运共同体建设等深入讨论、相互启发，为增进相互理解创造了条件。”&lt;/p&gt;&lt;p&gt;　　北京外国语大学副校长刘欣路表示，《习近平谈治国理政》第五卷收录了习近平主席有关维护地区和平、实现共同安全的系列重要论述，为破解中东安全困局提供了可行路径。“不久前，习近平主席向‘声援巴勒斯坦人民国际日’纪念大会致贺电，强调中国一贯坚定支持巴勒斯坦人民恢复民族合法权利的正义事业，再次展现中国推动政治解决争端、促进地区持久和平的诚意与担当。”&lt;/p&gt;&lt;p&gt;　　（本报开罗12月4日电）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  焦  翔  宦  翔  沈小晓&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 《习近平谈治国理政》第五卷阿拉伯文版埃及推介会在开罗举行 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194809&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194809.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194809.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 为全球南方探索现代化道路带来重要启迪 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194809.html#[03版：要闻] 为全球南方探索现代化道路带来重要启迪</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 人类发展指数跃上新台阶，中国何以做到？（和音）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194810.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 人类发展指数跃上新台阶，中国何以做到？（和音） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　中国将继续办好自己的事，持续增强人民群众的获得感、幸福感、安全感，并同世界各国一道深化发展合作、共享发展经验，共同推动全球人类发展事业不断向前&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　联合国开发计划署近日发布的《2026年人类发展报告》显示，2025年中国人类发展指数达到0.813，首次迈入“极高人类发展水平”行列。联合国开发计划署驻华代表李司帆表示，这是具有历史意义的里程碑，背后是中国几十年间健康、教育和生活水平的持续改善。占世界人口近1/5的发展中大国整体迈上这一发展台阶，既是中国式现代化进程中的亮眼成绩，也是对全球人类发展事业的重要贡献。&lt;/p&gt;&lt;p&gt;　　人类发展指数跳出单一经济增长的评价逻辑，从健康、教育、生活水平三个维度综合衡量社会发展质量，是国际社会公认的衡量社会进步的重要标尺。“极高人类发展水平”是联合国开发计划署的分组术语，指人类发展指数达到0.800及以上，并不等于对个体生活水平的绝对评价。从1990年的0.499到2025年的0.813，中国用30余年时间实现从“低人类发展水平”到“极高人类发展水平”的跨越，是1990年处于低发展梯队国家中首个完成这一跃迁的国家。30多年来，中国人均预期寿命提升至79.25岁，劳动年龄人口平均受教育年限达到11.3年，居民人均可支配收入稳步增长，建成世界上规模最大的教育体系、社会保障体系、医疗卫生体系。14亿多中国人民的整体性发展进步，本身就是推动全球人类发展事业的重要力量。&lt;/p&gt;&lt;p&gt;　　实现这一历史性跨越的背后，是始终坚持以人民为中心的发展思想。中国历史性地解决了绝对贫困问题，累计8亿多人口摆脱贫困，提前10年实现联合国2030年可持续发展议程减贫目标，这也让世界认识到，发展中国家的贫困问题是可以解决的。中国式现代化不走“先污染、后治理”的老路，在持续增进民生福祉的同时稳步推进绿色低碳转型，实现发展与保护协同并进。这一实践充分印证，改善民生与守护生态并行不悖、相得益彰，丰富了人类发展的时代内涵，为全球可持续发展提供了可资借鉴的现实路径。&lt;/p&gt;&lt;p&gt;　　当前，全球人类发展正面临严峻挑战，南北发展差距持续拉大，发展的脆弱性与不均衡性愈发突出。在此背景下，中国稳步提升发展水平的实践更显珍贵，这为充满不确定性的世界注入了宝贵的确定性。事实充分表明，世界上既不存在定于一尊的现代化模式，也不存在放之四海而皆准的现代化标准，立足本国国情、聚焦人民福祉，走符合自身实际的发展道路，发展中国家完全能够依靠自身力量实现发展跃升。&lt;/p&gt;&lt;p&gt;　　中国的发展从不追求独善其身，始终秉持各国共同繁荣才是真正繁荣的理念。长期以来，中国通过南南合作、高质量共建“一带一路”，持续同广大发展中国家分享减贫治理、基础设施、公共卫生、教育培训等领域的实践经验，对接各国真实发展需求，助力补齐发展短板。这种经验分享是平等互利基础上的互学互鉴，彰显了和而不同、美美与共的文明智慧，推动全球发展事业朝着更加均衡普惠的方向前行。&lt;/p&gt;&lt;p&gt;　　迈入“极高人类发展水平”行列，是新的起点而非终点。中国仍是世界上最大的发展中国家，发展不平衡不充分问题仍然突出，缩小区域城乡差距、持续增进民生福祉、扎实推进共同富裕依然任重道远。面向未来，中国将继续办好自己的事，持续增强人民群众的获得感、幸福感、安全感，并同世界各国一道深化发展合作、共享发展经验，共同推动全球人类发展事业不断向前，让发展成果更多更公平惠及各国人民。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194810&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194810.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194810.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 人类发展指数跃上新台阶，中国何以做到？（和音） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194810.html#[03版：要闻] 人类发展指数跃上新台阶，中国何以做到？（和音）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] “读懂中国对世界各国具有重要意义”（高端访谈）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194811.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; “读懂中国对世界各国具有重要意义”（高端访谈） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——访黎巴嫩前总理哈桑·迪亚卜 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  宋亦然&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　“中国在经济社会等诸多领域取得了举世瞩目的成就，为世界提供了成功的发展范例。”黎巴嫩前总理哈桑·迪亚卜近日接受本报记者采访时表示，“在全球地缘政治、经济和科技格局深刻调整的背景下，读懂中国对世界各国具有重要意义。”&lt;/p&gt;&lt;p&gt;　　迪亚卜认为，中国经济社会发展取得巨大成就，得益于长期战略规划以及在教育、基础设施、科技和人才培养等领域的持续投入。“中国每一个五年规划都建立在前一个五年规划的基础之上，保持了政策的连贯性。”迪亚卜说，今年是中国“十五五”开局之年，中国接续实施五年规划的实践，为包括黎巴嫩在内的广大发展中国家提供了宝贵的经验。&lt;/p&gt;&lt;p&gt;　　迪亚卜说：“衡量发展成效的重要标准，是发展在多大程度上改善了人民的生活。”他认为，无论是科技创新成果，还是基础设施建设和教育水平提升，最终都应服务于人民。过去几十年间，随着一个个五年规划（计划）的实施，中国人民的生活发生了翻天覆地的变化。&lt;/p&gt;&lt;p&gt;　　迪亚卜高度评价粤港澳大湾区建设，认为这一实践充分展现了区域协同发展的潜力，为世界各国通过深化合作促进共同发展、增进民生福祉提供了有益借鉴。&lt;/p&gt;&lt;p&gt;　　迪亚卜曾长期从事高等教育工作，十分关注中国在教育、科技、人才等方面的实践。他认为，许多成功实现经济转型的国家都将发展优质教育、培养创新人才置于优先位置。推动高校、企业和公共部门加强合作，促进科研成果转化，有助于解决经济社会发展面临的实际问题。迪亚卜说，黎巴嫩拥有许多优秀的创新创业人才。他期待更多黎巴嫩青年来中国学习深造，两国高校进一步加强交流。在他看来，深化同中国在教育、基础设施、科技、能源、人文交流等领域的合作，将为黎巴嫩乃至整个中东地区发展带来重要机遇。&lt;/p&gt;&lt;p&gt;　　迪亚卜表示，中国倡导加强互联互通、深化发展伙伴关系、推动世界多极化，为国际社会应对共同挑战提供了重要思路。“中国十分重视包容性，尊重不同国家的文化、传统和发展理念，主张发挥各自优势，在互利共赢的基础上开展多领域合作。”&lt;/p&gt;&lt;p&gt;　　“当今世界面临分裂加剧的风险，我们需要更多对话、更多沟通的桥梁。”迪亚卜表示，各国应在相互尊重的基础上深化合作，才能实现可持续发展。“世界的未来将由那些搭建桥梁的人塑造，而非那些筑起围墙的人。增进相互理解，是搭建这些桥梁的第一步。” &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  宋亦然&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——访黎巴嫩前总理哈桑·迪亚卜 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194811&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194811.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194811.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; “读懂中国对世界各国具有重要意义”（高端访谈） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194811.html#[03版：要闻] “读懂中国对世界各国具有重要意义”（高端访谈）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 何立峰会见美国欧亚集团总裁布雷默</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194812.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 何立峰会见美国欧亚集团总裁布雷默 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月4日电  （记者马卓言）中共中央政治局委员、国务院副总理何立峰4日下午在人民大会堂会见美国欧亚集团总裁布雷默。&lt;/p&gt;&lt;p&gt;　　何立峰指出，在两国元首的战略引领下，中美建立了基于尊重、公平、对等的建设性战略稳定关系，经贸磋商亦达成了一系列互利、平衡、积极成果。下一步，拟继续发挥中美经贸磋商机制作用，通过平等对话妥善解决分歧，推动中美经贸关系持续稳定发展。希望欧亚集团等美国企业多传递理性客观声音，为深化中美经贸等领域合作发展发挥积极作用。&lt;/p&gt;&lt;p&gt;　　布雷默表示，美中关系是当今世界最重要的双边关系，愿继续为推动美中关系发展作出努力。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194812&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194812.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194812.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 何立峰会见美国欧亚集团总裁布雷默 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194812.html#[03版：要闻] 何立峰会见美国欧亚集团总裁布雷默</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 让青年在乡村充分施展才能（共创繁荣发展新时代）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194813.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 2026“全球南方青年兴乡培育计划”—— &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 让青年在乡村充分施展才能（共创繁荣发展新时代） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  李  琰&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　参加2026“全球南方青年兴乡培育计划”的东帝汶青年马里亚诺（左）在云南向工作人员了解咖啡种植情况。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　中国农业大学供图&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/288d9567-cd7e-4fc1-8aa6-d1c834d4d6e1.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　“农村要实现发展，需要的不只是农业技术、基础设施。只有让农民成为乡村发展的主体，推动各利益攸关方紧密合作，才能真正实现乡村振兴。”来自印度尼西亚的阿拉姆日前赴云南西双版纳傣族自治州参访，看到当地采用多种方法推动乡村发展，颇受触动。&lt;/p&gt;&lt;p&gt;　　阿拉姆参加的2026“全球南方青年兴乡培育计划”，由中国农业大学与腾讯可持续社会价值事业部联合发起。该项目执行周期约一年，旨在通过课程学习、案例交流、实地考察等方式，帮助全球南方国家青年将中国经验转化为符合本国需要的行动方案。今年培育计划主要面向亚洲国家，来自泰国、老挝、越南、印尼、孟加拉国、尼泊尔、东帝汶等国的40名青年参加。&lt;/p&gt;&lt;p&gt;　　在中国农业大学的课堂上，大家就家禽产业的发展、园艺作物的生物技术应用等内容展开交流。“老挝很多农户饲养家禽，规模都不大。中国小型养殖场采用的育种、禽舍建设和疫苗免疫等方法操作性较强，为我们改善家庭养殖提供了思路。”老挝青年西索蓬表示。尼泊尔特里布文大学助理教授胡玛·内帕内说：“技术的意义不只是提高效率，也在于让农业成为更有吸引力的事业，为青年回乡创业提供新的可能。”&lt;/p&gt;&lt;p&gt;　　在西双版纳州的景洪市曼峦站村和勐腊县河边村，青年们与农村集体经济经理人、村民等深入交流。“当地以合作社方式把分散的农户和村庄资源组织起来，再由本村培养的农村集体经济经理人团队统一经营并对接市场，形成合力，打造乡村品牌。这种模式让我颇受启发。”越南青年白文水说。&lt;/p&gt;&lt;p&gt;　　活跃在村庄的年轻人，有的参与民宿管理，有的开起了咖啡店。泰国青年阿卡拉昌尼说：“曼峦站村的欣欣向荣让我看到，乡村同样可以为年轻人提供施展才能的广阔空间。”&lt;/p&gt;&lt;p&gt;　　内帕内感慨：“团队合作、辛勤努力、相互联系、集体意识以及人员协调，辅以政策支持，促使年轻人承担起责任。这是乡村发展的基石。”&lt;/p&gt;&lt;p&gt;　　印尼青年法图拉准备建立连接农户与城市消费者的果蔬供应链，吸引青年参与业务发展；孟加拉国青年伊克巴尔希望尝试农业旅游和直播销售，为更多青年提供创业机会；老挝青年安波内卢克准备在自己的有机农场里改进土壤、水资源和堆肥管理，并向当地青年分享农业技术和经营经验……“技术”“社区”“产品”“乡村发展”等关键词正在这些青年的心中扎根。&lt;/p&gt;&lt;p&gt;　　（张瑶、郭介末参与采写）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  李  琰&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 2026“全球南方青年兴乡培育计划”—— &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194813&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194813.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194813.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 让青年在乡村充分施展才能（共创繁荣发展新时代） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194813.html#[03版：要闻] 让青年在乡村充分施展才能（共创繁荣发展新时代）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 外交部：促进科技和平利用与国际合作是人心所向</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194814.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 外交部：促进科技和平利用与国际合作是人心所向 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月4日电  （记者万倩仪、曹嘉玥）外交部发言人郭嘉昆4日表示，中方欢迎联合国大会第四次通过“在国际安全领域促进和平利用国际合作”决议。决议再次获得高票通过，表明促进科技和平利用与国际合作是人心所向、大势所趋。&lt;/p&gt;&lt;p&gt;　　当日例行记者会上，有记者问：北京时间12月4日，第八十一届联合国大会举行全会，通过了中国提交的“在国际安全领域促进和平利用国际合作”决议。发言人能否进一步介绍相关情况？&lt;/p&gt;&lt;p&gt;　　郭嘉昆说，中方欢迎联合国大会第四次通过“在国际安全领域促进和平利用国际合作”决议。当前，人工智能等新兴技术快速发展，南北科技鸿沟、发展鸿沟不断拉大。这一决议反映了广大发展中国家和平利用科技的正当诉求，并对促进和平利用国际合作、取消不当限制提出具体要求。&lt;/p&gt;&lt;p&gt;　　郭嘉昆表示，决议再次获得高票通过，表明促进科技和平利用与国际合作是人心所向、大势所趋；滥用出口管制、针对其他国家加码设限，构筑“科技铁幕”不得人心。“中方愿同各方一道，推动决议得到全面、有效落实，促进科技发展成果更好造福人类和平与发展事业。” &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194814&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194814.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194814.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 外交部：促进科技和平利用与国际合作是人心所向 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194814.html#[03版：要闻] 外交部：促进科技和平利用与国际合作是人心所向</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 波兰总理图斯克将访华</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194815.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 波兰总理图斯克将访华 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月4日电  外交部发言人12月4日宣布：应国务院总理李强邀请，波兰总理图斯克将于12月7日至9日对中国进行正式访问。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194815&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194815.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194815.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 波兰总理图斯克将访华 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194815.html#[03版：要闻] 波兰总理图斯克将访华</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 中澳高级别对话第十次会议在悉尼举行</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194816.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中澳高级别对话第十次会议在悉尼举行 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报堪培拉12月4日电  （记者车斌）由中国人民外交学会和澳大利亚澳中关系国家基金会共同举办的中澳高级别对话第十次会议4日在澳大利亚悉尼举行。来自中澳两国政府相关部门的负责人以及来自商、学、媒体和文化界约40名双方代表出席会议。&lt;/p&gt;&lt;p&gt;　　中方代表团执行团长、外交学会会长吴恳代读中方代表团团长、外交学会名誉会长李肇星的书面致辞。李肇星表示，近年来，在双方共同努力下，中澳关系走出低谷，实现转圜并保持稳定发展。明年是中澳建交55周年，两国应以更加理性的态度看待彼此，以更加开放的精神深化合作，以更加包容的理念推动完善全球治理，共同推动中澳全面战略伙伴关系走向更加美好的明天。&lt;/p&gt;&lt;p&gt;　　澳方代表团团长、前贸易部长埃默森表示，澳大利亚高度重视与中国保持高层定期沟通。稳定且富有成效的双边关系符合两国利益。澳中经济具有互补性，澳中自由贸易协定是两国经济关系的重要支柱。双方应继续加强绿色能源转型、钢铁行业脱碳等领域合作，深化教育、科技、文化和医疗卫生等领域交流。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194816&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194816.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194816.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中澳高级别对话第十次会议在悉尼举行 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194816.html#[03版：要闻] 中澳高级别对话第十次会议在悉尼举行</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 德国外长瓦德富尔将访华</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194817.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 德国外长瓦德富尔将访华 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月4日电  外交部发言人12月4日宣布：应中共中央政治局委员、外交部长王毅邀请，德国外长瓦德富尔将于12月7日访华并举行第九轮中德外交与安全战略对话。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194817&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194817.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194817.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 德国外长瓦德富尔将访华 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194817.html#[03版：要闻] 德国外长瓦德富尔将访华</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] “新时代大讲堂”活动在美国纽约举办</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194818.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; “新时代大讲堂”活动在美国纽约举办 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报纽约12月3日电  （记者李志伟）以“完善全球治理 共建美好世界”为主题的“新时代大讲堂”活动3日在美国纽约举办。来自联合国机构和多个国家的官员、外交官、专家围绕全球治理倡议的时代价值、联合国和大国在构建全球治理体系中的重要作用、“一带一路”倡议助力全球南方发展等话题开展交流。&lt;/p&gt;&lt;p&gt;　　此次活动由中国日报社与中国驻纽约总领馆主办。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194818&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194818.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194818.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; “新时代大讲堂”活动在美国纽约举办 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194818.html#[03版：要闻] “新时代大讲堂”活动在美国纽约举办</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 中国医学科学院成立70周年高质量发展会议举行</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194819.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中国医学科学院成立70周年高质量发展会议举行 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 刘国中出席并讲话 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月4日电  中国医学科学院成立70周年高质量发展会议12月4日在京举行，中共中央政治局委员、国务院副总理刘国中出席并讲话。他强调，要深入学习贯彻党的二十届五中全会精神，认真贯彻落实习近平总书记重要指示和全国卫生与健康大会精神，坚定不移走中国特色卫生与健康发展道路，贯彻新时代卫生与健康工作方针，坚定实施健康优先发展战略，扎实推进医学科技创新体系核心基地建设，为加快健康中国建设提供有力支撑。&lt;/p&gt;&lt;p&gt;　　刘国中强调，中国医学科学院是我国医疗卫生领域的国家队、排头兵，具有教育科技人才一体发展的显著优势。要着眼重大疾病防治和人民健康需求，加强基础研究和有组织科研，促进创新成果转化应用，深化对外交流合作，加快推进高水平医学科技创新。要把立德树人作为根本任务，完善多学科交叉培养机制，培养更多高水平医学人才。要着力破解医疗诊治和疾病防控难题，推广先进成熟的诊疗方案和临床经验，提升高水平医疗和卫生服务能力。要强化党建引领，加强医德医风和师德师风建设，深化体制机制改革，推动医科院高质量发展。各有关方面要加大对医科院的支持力度，及时研究解决相关问题。&lt;/p&gt;&lt;p&gt;　　有关部门和地方负责同志，有关科研、教育和医疗机构负责人，两院院士、专家学者代表等参加会议。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 刘国中出席并讲话 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194819&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194819.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194819.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中国医学科学院成立70周年高质量发展会议举行 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194819.html#[04版：要闻] 中国医学科学院成立70周年高质量发展会议举行</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 弘扬宪法精神  全面贯彻实施宪法 第十三个国家宪法日报告会在京举行</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194820.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 弘扬宪法精神  全面贯彻实施宪法 第十三个国家宪法日报告会在京举行 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 李鸿忠出席并讲话 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月4日电  （记者彭波）今年12月4日是第十三个国家宪法日。全国人大常委会办公厅会同中宣部、司法部在京举行“弘扬宪法精神，全面贯彻实施宪法”报告会。中共中央政治局委员、全国人大常委会副委员长李鸿忠出席并讲话。他强调，要坚持以习近平新时代中国特色社会主义思想为指导，贯彻落实习近平总书记对法治宣传教育工作作出的重要指示精神，加强宪法宣传教育，弘扬宪法精神，共同谱写新征程上宪法实践新篇章。&lt;/p&gt;&lt;p&gt;　　李鸿忠指出，要准确把握我国宪法性质和地位，增强宪法自觉，确保宪法发展和宪法实践的正确政治方向。要坚定宪法自信，自觉做宪法的忠实崇尚者、自觉遵守者、坚定捍卫者。要推进宪法宣传教育常态化长效化，推动全社会尊崇宪法、学习宪法、遵守宪法、维护宪法、运用宪法。要坚持党的领导、人民当家作主、依法治国有机统一，确保宪法得到全面贯彻和有效实施，更好发挥宪法在治国理政中的重要作用。&lt;/p&gt;&lt;p&gt;　　全国人大常委会副委员长张庆伟出席报告会。全国人大宪法和法律委员会主任委员信春鹰作报告。&lt;/p&gt;&lt;p&gt;　　中央和国家机关有关部门负责同志，全国人大常委会机关党组成员、副秘书长，各专门委员会、常委会工作委员会负责同志，全国人大代表，基层立法联系点代表，在京部分大学师生和专家学者约500人参加报告会。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 李鸿忠出席并讲话 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194820&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194820.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194820.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 弘扬宪法精神  全面贯彻实施宪法 第十三个国家宪法日报告会在京举行 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194820.html#[04版：要闻] 弘扬宪法精神  全面贯彻实施宪法 第十三个国家宪法日报告会在京举行</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 中央纪委国家监委召开河北暗访调研情况反馈会</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194821.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中央纪委国家监委召开河北暗访调研情况反馈会 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月4日电  （记者史一棋）近期，中央纪委国家监委派出11个工作组，不打招呼、直插村居，用15天时间，深入河北省167个县市区，暗访调研群众身边不正之风和腐败问题集中整治情况。12月4日，中央纪委国家监委向河北省市两级纪委监委反馈情况，中共中央书记处书记、中央纪委副书记刘金国出席会议并讲话。&lt;/p&gt;&lt;p&gt;　　刘金国说，集中整治抓了近三年，各方面反响很好，但群众切身感受如何、还有什么期待和建议，下步怎样抓更好，光在办公室看材料不行。从调研看，河北集中整治成效明显，同时问题也不少，有些还很突出。河北要狠抓整改，实打实解决问题，努力把“样本”变成“样板”。其他地方也要举一反三改进工作。&lt;/p&gt;&lt;p&gt;　　刘金国强调，三年集中整治只是开始，转入常态化后还要毫不放松抓下去。要深入学习贯彻习近平党建思想和党的二十届五中全会精神，保持整治力度不减、盯住突出问题不放，下更大气力抓好县乡村，从严从实推进案件查办、项目整治、民生信访化解等工作，确保集中整治大见成效、常态整治良好开局。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194821&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194821.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194821.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中央纪委国家监委召开河北暗访调研情况反馈会 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194821.html#[04版：要闻] 中央纪委国家监委召开河北暗访调研情况反馈会</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 使命在肩  法治在心</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194822.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 使命在肩  法治在心 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——“二〇二六年度法治人物”群像扫描 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  张  璁&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　12月4日，中央依法治国办、司法部、全国普法办和中央广播电视总台共同主办的“宪法的精神  法治的力量——2026年度法治人物”专题节目播出，揭晓了10位“2026年度法治人物”。&lt;/p&gt;&lt;p&gt;　　中国人民大学法学院院长杨东是其中之一。近年来，杨东系统开展习近平法治思想国际传播的理论研究，并推动了一系列具有开创性的国际传播实践。“我们研发了‘涉外法治大模型’，搭建起习近平法治思想对外传播的数字桥梁。”杨东说，要始终致力于构建中国数字法学自主知识体系，推动中国法治话语进入国际学术主流。&lt;/p&gt;&lt;p&gt;　　广大法治工作者积极践行习近平法治思想，秉持法治信仰、强化责任担当，以法治力量切实保障人民群众的获得感、幸福感、安全感。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　用法治保障人民安居乐业&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　扎根雪域高原十余载，以马背为庭、以草场为台，四川省德格县人民法院副院长三郎仁青，被牧区群众亲切称为“马背法官”。&lt;/p&gt;&lt;p&gt;　　甘孜牧区地广人稀、群山阻隔，偏远牧点往返法庭动辄一整天。三郎仁青始终马鞍驮国徽、背包装案卷，不畏风雪严寒，主动把庭审现场、法律服务送到牧民家门口。&lt;/p&gt;&lt;p&gt;　　多年来，他开展巡回庭审、上门调解近百次，办理草场权属、牲畜交易、老人赡养等牧区高频纠纷1000余件，用公正裁判回应群众每一份期盼。&lt;/p&gt;&lt;p&gt;　　法治为民，就是要积极回应人民群众新要求新期待，用法治保障人民安居乐业。&lt;/p&gt;&lt;p&gt;　　靠着把基层治理力量拧成一股绳，河南省淇县综治中心党支部书记、主任李军海，推动啃下了13起多年悬而未决的“骨头案”。&lt;/p&gt;&lt;p&gt;　　调解贯穿法治审查全程，老百姓遇到矛盾纠纷到综治中心“找个说法”成为常态；带领团队自主研发“一站式矛盾纠纷多元化解信息化平台”，让法治过程“看得见、摸得着”……李军海推进综治中心规范化建设时，带头编纂《淇县综治中心工作规范》等4部业务用书，为全国综治领域法治标准化提供了“县域样本”。&lt;/p&gt;&lt;p&gt;　　“法治是最好的营商环境。”湖北省荆州市司法局行政执法协调监督科科长连进军说，今年《行政执法监督条例》的施行，是推动基层行政执法从粗放式监管向精准化、规范化治理转型的一个契机。&lt;/p&gt;&lt;p&gt;　　从推行“首违不罚+公益减罚+轻微速罚”新模式，通过柔性执法为经营主体减负松绑，到依托“综合查一次”“扫码入企”数字化改革，实现涉企检查频次同比下降约38%，连进军推动监督流程标准化规范化，相关成果从“单点示范”走向“全域普及”。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　在法治一线维护公平正义&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　公正是法治的生命线。&lt;/p&gt;&lt;p&gt;　　轰动全国的权健传销案因法律关系错综复杂、涉案会员多达400余万人、涉案金额超过300亿元备受关注。面对这块难啃的“硬骨头”，天津市武清区人民检察院副检察长谢文凯带领团队研读180余册案卷资料，在抽丝剥茧、细致分析、查明真相的基础上，形成长达70万字的审查报告，高质效完成案件办理。&lt;/p&gt;&lt;p&gt;　　勇于担当作为，敢啃大案要案。近年来，谢文凯指导并办理各类刑事案件1000余件，涉案1400余人，审查逮捕和审查起诉准确率均达100%，让人民群众在每一起司法案件中感受到公平正义。&lt;/p&gt;&lt;p&gt;　　事关群众切身利益，半步不能退让。13年来，山东省枣庄市公安局环境食品药品犯罪侦查支队三大队教导员李铮，始终坚守在守护生态及群众饮食用药安全的办案一线。&lt;/p&gt;&lt;p&gt;　　2022年，李铮梳理发现类案线索，通过半年的缜密经营，一举侦破全国首例团伙实施干扰大气在线监测污染环境案件，有力揭露了环保企业自动监测数据弄虚作假的行业“潜规则”。今年初，他依托大数据与人工智能技术，围绕私屠滥宰、打药注水、买卖虚假动检证明3类生猪领域高频犯罪，成功搭建模型，累计预警线索39条，先后侦破一系列大要案件。&lt;/p&gt;&lt;p&gt;　　当我国公民和企业越来越多走向世界，在海外善用法治手段维护权益愈发重要。&lt;/p&gt;&lt;p&gt;　　北京市中伦律师事务所合伙人刘相文长期深耕跨境诉讼与国际仲裁，先后在全球数十个国家的法院及国际仲裁机构代理案件或出庭，全力维护中国企业海外权益。在某中资企业跨境纠纷案中，他率领团队坚持多国法律并用、诉讼仲裁结合、国际谈判协同等策略，最终促使对方以双方满意的条件达成和解，有效维护了境外国有资产安全。&lt;/p&gt;&lt;p&gt;　　多年来，刘相文还率团队累计撰写数百万字研究成果，为国家涉外法治政策制定等提供重要决策参考。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　普法为了人民、依靠人民、服务人民&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　在那拉提草原深处的毡房里，奶茶飘香，巴给娜·塔依尔正向牧民逐条讲解民族团结进步促进法。&lt;/p&gt;&lt;p&gt;　　巴给娜·塔依尔是新疆维吾尔自治区新源县那拉提镇人大主席、基层立法联系点负责人，此前草案征求意见期间，她带着“马背普法队”深入夏牧场、冬窝子，把“民族团结进步创建”“权益保障”等法律术语翻译成牧民听得懂的家常话；法律颁布后，她又将条文编成冬不拉弹唱，让牧民明白民族团结既是情感纽带，更是法律权利和义务。&lt;/p&gt;&lt;p&gt;　　普法为了人民、依靠人民、服务人民。&lt;/p&gt;&lt;p&gt;　　23年坚守教育矫治主战场，河南省第二强制隔离戒毒所教育科一级警长王妙丽始终坚持法治矫治为先、人文关怀为辅，创新构建了“法律认知—危害警示—戒治规划”三位一体的法治教育方法体系，引导戒毒人员在情理法交融辨析中认清毒品违法本质、树立守法意识。&lt;/p&gt;&lt;p&gt;　　常年奔走校园街巷、网吧等场所，王妙丽累计走进300余所中小学、400余家机关企事业单位开展禁毒宣讲，线上线下普法受众突破36万人次。“坚决做到毒品隐患蔓延到哪里，禁毒法治宣传就跟进覆盖到哪里。”王妙丽说。&lt;/p&gt;&lt;p&gt;　　一个背包、一本法律书、一双沾满黄土的胶鞋，是宁夏回族自治区固原市西吉县司法局兴隆司法所所长马生强常年不离身的三件“宝贝”。&lt;/p&gt;&lt;p&gt;　　30年来，马生强扎根乡土司法一线，走出了一条属于大山深处的“普法路”：小板凳一摆，乡亲们团团围坐，这是他独创的“庭院法治课”；把调解现场、灾害处置现场、维权援助现场变成流动的法治课堂，做到处理一案、教育一片；手把手教会基层骨干简单实用的法律知识，把法治能力交到群众手中……&lt;/p&gt;&lt;p&gt;　　“普法这条路，我要一直走下去。”马生强说。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  张  璁&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——“二〇二六年度法治人物”群像扫描 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194822&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194822.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194822.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 使命在肩  法治在心 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194822.html#[04版：要闻] 使命在肩  法治在心</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 毛纳村，与雨林共生（美丽中国行·探访海南热带雨林国家公园）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194823.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 毛纳村，与雨林共生（美丽中国行·探访海南热带雨林国家公园） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  李红梅  孙海天&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　五指山脚下，云雾缭绕，一座黎族村落静卧在雨林怀抱中。这里是海南省五指山市水满乡毛纳村。黎语里，“毛纳”意为物产丰富、硕果累累的地方。&lt;/p&gt;&lt;p&gt;　　毛纳村九山半水半分田。2021年，海南热带雨林国家公园设立，村里80％以上的村域面积划入国家公园。&lt;/p&gt;&lt;p&gt;　　不能再靠山吃山，如何守着雨林谋发展？我们走进毛纳村，寻找答案。&lt;/p&gt;&lt;p&gt;　　走到村口，用茅草做屋顶的游客中心格外引人瞩目。游客中心里，黎族竹竿舞表演、黎族鼻箫表演、黎锦非遗手艺展示等文旅项目，吸引着一拨拨游客进村观看、体验。&lt;/p&gt;&lt;p&gt;　　“五指山生态优美，负氧离子高，村庄有浓郁的黎族文化底蕴。同时，村里家家户户有茶园，我们便开始发展生态旅游、茶产业。当然，首要的是守护好雨林生态。”毛纳村驻村第一书记刘浩然说。&lt;/p&gt;&lt;p&gt;　　清晨，毛纳村村民王大德套上胶鞋，跨上摩托车，往山里去。一把清障刀、一瓶水，是他的巡山标配。&lt;/p&gt;&lt;p&gt;　　4年前，王大德当上了海南热带雨林国家公园管理局五指山分局水满管理站护林员，负责巡护3800亩雨林。“我们每人每月至少要上山巡护22天。”王大德说。&lt;/p&gt;&lt;p&gt;　　巡山看什么？看是否有毁林开垦、盗伐林木、放钩、野外住棚、放牧、采集林下资源等情况，一旦发现情况，立马打开手机里的“雨林巡护”APP，拍照、定位，一键上报。&lt;/p&gt;&lt;p&gt;　　早年间，村里人靠山吃山，砍柴烧饭、进山采药、开荒种地。2022年，赶上新招2名护林员，王大德立即报名，成了一名护林员。&lt;/p&gt;&lt;p&gt;　　很多村民像王大德一样，从靠山吃山到护山巡山，从雨林索取者变成雨林守护者。&lt;/p&gt;&lt;p&gt;　　在五指山片区，90％以上的护林员由周边村民担任。设立5年来，海南热带雨林国家公园优先选聘1593名当地居民担任生态管护员。&lt;/p&gt;&lt;p&gt;　　护林有补助，守林有收益。毛纳村村民每年可领取人均650元的生态补贴，村里还推行森林生态效益补偿、国家公园地役权试点及生态积分制，把保护生态与群众利益连在一起。&lt;/p&gt;&lt;p&gt;　　当了4年多护林员，王大德有真切的感受：雨林保护好了，地下水多了，茶叶长势也更好了：“我们守的不仅是山，也是留给子孙后代的绿色银行。”&lt;/p&gt;&lt;p&gt;　　村道旁的“和茹手工茶坊”里，村民王柏和、王菊茹夫妇俩正在向游客介绍茶坊的手工红茶：“我们种的是大叶茶，种的时候不用农药化肥，茶园除的草直接放在茶田里做肥料，我们村的茶叶都是纯天然、有机的。”王柏和家里有48亩茶园，一年纯收入能达到三四万元。&lt;/p&gt;&lt;p&gt;　　毛纳村的山坡上，茶树一丛丛长在林木之间。据介绍，在雨林之下种茶叶，林下有70％以上的自然遮阴，在这种环境下种茶，不会破坏生态环境，茶叶长势好，产量也能得到保障。&lt;/p&gt;&lt;p&gt;　　今年起，毛纳村所在的水满乡全域推行零激素、零化肥、零地膜、零化学农药、零除草剂的“五零”绿色生态农业模式。毛纳村采用“村委会+企业+合作社+农户”模式，统一技术、统一管理，全村茶园从600多亩扩至3388亩。茶产业成为村民主要收入来源之一。&lt;/p&gt;&lt;p&gt;　　“父辈们是水满乡第一批种茶人，我18岁就开始种茶、制茶。种了30多年的茶，从没想过能靠茶叶过上今天的好日子。”王菊茹说。&lt;/p&gt;&lt;p&gt;　　守着“不拆房、不砍树、不占田”的底线，村里修起采摘步道和茶园观景平台，办起早春茶开采节，游客可以采茶、制茶、品茶，还能体验黎锦、黎陶等非遗手艺。“近两年游客越来越多，日子蒸蒸日上。”国家级非遗项目黎族传统纺染织绣技艺省级代表性传承人刘伟童说。&lt;/p&gt;&lt;p&gt;　　2025年，毛纳村接待游客22.08万人次，实现旅游收入1104.01万元，农民人均可支配收入、村集体收入连年增长。&lt;/p&gt;&lt;p&gt;　　“当生态保护与经济收益相互联结，生态优势转化为经济优势，村民会自发守护雨林生态，真正把雨林当成自己的家。”刘浩然说。&lt;/p&gt;&lt;p&gt;　　护好一片林，种好一片茶，生态产业化、产业生态化，毛纳村蹚出一条与国家公园和谐共生的路径。&lt;/p&gt;&lt;p&gt;　　（孔诗文、环球时报记者唐亚参与采写） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  李红梅  孙海天&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194823&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194823.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194823.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 毛纳村，与雨林共生（美丽中国行·探访海南热带雨林国家公园） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194823.html#[04版：要闻] 毛纳村，与雨林共生（美丽中国行·探访海南热带雨林国家公园）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] “社区公司”担起民生小事（奋进“十五五” 一线见闻）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194824.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 广东江门市探索便民服务新路径 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; “社区公司”担起民生小事（奋进“十五五” 一线见闻） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  姜晓丹&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　创新社区集成服务模式，推动品牌化标准化发展。&lt;/p&gt;&lt;p&gt;　　——摘自“十五五”规划纲要  &lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　天色已晚，厨房里的水管突然坏了，水漫到了客厅。家住广东江门市蓬江区白沙街道象山社区的谭伯遇到麻烦，他赶紧拨打社区公告栏上的电话。&lt;/p&gt;&lt;p&gt;　　10多分钟后，维修工王师傅带着工具到场，麻利地换好管线，材料和工钱只收40元。“要是从外面找人，上门费都不止这个数。”谭伯对服务的性价比感到满意。&lt;/p&gt;&lt;p&gt;　　王师傅也是社区居民，受聘于象山·善邻社区服务有限公司。这是一家在2025年开始运营的“社区公司”，由社区党委书记刘晓梅担任法人代表，办公场地就设在社区党群服务中心。&lt;/p&gt;&lt;p&gt;　　“社区比较老旧，基础设施不够完善，便民服务能力偏弱。”刘晓梅介绍，像是更换楼道扶手、维修公共设施等事情，过去常因为经费问题无法及时解决，“群众的事不能等，我们得自己想办法。”&lt;/p&gt;&lt;p&gt;　　在此背景下，“社区公司”应运而生。其服务内容共8类46项，分为“两张清单”，即包含保洁维修、照护医疗等项目的有偿服务清单，以及包含情感关怀、法律援助等项目的无偿服务清单。因为致力于解决群众的日常诉求，把烦心事办成暖心事，它也被街坊们亲切地唤作“婆婆妈妈公司”。&lt;/p&gt;&lt;p&gt;　　服务力量从哪里来？来自公司搭建的两个平台：一个是便民服务人才库，由社区内有专长、有空闲的居民构成，就近匹配需求、提供服务，费用比市场价低一截；另一个是与外部机构合作打造的专业服务平台，可提供社区内部无法解决的服务，公司居间收取一定的服务费，全部用于社区公益。服务品质如何保障？有一套摊在阳光下的机制：商家准入、重要事项、大额支出，都要请居民们一起商议、决策。&lt;/p&gt;&lt;p&gt;　　“公司运行以来营收约96万元，从中收取的服务费是9.5万元。”刘晓梅介绍，得益于这笔服务费，以往因缺钱维修而搁置的广角镜破损、扶手松动等问题都逐一得到了解决。&lt;/p&gt;&lt;p&gt;　　除了解决社区公共服务难题、居民家中急难，居民还能在党群服务日享受公司提供的免费理发、测血压等服务。“有什么事情和需要，能找着人，心里踏实。”谭伯说。&lt;/p&gt;&lt;p&gt;　　以象山社区的经验为借鉴，白沙街道已在多个社区构建起各具特色的服务品牌。以蓬江区为代表，“婆婆妈妈公司”的经验正在江门市的大街小巷推广开来。&lt;/p&gt;&lt;p&gt;　　对于江门市基层的这一创新探索，广东省委社会工作部相关负责人表示：“这类社区社会企业的创设，根本出发点是更好地服务百姓，把民生小事办到群众心坎上。”接下来，广东省委社会工作部将继续做好引导和支持，及时总结实践经验、完善配套措施，推动社区社会企业在规范轨道上健康发展，为基层治理注入更多动力。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  姜晓丹&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 广东江门市探索便民服务新路径 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194824&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194824.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194824.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; “社区公司”担起民生小事（奋进“十五五” 一线见闻） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194824.html#[04版：要闻] “社区公司”担起民生小事（奋进“十五五” 一线见闻）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 从难题中看到良机（编辑手记）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194825.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 从难题中看到良机（编辑手记） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							余  璇&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　家庭服务、小区维护，是千家万户的关心事。在许多社区，因为缺乏管理或经费，这类民生需求难以得到有效满足。广东江门市的一批“社区公司”，请有能力的社区居民与市场机构提供服务，公司居间收取的费用则反哺社区公益，可谓一举多得。&lt;/p&gt;&lt;p&gt;　　难题往往蕴藏良机。一边是居民的急难愁盼，一边是能人的赋闲待岗，“社区公司”牵线撮合，就使这道难题成了解决那道难题的契机。这正是坚持系统观念、把工作融会贯通起来的结果。&lt;/p&gt;&lt;p&gt;　　别具慧眼，才能从难题中看到良机。常规视角孤立看，诉求即是麻烦；转换视角通盘看，短板可变抓手。善于抽丝剥茧、综合施策，仔细观察事物之间的内在联系，就更有可能发现良机、打开局面，让难题在实干巧干中迎刃而解。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;余  璇&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194825&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194825.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194825.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 从难题中看到良机（编辑手记） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194825.html#[04版：要闻] 从难题中看到良机（编辑手记）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 图片报道</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194826.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 图片报道 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/7a92112b-ed46-48cb-9bd4-5b66ab7a2d91.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p&gt; 　　日前，福建省平潭综合实验区公安局君山支队民警联合女警宣讲团宣讲员，登上辖区流水村海上养殖渔排，开展“弘扬宪法精神  护航海上平安”主题普法活动，向渔民宣讲宪法知识，引导渔民尊法学法守法用法。&lt;/p&gt;&lt;p&gt;　　谢贵明摄（人民视觉） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194826&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194826.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194826.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 图片报道 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194826.html#[04版：要闻] 图片报道</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 一版责编：杨  旭  栾心怡  赵川博 二版责编：林  琳  祁嘉润  陶宇彬 三版责编：吴  刚  周  輖  谢佳宁 四版责编：袁振喜  张雪妍  马志远</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194827.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 一版责编：杨  旭  栾心怡  赵川博 二版责编：林  琳  祁嘉润  陶宇彬 三版责编：吴  刚  周  輖  谢佳宁 四版责编：袁振喜  张雪妍  马志远 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194827&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194827.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194827.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 一版责编：杨  旭  栾心怡  赵川博 二版责编：林  琳  祁嘉润  陶宇彬 三版责编：吴  刚  周  輖  谢佳宁 四版责编：袁振喜  张雪妍  马志远 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194827.html#[04版：要闻] 一版责编：杨  旭  栾心怡  赵川博 二版责编：林  琳  祁嘉润  陶宇彬 三版责编：吴  刚  周  輖  谢佳宁 四版责编：袁振喜  张雪妍  马志远</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 在纪念杨汝岱同志诞辰100周年座谈会上的讲话</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194828.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 在纪念杨汝岱同志诞辰100周年座谈会上的讲话 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; （2026年12月4日） &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							胡春华&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;同志们，朋友们：&lt;/p&gt;&lt;p&gt;　　今天，我们怀着十分崇敬的心情在人民大会堂座谈纪念杨汝岱同志诞辰100周年，深切缅怀他的生平业绩，追思和学习他的革命精神、崇高品德和优良作风。&lt;/p&gt;&lt;p&gt;　　刚才，全国政协办公厅、中央党史和文献研究院、四川省有关负责同志作了发言，追忆了杨汝岱同志的光辉一生，表达了诚挚的怀念之情。&lt;/p&gt;&lt;p&gt;　　杨汝岱同志是中国共产党的优秀党员，久经考验的忠诚的共产主义战士，我国农业和经济建设战线的杰出领导人，中国共产党第十三届中央政治局委员，中国人民政治协商会议第八届、九届全国委员会副主席，中共四川省委原书记。他对共产主义理想坚贞不渝，对党和人民无限忠诚，为社会主义革命和建设、为改革开放和社会主义现代化建设事业奉献了毕生精力。&lt;/p&gt;&lt;p&gt;　　杨汝岱同志赤诚爱党报国，始终保持共产党人的政治本色。在青年时代，杨汝岱同志就接受进步思想，追求革命真理，于1952年8月加入中国共产党。此后无论身处顺境还是逆境，无论经历怎样的艰难险阻和风雨考验，他都初心不改、使命不怠，理想信念从未产生动摇。即使在“文化大革命”期间受到冲击和批斗，他仍坚持党的原则、坚持真理，充分体现了共产党人的高尚品格和革命气节。在四川工作期间，他坚定不移贯彻执行党的“一个中心、两个基本点”基本路线，时刻把党的事业和人民群众的利益放在第一位，带领四川人民艰苦奋斗、苦干实干。在1989年春夏之交的政治风波中，他旗帜鲜明、立场坚定，坚决贯彻党中央的重大决策，积极维护四川的政治和社会稳定，在看望成都高校复课师生时，勉励广大师生要“认真学习小平同志的重要讲话，旗帜鲜明地支持党中央的英明决策，更好地完成党和人民交给的学习任务，把自己培养成建设社会主义的合格人才”。1993年至2003年，在担任全国政协副主席、党组成员期间，他坚定不移坚持党对人民政协的领导，认真贯彻党中央关于统一战线的理论方针政策，强调要“坚持政协的性质、职能和特点，明确大的是非原则，不比不套，牢牢掌握正确的政治方向”，为巩固和发展中国共产党领导的多党合作和政治协商制度作出积极贡献。退出领导岗位后，他始终以共产党员的标准严格要求自己，始终同党中央保持高度一致。进入中国特色社会主义新时代后，他坚决维护习近平总书记党中央的核心、全党的核心地位，坚决维护党中央权威和集中统一领导。&lt;/p&gt;&lt;p&gt;　　杨汝岱同志勇于探索创新，积极投身社会主义现代化建设事业。20世纪70年代，在担任四川省仁寿县县委书记期间，杨汝岱同志便经常走村入户，深入农业第一线参加劳动、领导生产。针对仁寿县“十年九旱，水贵如油”的状况，他带领全县干部群众修建黑龙滩水库，为上百万人提供生活生产用水，结束了当地用水严重短缺的历史，为全县经济建设和发展奠定了坚实基础。他通过详实调研和深入实践，提出“三三见九不如二五一十”（三季总产900斤不如两季总产1000多斤）的粮食生产改革措施，得到四川省委的采纳并推广，为提高全省粮食生产水平提供了宝贵经验。在担任四川省委领导职务期间，他紧紧围绕经济建设这个中心，大胆进行农村改革和城市改革，大力推行“放宽政策，让农民休养生息”方针，努力减轻农民负担，积极推行联产承包到组、到户的责任制，纠正一些地方对群众自发实行包产到户“纠偏”的做法，为四川省实行家庭联产承包责任制做了大量开创性工作。他提出“城乡一盘棋、工业两手抓、农村三句话”的经济工作方针，谋划“依托两市、先抓两线、开发两翼、带动全省经济上台阶”的区域经济战略布局，实行“借船出海、借边出境”的对外开放方针，为推动四川经济社会发展做了大量富有成效的工作。他还提出川、桂、滇、黔、藏五省（区）和成、渝两市联合共建出海大通道、联合走向东南亚的建议，得到党中央的重视和支持，推动了我国西南地区与东南亚国家的开放合作。他对扶贫事业倾注大量心血，积极倡导开发扶贫并推动设立“四川省黔江地区”，为探索改变农村贫困面貌的新路子作出了开拓性贡献。&lt;/p&gt;&lt;p&gt;　　杨汝岱同志坚持团结民主，致力推动统一战线和人民政协事业发展。在担任全国政协领导职务期间，杨汝岱同志坚持党的领导、统一战线、协商民主有机结合，积极推动人民政协事业和多党合作事业发展。他指出，“人民政协是由各党派、人民团体、各族、各界代表人士组成的，是团结各界、协商问题、听取意见、协调关系的重要渠道”。他坚持围绕中心、服务大局履职尽责，经常深入基层视察调研，组织委员围绕农业生产、铁路建设、扶贫开发、水资源保护及利用、农业生态环境和农村经济等建言献策，向中央提出了很多有分量的意见和建议。他积极宣传贯彻党的民族政策，引导委员围绕少数民族地区生态环境保护和经济社会发展献计出力，在参加全国政协九届四次会议委员联组讨论时强调“我国56个民族都是中华民族大家庭的一员，各民族一律平等，互相尊重，和睦相处，团结在中国共产党的周围，在中国共产党的领导下，共同为中国的革命和建设作出贡献”。他用心用情做好团结联谊工作，同各民主党派和无党派人士肝胆相照、合作共事，高度重视民主党派和无党派人士的提案、发言，为他们在政协履行职责搭建平台、创造条件。他还积极开展政协对外友好交往工作，先后访问叙利亚、利比亚、也门、澳大利亚、新西兰等国家，多次会见来访的外国政要、知名人士，为加深世界各国对中国的了解和认识，促进中国与世界各国的友好往来贡献力量。&lt;/p&gt;&lt;p&gt;　　同志们、朋友们！&lt;/p&gt;&lt;p&gt;　　杨汝岱同志的一生，是革命的一生、战斗的一生、全心全意为人民服务的一生，是为党和人民无私奉献的一生，是追求真理、献身共产主义事业的一生。他的革命精神和崇高品德值得永远铭记，更值得我们学习传承。&lt;/p&gt;&lt;p&gt;　　——我们要学习杨汝岱同志信念坚定、对党忠诚的政治品格。在近70年的革命生涯中，杨汝岱同志对共产主义理想坚贞不渝，对党和人民无限忠诚，表现出一名共产党员的孜孜追求和崇高境界。他具有坚强的党性，严守党的政治纪律和政治规矩，坚持原则、明辨是非，严于律己、清正廉洁，在长期奋斗中表现出坚韧不拔的革命意志。我们纪念杨汝岱同志，就是要不忘初心、牢记使命，坚定对马克思主义的信仰、对共产主义的信念、对中国特色社会主义的信心，坚持党的基本理论、基本路线、基本方略，不断提高政治判断力、政治领悟力、政治执行力，坚定维护习近平总书记党中央的核心、全党的核心地位，始终在思想上政治上行动上同以习近平同志为核心的党中央保持高度一致，不折不扣把党中央决策部署落到实处。&lt;/p&gt;&lt;p&gt;　　——我们要学习杨汝岱同志实事求是、开拓创新的科学精神。杨汝岱同志坚持一切从实际出发，按客观规律办事，把调查研究作为决策的基本功，面对复杂多变的形势和各种困难挑战，不畏惧、不退缩，积极适应时代发展要求转变思维方式，不断尝试新的方法和途径。他曾说，“办一切事情都要从我国生产力落后的实际状况出发，从社会主义初级阶段的基本国情出发，量力而行、积极进取，把我们的伟大事业不断推向前进”。我们纪念杨汝岱同志，就是要坚持不懈用习近平新时代中国特色社会主义思想凝心铸魂，坚持把马克思主义基本原理同中国具体实际相结合、同中华优秀传统文化相结合，勇于坚持真理，善于守正创新，以前所未有的历史主动精神、历史创造精神，蹄疾步稳推动进一步全面深化改革，坚定不移扩大高水平对外开放，为中国式现代化注入强大动力和蓬勃活力。&lt;/p&gt;&lt;p&gt;　　——我们要学习杨汝岱同志心系基层、情系人民的赤子情怀。杨汝岱同志在基层经历多个工作岗位的扎实历练，积累了丰富的群众工作经验，培养了与人民群众的深厚感情。他十分关心欠发达地区人民群众生产生活，经常轻车简从深入基层、深入群众，诚心诚意帮群众办实事、解难题，以实际行动诠释了全心全意为人民服务的宗旨。他曾说，“基层是党的事业的基础”，“关心基层，就是领导要经常深入下去，调查研究，听取真实情况，帮助解决实际问题，及时改进我们的工作和作风”。我们纪念杨汝岱同志，就是要坚持以人民为中心的发展思想，树立和践行正确政绩观，走好新时代党的群众路线，把人民对美好生活的向往作为奋斗目标，做到“民有所呼、我有所应”，在发展中保障和改善民生，扎实推进全体人民共同富裕，让人民群众获得感成色更足、幸福感更可持续、安全感更有保障。&lt;/p&gt;&lt;p&gt;　　——我们要学习杨汝岱同志发扬民主、团结共事的优良作风。杨汝岱同志坚持中国共产党领导的多党合作和政治协商制度，作风民主，宽厚待人，团结同志，把民主协商的精神贯彻于各项工作之中，善于听取不同意见，调动和发挥各方面积极性。他曾说，“搞市场经济既是新事，也是难事，所以我们要认真听取各界人士的意见，及时反映社情民意，多做理顺情绪，化解矛盾，促进团结，维护稳定的工作”。我们纪念杨汝岱同志，就是要坚定不移走中国特色社会主义政治发展道路，发展全过程人民民主，发挥人民政协作为专门协商机构作用，有效组织参加政协的各党派团体和各族各界人士共商国是，在尊重多样性中寻求一致性，努力寻求最大公约数、画出最大同心圆，持续巩固和发展全体中华儿女大团结，为推进中国式现代化广泛凝聚人心、凝聚共识、凝聚智慧、凝聚力量。&lt;/p&gt;&lt;p&gt;　　同志们、朋友们！今天，中国人民正在意气风发推进中国式现代化建设，实现中华民族伟大复兴进入不可逆转的历史进程，革命先辈们为之奋斗的伟大理想正在变为美好现实。让我们更加紧密地团结在以习近平同志为核心的党中央周围，全面贯彻习近平新时代中国特色社会主义思想，深刻领悟“两个确立”的决定性意义，增强“四个意识”、坚定“四个自信”、做到“两个维护”。深入贯彻党的二十大和二十届历次全会精神，认真落实五中全会部署，同心同德、勇毅前行，为以中国式现代化全面推进强国建设、民族复兴伟业而团结奋斗！&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;胡春华&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; （2026年12月4日） &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194828&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194828.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194828.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 在纪念杨汝岱同志诞辰100周年座谈会上的讲话 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194828.html#[05版：要闻] 在纪念杨汝岱同志诞辰100周年座谈会上的讲话</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 中央精神文明建设办公室发布二〇二六年第四批“中国好人榜”</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194829.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中央精神文明建设办公室发布二〇二六年第四批“中国好人榜” &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月4日电  （记者何思琦）12月4日，“中国好人榜”发布仪式在浙江省湖州市安吉县余村村党建广场举办，现场揭晓2026年第四批“中国好人榜”。经各地推荐、网友评议和专家评审等环节，共有149名助人为乐、见义勇为、诚实守信、敬业奉献、孝老爱亲身边好人光荣上榜。&lt;/p&gt;&lt;p&gt;　　这批上榜好人中，有自费千里赴灾区抗洪、负重运送物资不幸牺牲的29岁铁路职工党鑫蕊；有在洪水中两度救人、把生的机会留给乡邻的壮族村民何启忠；有20年守诺治山、誓把荒山变成“聚宝盆”的林草专家闫振国；有四十余载植绿毛乌素、书写治沙友谊故事的殷玉珍；有扶老育幼四十余载、以真情浇灌民族团结之花的肉先古丽·曼哈买提。他们皆是普通人，以本心行善、以微光聚力，生动彰显新时代崇德向善的文明底色。活动现场，此前上榜的中国好人黄峰、雷甜甜、白鹤江、刘明旺、胡奇卉、鲍新民分享了感人事迹，并与全国道德模范和“新时代好少年”等进行交流互动。&lt;/p&gt;&lt;p&gt;　　本次发布仪式由中央精神文明建设办公室主办，中国精神文明网、电影频道节目中心、中共浙江省委宣传部（浙江省精神文明建设办公室）承办，中共湖州市委宣传部（湖州市精神文明建设办公室）协办。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194829&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194829.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194829.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中央精神文明建设办公室发布二〇二六年第四批“中国好人榜” &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194829.html#[05版：要闻] 中央精神文明建设办公室发布二〇二六年第四批“中国好人榜”</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 2026中国正能量网络精品征集展播活动启动</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194830.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 2026中国正能量网络精品征集展播活动启动 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月4日电  由中央网信办主办的2026中国正能量网络精品征集展播活动12月4日启动。活动将征集、遴选、展播一批2026年1月1日至12月31日期间涌现的主题鲜明、创意新颖、网民喜爱、产生广泛影响的正能量网络精品，充分发挥正能量激励人、鼓舞人、引领人的重要作用。&lt;/p&gt;&lt;p&gt;　　据悉，今年的活动着眼丰富网络优质内容供给，做强主流思想舆论，进一步优化组织方式，调动多元主体广泛参与，最终将选出文字、图片、音视频、专题专栏、主题活动、AI创作六大类共计610件网络精品，并在此基础上进一步选出各类别中国正能量十佳网络精品。&lt;/p&gt;&lt;p&gt;　　中央网信办网络传播局负责人表示，活动将持续发挥网络内容建设领域示范引领作用，引导广大创作者深耕内容、锻造精品，为奋进新征程、建功新时代凝聚强大精神动能。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194830&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194830.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194830.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 2026中国正能量网络精品征集展播活动启动 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194830.html#[05版：要闻] 2026中国正能量网络精品征集展播活动启动</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 涉企乱收费咋治？有“办法”（经济时评）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194831.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 涉企乱收费咋治？有“办法”（经济时评） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							林丽鹂&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　面对“乱收费”，企业不必再为“该不该交、能不能拒”反复权衡，可以更有底气地说“不”&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　涉企收费监管，企业和百姓关心，党中央、国务院高度重视。近日，市场监管总局、财政部联合印发《涉企收费违法行为处理办法》，自2027年1月1日起施行。这是第一次把散见于法律法规和国务院政策文件中的相关要求系统性归集起来，标志着涉企收费治理从专项整治迈向常态化长效监管。&lt;/p&gt;&lt;p&gt;　　治理涉企收费，为何法治保障如此重要？先听听企业的心里话：&lt;/p&gt;&lt;p&gt;　　“有些收费也不敢多问，大家都交。”“我们很少投诉、复议、诉讼，追讨太费劲。”&lt;/p&gt;&lt;p&gt;　　信息不对称、议价能力不对称、维权成本与收益不对称，就算有些地方鼓励企业上报遇到的违规收费行为，还是有企业“不会报、不敢报、不愿报”。&lt;/p&gt;&lt;p&gt;　　法治是最好的营商环境，要以规则之治破解涉企收费治理难。&lt;/p&gt;&lt;p&gt;　　办法界定清晰，首次以部门规章形式对涉企收费违法行为作出类型化界定，不仅主体全覆盖，还区分不同收费主体，逐条列明禁止情形，特别是将“变相收费”这一模糊概念拆解为可识别、可核查的具体行为。涉企收费从“糊涂账”变成“明白账”。&lt;/p&gt;&lt;p&gt;　　办法刚性易执行，不仅为企业“减负”，也为企业“撑腰”。面对“乱收费”，企业不必再为“该不该交、能不能拒”反复权衡，可以更有底气地说“不”。以法治稳定性增强发展确定性，给足企业安全感，进一步提振市场信心。&lt;/p&gt;&lt;p&gt;　　办法覆盖全链条，规制重心不局限于“罚”，而是对提醒敦促、监督检查、依法处理、建议整改等作出全流程制度安排。由事后查处向全链条治理延伸，不仅治“已病”，更治“未病”，为企业提供稳定可预期的营商环境。&lt;/p&gt;&lt;p&gt;　　治理涉企收费，关乎处理好政府与市场的关系，关乎维护公平竞争等市场基础制度规则，关乎纵深推进全国统一大市场建设。涉企收费中的地方性、行业性“乱收费”很多是地方保护和行政性垄断造成的，这恰恰就是制约经济循环的堵点卡点。&lt;/p&gt;&lt;p&gt;　　期待办法以法治刚性筑牢涉企收费长效监管之基，为企业减负担、稳预期、强信心。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;林丽鹂&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194831&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194831.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194831.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 涉企乱收费咋治？有“办法”（经济时评） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194831.html#[05版：要闻] 涉企乱收费咋治？有“办法”（经济时评）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 推进基础教育高质量发展有新部署</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194832.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 推进基础教育高质量发展有新部署 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月4日电  （记者闫伊乔）近日，中办、国办印发《关于深入推进基础教育高质量发展的意见》，对基础教育高质量发展作出全面系统部署。4日，教育部召开新闻发布会介绍有关情况。&lt;/p&gt;&lt;p&gt;　　意见提出，到2030年，九年义务教育优质均衡水平显著提升，免费教育范围稳步扩大，普通高中学位供给持续增加，人民群众教育满意度和获得感显著提升；到2035年，基本公共教育服务能力进一步提升，基础教育普及水平和质量稳居世界前列，公平优质、充满活力、中国特色、世界领先的高质量基础教育体系全面建成。&lt;/p&gt;&lt;p&gt;　　针对科技革命与新质生产力对人才培养的新要求，意见提出一系列创新举措：在资源配置上，完善办学标准，科学规划布局，加强师资动态调配；在课程建设上，加强十二年一体化改革设计，稳慎推进人工智能应用及素养教育；在锻造高水平教师队伍上，实施教师发展行动计划，优化岗位结构与待遇保障。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194832&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194832.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194832.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 推进基础教育高质量发展有新部署 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194832.html#[05版：要闻] 推进基础教育高质量发展有新部署</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 兜住最困难的群众  接住最急迫的需求（“十五五”开好局起好步）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194833.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 兜住最困难的群众  接住最急迫的需求（“十五五”开好局起好步） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  吴储岐&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　前阵子，社会救助协理员帮老刘办理了提高补助水平的申请。老刘是内蒙古通辽市辽河镇的村民，几个月前，他把地流转给别人种，家里人均收入比刚领低保时少了。目前，镇民政办已完成审批。&lt;/p&gt;&lt;p&gt;　　老刘和儿子一起生活，以前主要靠种地过日子。今年春节后，一场大病打乱了这个家的生活节奏：老刘确诊肺癌。手术后，收入少了，治病又要花钱，儿子还在备战高考。一头是自己的病，一头是孩子的学业，日子一下子吃紧。社会救助协理员走访时，发现了他家的难处。工作人员随即上门，核实情况、帮忙申请低保。低保审批通过后，父子俩领上了低保金，还获得5184元临时救助，生活有了托底。&lt;/p&gt;&lt;p&gt;　　治病、生活、求学，几重压力叠加；低保、临时救助、医疗救助、教育救助，几项政策合力保障。&lt;/p&gt;&lt;p&gt;　　习近平总书记强调：“对困难群众，我们要格外关注、格外关爱、格外关心，帮助他们排忧解难。”社会救助事关困难群众基本生活和衣食冷暖，是保障基本民生、促进社会公平、维护社会稳定的兜底性、基础性制度安排。&lt;/p&gt;&lt;p&gt;　　7月1日起，《中华人民共和国社会救助法》正式施行，为基本民生保障提供更加坚实的法治支撑。近年来，我国加快健全分层分类社会救助体系，拓展救助范围，完善主动发现机制，发展服务类社会救助，一张兜底保障网越织越密。&lt;/p&gt;&lt;p&gt;　　开局之年，各地进一步完善政策、优化服务。&lt;/p&gt;&lt;p&gt;　　——识别更细，让救助精准起来。&lt;/p&gt;&lt;p&gt;　　广西贺州市八步区铺门镇笛口村，小罗一家住在一座老旧砖房里。爷爷奶奶体弱多病，父亲在广东务工，母亲在当地加工厂打零工，姐姐上大学，妹妹读小学。小罗是重度残疾人，也凭着努力考上了大学。&lt;/p&gt;&lt;p&gt;　　一次数据比对中，当地民政工作人员注意到了小罗的信息。随后，工作人员入户了解他的残疾等级、劳动能力、升学情况，又逐项核实全家人口、就业、收入、支出等情况。按照有关政策，小罗一家被认定为最低生活保障边缘家庭，小罗本人参照“单人户”纳入最低生活保障范围。&lt;/p&gt;&lt;p&gt;　　认定困难群众，不能只看家庭总收入。家有重病、重度残疾成员，刚性支出往往更重；有的家庭收入略高于低保标准，也可能因医疗、教育等支出承压。现实生活中，困难的成因和程度各有不同。把不同困难情形识别得更细，相应的救助政策衔接才能更加及时。&lt;/p&gt;&lt;p&gt;　　近年来，各地完善低保对象、特困人员、低保边缘家庭、刚性支出困难家庭等认定办法，健全低保渐退、就业成本扣减、“单人户”纳入低保等政策措施，推动专项救助向更多困难群众延伸。&lt;/p&gt;&lt;p&gt;　　——向前一步，让服务及时跟上。&lt;/p&gt;&lt;p&gt;　　福建南平市松溪县花桥乡社会事务办工作人员进村入户开展社会救助政策宣传摸排时，得知车上村村民魏某身患重病，需要长期治疗。魏某夫妇年事已高、劳动能力较弱，家中主要靠儿子务农维持生活。持续的医疗支出，让原本不宽裕的家庭愈发吃力。&lt;/p&gt;&lt;p&gt;　　工作人员和村干部掌握情况后，主动上门核实家庭情况，启动救助绿色通道，全程协助办理。随后，魏某一家被纳入农村最低生活保障范围，每月领取806元低保金。&lt;/p&gt;&lt;p&gt;　　从进村入户摸排发现困难，到上门帮办落实保障，救助的脚步往前走了一步。救助关口前移，才能更早发现那些尚未开口的求助。&lt;/p&gt;&lt;p&gt;　　如今，全国低收入人口动态监测信息平台已经建成，依托家庭经济状况核对、监测预警等，加强信息共享和数据比对；乡镇、街道全面建立“一门受理、协同办理”机制，部省市县四级社会救助服务热线达3700多条。&lt;/p&gt;&lt;p&gt;　　——多帮一程，让日子安稳下来。&lt;/p&gt;&lt;p&gt;　　今年以来，山东威海经济技术开发区西苑街道祥台社区居民闫女士一家接连遭遇变故。幼子确诊罕见疾病，需要长期康复治疗。此后不久，一家人在返乡途中遭遇交通事故，丈夫腰部重伤，无法再从事长途货运，家庭主要收入来源中断。医疗、生活、照料的压力一下子压了过来。&lt;/p&gt;&lt;p&gt;　　大数据比对监测到这个家庭医疗支出骤增，系统发出预警。街道工作人员随即上门核实情况、协助申报，闫女士一家被纳入低保保障范围。&lt;/p&gt;&lt;p&gt;　　基本生活有了保障，帮扶又往前走了一程。孩子康复费用较高，工作人员帮助申请1.5万元慈善救助金；了解到孩子上下学接送不便，又链接社会资源，提供每日免费接送服务。&lt;/p&gt;&lt;p&gt;　　低保金、慈善救助、接送服务，对应着这个家庭眼下的难事。&lt;/p&gt;&lt;p&gt;　　困难群众的需求往往相互交织。除了基本生活保障，有的人还需要照护，有的人需要康复、出行等服务，有的家庭需要慈善力量再帮一把。&lt;/p&gt;&lt;p&gt;　　近年来，各地开展服务类社会救助试点，探索建立服务需求评估指标体系、编制服务类社会救助供给清单，推动社会救助向“物质+服务”综合救助拓展。政府救助与慈善帮扶衔接机制不断完善，“救急难”信息对接服务系统加快建设，更多社会力量参与困难群众帮扶。&lt;/p&gt;&lt;p&gt;　　“‘十五五’时期，我们将以贯彻实施社会救助法为契机，进一步健全分层分类的社会救助体系，完善低收入人口动态监测和常态化救助帮扶机制，积极发展服务类社会救助，推动各项救助政策更加精准、可及。”民政部社会救助司相关负责同志表示。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  吴储岐&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194833&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194833.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194833.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 兜住最困难的群众  接住最急迫的需求（“十五五”开好局起好步） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194833.html#[05版：要闻] 兜住最困难的群众  接住最急迫的需求（“十五五”开好局起好步）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 广告</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194835.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 广告 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/6054c324-ebd2-488e-a7b3-fdb810504f42.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194835&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194835.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194835.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 广告 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194835.html#[05版：要闻] 广告</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 广告</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194836.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 广告 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/14c7140a-bac9-4397-84b2-06bf8edd9118.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194836&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194836.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194836.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 广告 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194836.html#[05版：要闻] 广告</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 本版责编：管璇悦  卢  涛  吴沛沛</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194834.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本版责编：管璇悦  卢  涛  吴沛沛 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194834&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194834.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194834.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本版责编：管璇悦  卢  涛  吴沛沛 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194834.html#[05版：要闻] 本版责编：管璇悦  卢  涛  吴沛沛</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：科技·新知] 石头做衣服，看懂玄武岩“变身记”（院士讲科普）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194780.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 石头做衣服，看懂玄武岩“变身记”（院士讲科普） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							徐卫林&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　徐卫林院士。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　李田锐摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/b86f1740-1eb0-4ec8-8d6b-576004d95690.jpg" style="max-width: 100%; white-space: normal;" trigger="hover focus"/&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　玄武岩。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/83ced37b-962b-41ab-8946-c96a4c61fbb0.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　玄武岩卷芯纱成纱原理示意图。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/ca72151e-aa6d-4e27-82ce-fca9c227fcf6.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　玄武岩长丝。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/93bd177c-df9c-4db1-a359-be47be7db96e.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　玄武岩卷芯纺纱线。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/dd4ab799-2a3c-48a0-ae9e-29833546a5dd.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　玄武岩纤维制成的城市消防服。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/61013a9d-8881-4c05-8475-90645ed58fc9.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　玄武岩纤维运动鞋。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　以上图片除署名外均为武汉纺织大学提供&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/3b8a88d4-6429-474b-a9ce-b12d4617fcdf.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　消防员面对火场高温，身上的防护服如何既耐火又轻便？一块灰扑扑的玄武岩，给出一个出人意料的答案：把石头熔化、拉成丝、纺成纱、织成布。本期“院士讲科普”，邀请中国工程院院士、武汉纺织大学党委书记徐卫林，讲述玄武岩纤维如何从嫦娥六号月面国旗“走”到消防员身上，展现纤维新材料领域的突破性成果。&lt;/p&gt;&lt;p&gt;　　——编  者  &lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　熔石成丝，5微米玄武岩纤维可纺可织&lt;/p&gt;&lt;p&gt;　　玄武岩是一种火山岩，过去大多只能被碾碎铺路，价值十分有限。很多人第一次听说“玄武岩能织成布”时，都觉得不可思议：冰冷坚硬的石头，怎么就成了轻薄、能弯折、能上色的布料？&lt;/p&gt;&lt;p&gt;　　要说清这件事，得先认识原料。玄武岩是火山喷发后岩浆冷却形成的硅酸盐岩石，在地壳上分布很广，成分以二氧化硅、氧化铝、氧化铁为主。它本来就是“液态变固态”的产物，重新加热到足够温度会逐步熔化。要把它拉成柔软的丝，靠的是熔体在极细尺度下被快速拉丝并“冻结”成类似玻璃的非晶态结构。&lt;/p&gt;&lt;p&gt;　　点石成布，大致分四步：第一步，把玄武岩矿石粉碎成直径约5毫米的小石子，这时候它跟铺路碎石没什么两样，一吨也就卖几十元钱；第二步，把碎石送进1300—1500摄氏度的熔炉，熔化成液体；第三步最关键，熔融液体从坩埚底部一块铂铑合金漏板的细孔里匀速漏出，下面电机飞速拉扯，进而形成细丝；第四步，丝冷却后涂上浸润剂，再绕上机器，经加捻、纺纱、织造，最终成为布料。&lt;/p&gt;&lt;p&gt;　　有个细节很关键。玄武岩矿石完全熔融后，熔体就像地下涌出的岩浆，温度浮动几十摄氏度，黏度、流动性就会发生巨大变化。熔体要从小孔中流出，再高速牵伸拉成微米级细丝，涉及高温流体力学、熔体表面张力等多重问题，牵伸速度、窑内温度、漏板压力，任何一个参数跑偏，就会出现断丝、并丝、堵板等问题。&lt;/p&gt;&lt;p&gt;　　上千次试验，一点点校准，不断排除变量，我们团队最终摸索出一套“黄金参数”，实现将玄武岩连续稳定拉丝，攻克了关键的工艺难关。如今我们制作的玄武岩纤维直径能达到约5微米，像普通纤维一样可纺可织，具有实用性。&lt;/p&gt;&lt;p&gt;　　刚柔并济，破解耐火与亲肤难题&lt;/p&gt;&lt;p&gt;　　玄武岩纤维能不能真正派上用场，要放到苛刻的环境里检验。航天，就是一个重要的“考场”。&lt;/p&gt;&lt;p&gt;　　嫦娥五号携带的月面国旗，采用的是芳纶为主的新型复合材料。嫦娥六号要面对更久的奔月周期、更极端的月表环境，携带的国旗用什么材料制作才适合？我们团队花了近4年，改用与月壤成分相近的玄武岩，攻克超细纤维的纺丝、纺纱、织造与色彩构建难题，造出只有11.3克的“石头版”国旗。嫦娥六号着陆器携带的五星红旗在月球背面成功展开的那一刻，全世界看到了中国纺织的力量。&lt;/p&gt;&lt;p&gt;　　月面国旗采用的玄武岩纤维追求极轻、抗空间辐照等性能，但这套技术并不能直接照搬来做防护服。原生玄武岩纤维刚性大、脆性高，弯折易产生毛刺，用于贴身布料会扎人，采用传统纺纱方式加工时还极易发生断丝，这也是过去高性能玄武岩防护材料在应用方面长期受限的一大痛点。&lt;/p&gt;&lt;p&gt;　　我们团队分三步啃下这块“硬骨头”，每一项核心工艺都是自主研发。第一步，将玄武岩纤维实现超细柔韧化成丝。我们采用熔炉中心取液，让玄武岩矿石熔融更均匀；再通过拉丝机分段定速控制，稳定纺出5±0.2微米的超细单丝，纤维柔韧性显著提升。我们还优化单丝涂覆浸润工艺，让纤维集束润滑，做到接近零毛刺，实现纺织级柔韧玄武岩原丝稳定生产。&lt;/p&gt;&lt;p&gt;　　光单丝细还不够，玄武岩刚性还是太高，普通加捻纺纱的剪切力会把纤维剪坏。所以，第二步，我们自主研发分段扭陀加工工艺。通过一正一反两组捻向，抵消纱芯内部残余扭矩，保证玄武岩纤维在纺纱加工过程不受损伤，纱线的可加工性得到很大提升，这也是我们独有的纱芯制备手段。&lt;/p&gt;&lt;p&gt;　　传统环锭包芯纺纱还有个问题，纺纱三角区会产生张力差，芯丝在纱体内部来回移动、拧成螺旋，受力不均匀，成品防护性能大打折扣。于是，第三步，我们在国产环锭纺纱机基础上改造创新，首创“卷芯纺”成纱技术。卷芯纺可以让玄武岩芯丝保持伸直，只绕自身轴线旋转加捻，外层有机短纤维螺旋包裹上去。内层玄武岩负责耐高温抗灼烧，外层用棉、粘胶等有机纤维改善触感，兼顾透气，纺纱设备与成纱工艺全部实现国产化。&lt;/p&gt;&lt;p&gt;　　依托“超细拉丝—扭陀制芯—卷芯纺复合成纱”全链条工艺，再配套自研的梯度多层复合结构，通过玄武岩功能防护层、隔热缓冲层、舒适衬层分层协同工作，最终实现面料在1300摄氏度喷枪灼烧测试下背面依旧可维持安全低温。&lt;/p&gt;&lt;p&gt;　　这项在月面国旗研制中取得的关键核心技术，通过持续创新，已经构建起覆盖军用装备、应急救援、消防防护等多领域的技术矩阵。&lt;/p&gt;&lt;p&gt;　　前景广阔，从月球背面走进车间产业&lt;/p&gt;&lt;p&gt;　　一项技术是否真正立住，要看它能不能走进车间、走向市场。&lt;/p&gt;&lt;p&gt;　　目前，玄武岩纤维布的成本远高于普通棉布，但低于芳纶、碳纤维等高性能材料。随着规模化生产和技术迭代，成本有望持续下降。2025年，我们团队已与5家企业全链条协作，推动玄武岩复构芯纱规模化生产。&lt;/p&gt;&lt;p&gt;　　玄武岩纤维的应用不只在消防领域。在土木建筑领域，可以利用它的抗震性、阻燃性来建设抗震房；在交通领域，其耐久性可以用于高速公路、铁路建设；在国防军工领域，可以用于制造装甲车、防爆毯等防护装备。我们还与运动品牌联合启动了“玄武岩纤维技术平台”，探索这一材料在智能可穿戴设备等场景的应用。&lt;/p&gt;&lt;p&gt;　　市场倒逼研发迭代。我们在机织、针织之外，还制作了非织产品；与非织造企业合作，把有机纤维与玄武岩纤维复合成水刺无纺毡，做耐高温隔热材料；还探索电子信息方向，结合玄武岩纤维介电常数低、透波性好的特性，研发通信天线罩、雷达罩以及高频覆铜板用的电子布。目前这几个方向的样品都已做出来，正在进行批次稳定性验证。&lt;/p&gt;&lt;p&gt;　　未来，防火服、手机电池的阻燃隔垫、海边大桥的混凝土，都可能藏着玄武岩纤维的影子。更轻薄的面料可以做成高阻燃、高耐候、不怕盐雾的服装，成为极地科考服、登山装备，甚至应用于地外天体探索等极端环境。一块来自火山的石头，就这样一步步走进了人类探索未来的梦想里。&lt;/p&gt;&lt;p&gt;　　（作者为中国工程院院士、武汉纺织大学党委书记，本报记者吴君，人民网记者张沛、周恬采访整理）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;徐卫林&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194780&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194780.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194780.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 石头做衣服，看懂玄武岩“变身记”（院士讲科普） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194780.html#[06版：科技·新知] 石头做衣服，看懂玄武岩“变身记”（院士讲科普）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：科技·新知] 冰川消融  我们怎样“跑赢”灾害链（唠“科”）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194781.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 冰川消融  我们怎样“跑赢”灾害链（唠“科”） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							许  强&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　手机弹出地震预警，不少人都经历过。可你有没有想过，如果在海拔5000多米的陡峭山体上，没有摄像头、信号时有时无，一面挂着冰雪的山体突然崩落，谁来“报警”？&lt;/p&gt;&lt;p&gt;　　这不是危言耸听。2026年8月，中尼边境一处高位冰岩体突然失稳。所谓冰岩体，就是冰和岩石“长”在一起的山体。它崩落后高速冲进陡峻峡谷，沿途撞碎、裹挟土石形成泥石流，直冲山下的吉隆口岸。从源头到口岸，落差约3300米、路程约22公里，只用了几分钟，相当于一架从云端俯冲下来的飞机。一年前，这条河谷刚发生过冰湖溃决型山洪泥石流。&lt;/p&gt;&lt;p&gt;　　好好的山，怎么说塌就塌？其实高位冰岩体远没有看上去那么“铁板一块”。&lt;/p&gt;&lt;p&gt;　　可以把它想象成一堵“冰当水泥、岩石当砖块”砌起来的墙，岩缝里的冰是天然的“黏合剂”。气候变暖，就像是给这堵墙加热化冻：冰川不断变薄变瘦，包裹山体的外衣没了；岩缝里的冰化了，“黏合剂”失效，加上水的润滑，整面岩体跟着松动。&lt;/p&gt;&lt;p&gt;　　更麻烦的是，这类灾害往往是“接力赛”。巨量冰岩体砸向沟谷，岩体变为碎屑，冰雪变为水，形成山洪泥石流，一路刨蚀河床、卷走泥沙巨石，“冰岩崩—碎屑流—泥石流—洪水”一路传导下去，还可能形成堰塞湖。&lt;/p&gt;&lt;p&gt;　　如何主动防范？&lt;/p&gt;&lt;p&gt;　　科学家的思路是给这些山体配一套“体检”系统：光学和雷达卫星负责“看”，隔着云雾也能发现地表毫米级形变；无人机负责“查”，把冰裂缝一条条数清楚；地面传感器负责“盯”，位移、水位、温度，24小时不眨眼。数据多到人看不过来，就请AI（人工智能）上岗——在雅鲁藏布江峡谷的一次试验里，AI模型自动识别出近百处冰崩隐患，准确率超九成。&lt;/p&gt;&lt;p&gt;　　不过，再周密的“体检”也难免会发生意外。于是还有第二道防线：让冰岩体崩落时“开口说话”。山体失稳、高速撞击和冰湖溃决，都会产生独特的震动与声波，能被地震台网上的“顺风耳”地震仪和次声传感器听个正着。假如机器能在几十秒内“听见”并锁定位置、发出警报，下游人员就能争取到宝贵的几分钟逃生。&lt;/p&gt;&lt;p&gt;　　当然，“听见”不等于“听懂”。地震台网每天录下爆破、车流等海量杂音，要分辨哪一条是冰岩崩滑的“声音指纹”，得靠AI全天候值守、科研人员快速复核。这套“看+听+算”的安全网，正从“灾后发生了什么”，走向“灾前正在发生什么”。&lt;/p&gt;&lt;p&gt;　　可能有读者想问：我住在平原地区，这事跟我有什么关系？关系比想象中大。冰川是多条大江大河的“水塔”，高处的冰岩体安稳，下游的水电、灌溉、城市供水才有保障。另外，高原旅行越来越热门，如果你有相关计划，多留意当地灾害预警和警示牌，就是成本最低的“自我防范”。&lt;/p&gt;&lt;p&gt;　　冰川消融，通过科学监测预警降低风险，早一步发现、快一秒报警，“跑赢”灾害链的机会就多一分。&lt;/p&gt;&lt;p&gt;　　（作者为成都理工大学校长、地质灾害防治与地质环境保护全国重点实验室首席科学家，本报记者宋豪新采访整理） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;许  强&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194781&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194781.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194781.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 冰川消融  我们怎样“跑赢”灾害链（唠“科”） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194781.html#[06版：科技·新知] 冰川消融  我们怎样“跑赢”灾害链（唠“科”）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：科技·新知] 136个近邻星系“集体称重”有新发现</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194782.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 136个近邻星系“集体称重”有新发现 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 大质量星系中心暗物质密度偏低 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报上海电  （记者黄晓慧）通过对136个近邻星系开展大规模“集体称重”、系统测量它们从中心到外围的暗物质分布，我国科学家最新研究发现，大质量星系中心暗物质密度偏低。相关研究成果日前发表在国际学术期刊《自然·天文学》。&lt;/p&gt;&lt;p&gt;　　由中国科学院上海天文台科研团队联合国家天文台等多家单位开展的这项研究，综合利用了国际IFS巡天提供的恒星运动数据和“中国天眼”FAST提供的星系外围气体运动数据。研究发现，大质量星系中心区域的暗物质密度，明显低于国际主流宇宙学模拟的预期，且这种数值模拟“暗物质偏高”的区域，会随着星系质量增加而扩大。&lt;/p&gt;&lt;p&gt;　　这项研究为理解星系与暗物质如何共同演化提供了一套大样本、统一处理的观测基准，也为下一代星系形成模拟提出了明确的检验目标。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 大质量星系中心暗物质密度偏低 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194782&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194782.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194782.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 136个近邻星系“集体称重”有新发现 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194782.html#[06版：科技·新知] 136个近邻星系“集体称重”有新发现</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：科技·新知] 北京发布太空数据中心在轨技术试验平台</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194783.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 北京发布太空数据中心在轨技术试验平台 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京电  （记者王昊男）2026北京太空数据中心建设工作推进大会日前在北京市海淀区中关村壹号举行。会上宣布太空数据中心在轨技术试验平台正式上线运行，将面向全国商业航天和人工智能领域开放卫星在轨算力、能源、散热及测控资源，提供模型训练推理、载荷在轨验证等试验。&lt;/p&gt;&lt;p&gt;　　太空数据中心在轨技术试验平台依托“辰光一号”首发技术试验星构建。入轨以来，该卫星已完成平台、能源、算力、散热等分系统在轨测试，面向多个专业用户搭载验证4个专业模型和2个通用模型，完成多项在轨推理、训练以及星地组网通信等任务。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194783&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194783.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194783.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 北京发布太空数据中心在轨技术试验平台 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194783.html#[06版：科技·新知] 北京发布太空数据中心在轨技术试验平台</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：科技·新知] 本该被“吞噬”的行星为何幸存（趣科普）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194784.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本该被“吞噬”的行星为何幸存（趣科普） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							钱声帮&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent" style="text-align:center;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/fe4bfcab-aca9-4d9e-8f19-49a02e62f3e5.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p&gt;　　你是否想过，在未来的某一刻，太阳或许不会如现在这般“温和”？&lt;/p&gt;&lt;p&gt;　　经典恒星演化理论认为，当太阳逐渐变“老”，经历红巨星阶段的剧烈膨胀，水星、金星和地球终将被其“吞噬”。不过，我们观测到类太阳恒星附近的3颗幸存行星，它们都经历过宿主恒星的红巨星阶段，却逃离了原本的命运。&lt;/p&gt;&lt;p&gt;　　先来看看恒星“吞噬”的过程。恒星会从主序星演化为红巨星，再进入红团簇巨星阶段。红巨星的半径可膨胀至原来的上百倍，就像一团突然扩大的火焰。&lt;/p&gt;&lt;p&gt;　　这时，环绕恒星的行星中，轨道较近的可能被恒星“吞噬”。由于恒星半径增大，距离稍远的行星在潮汐力的作用下轨道缓慢衰减，最终会螺旋坠入恒星。此后，恒星收缩并进入核心氦燃烧阶段，成为红团簇巨星。&lt;/p&gt;&lt;p&gt;　　然而，3颗系外行星近距离环绕红团簇巨星，却并未被“吞噬”，这是否意味着行星还有其他的命运？&lt;/p&gt;&lt;p&gt;　　要确认行星的“幸存悖论”，关键要先确认这些主星是否真的经历过最大膨胀。因为仅凭表面温度和亮度，很难区分仍在膨胀的红巨星与已经收缩的红团簇巨星。&lt;/p&gt;&lt;p&gt;　　为了解开谜题，我们采用星震学方法，倾听恒星的“心跳”。&lt;/p&gt;&lt;p&gt;　　我们利用凌星系外行星巡天望远镜的数据，从恒星亮度的微弱变化中读取恒星表面的振动情况。这些振动携带着恒星核心的信息，让我们有机会探究恒星的真实演化状态。经过分析，我们确认这3颗行星的宿主恒星都经历过红巨星阶段，现已进入核心氦燃烧阶段。&lt;/p&gt;&lt;p&gt;　　接下来，我们又利用模型追溯3颗宿主恒星过去的演化膨胀范围，并与幸存行星的轨道比较。结果发现，行星的轨道尺度均落入理论吞噬区域。&lt;/p&gt;&lt;p&gt;　　其实，这并非“幸存者”首次被发现。2023年，天文学家发现了第一颗环绕红团簇巨星的近距离行星。个例可能是巧合，但一次性确认3个“幸存者”，并且这3颗行星的宿主是3颗不同的恒星，说明“幸存悖论”的背后，可能存在某种相同的物理机制。&lt;/p&gt;&lt;p&gt;　　“幸存者”是如何活下来的？目前还没有明确的研究结论。&lt;/p&gt;&lt;p&gt;　　学界推测，一种可能是宿主恒星过去处于双星系统中，演化时跳过了红巨星顶端膨胀的过程，行星得以幸存；另一种可能是，恒星膨胀时“吞噬”内侧行星，激发出的包层物质形成“再生行星盘”，牵引外围行星轨道向内收缩，最终形成近距离环绕红团簇巨星的局面。&lt;/p&gt;&lt;p&gt;　　在浩瀚的宇宙中，一个天体从孕育、成长到陨落，会经历漫长的演化进程。比如太阳已有约46亿岁，而它在主序星阶段总共会度过近100亿年。设想一下，如果能收集到同一天体在不同演化阶段的状态，我们就能拼出它的完整演化进程。&lt;/p&gt;&lt;p&gt;　　人类对星空的观测只有短短数百年，如今观测的每一颗恒星，都只是其演化进程中的一个切片。天文学家正是靠足够多的观测量，才渐渐形成了对恒星演化过程的认识。&lt;/p&gt;&lt;p&gt;　　我们的新发现，并不意味着传统理论出错了。应当意识到，行星的最终命运比我们想象的更复杂，超出了现有恒星演化理论的认识范畴。随着人类对太空的了解不断加深，继续探索已知理论之外的规律，我们能够进一步理解太阳系的长期演化，尤其是地球的最终命运。&lt;/p&gt;&lt;p&gt;　　（作者为云南大学物理与天文学院教授，博士后林文徐对本文亦有贡献，本报记者张驰采访整理）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;钱声帮&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194784&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194784.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194784.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本该被“吞噬”的行星为何幸存（趣科普） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194784.html#[06版：科技·新知] 本该被“吞噬”的行星为何幸存（趣科普）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：科技·新知] 我国在全钙钛矿叠层太阳能电池领域取得突破</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194785.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 我国在全钙钛矿叠层太阳能电池领域取得突破 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报海口电  （记者董泽扬）柔性、质轻的钙钛矿太阳能电池被视为未来光伏技术的重要方向。记者从海南大学获悉：该校空天智能学院李雄教授团队与合作者在全钙钛矿叠层太阳能电池领域取得突破。团队针对全钙钛矿叠层太阳能电池中窄带隙锡铅子电池界面的老化问题，提出“原位氧化还原转化”策略，实现电池效率与稳定性的同步提升。该成果近日发表于国际学术期刊《自然》。&lt;/p&gt;&lt;p&gt;　　研究团队将一种名为ABH的氧化还原转化分子引入空穴传输层，有效降低了界面以热等形式损耗的能量。测试结果表明，基于该策略的窄带隙子电池获得25.2%的认证稳态效率，创下同类单结电池最高纪录；将其组装成全钙钛矿叠层太阳能电池后，认证稳态效率达30.8%。这一突破标志着全钙钛矿叠层太阳能电池在效率上迈入新阶段，将助力空天能源光伏领域的应用。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194785&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194785.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194785.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 我国在全钙钛矿叠层太阳能电池领域取得突破 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194785.html#[06版：科技·新知] 我国在全钙钛矿叠层太阳能电池领域取得突破</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：科技·新知] 本版责编：曹怡晴  陈圆圆  陈世涵</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194786.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本版责编：曹怡晴  陈圆圆  陈世涵 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　版式设计：沈亦伶  张丹峰 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194786&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194786.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194786.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本版责编：曹怡晴  陈圆圆  陈世涵 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194786.html#[06版：科技·新知] 本版责编：曹怡晴  陈圆圆  陈世涵</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[07版：文化遗产] 中餐：绵延古今的生活史诗</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194787.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中餐：绵延古今的生活史诗 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 07 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　图①：清代徐扬《姑苏繁华图》（局部）。全卷长达12米，精准复刻了清代乾隆时期姑苏城的城市风貌，鳞次栉比的商肆呈现出江南商业的繁华。画中出现“精洁馄饨”“太史饼”“状元糕”“桂花露”“乳酪酥”“三鲜大面”“大肉馒头”等多种美食招牌，不少美食在今日的苏州街头仍能买到。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　图②：国家图书馆藏《饮膳正要》。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　国家图书馆供图&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/c4a9edae-ec03-4d98-8df5-e908bfc42589.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　图③：湖南长沙马王堆汉墓出土漆食器。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　聂  菲供图&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/705f5925-89ab-45f8-883c-fe961635c4c7.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　扫描二维码，解锁更多“古今同款美食”&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/0e90d60e-1973-45a7-9baa-b2651c62f27b.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　2026年12月1日，福建厦门，“中餐——中国人关于食物烹饪及享用的知识和实践”正式列入人类非物质文化遗产代表作名录。至此，中国人类非遗总数达46项，居世界第一。&lt;/p&gt;&lt;p&gt;　　非物质文化遗产是文明绵延赓续的重要见证，是人类文化多样性和创造力的生动体现。此刻回望，从昆曲、古琴的单项技艺，到二十四节气、传统制茶技艺、春节的综合性实践，再到中餐以完整饮食体系入列，中国非遗保护的视野已从“抢救濒危”走向“涵养日常”，人们对文化遗产的认知亦在不断深化。&lt;/p&gt;&lt;p&gt;　　中餐不仅仅是一顿饭，而是一种鲜活的文明方式。从这一视角出发，本版追源溯流，呈现“中国滋味”的文化根脉与当代传承，邀请读者与我们共享这热气腾腾的人间烟火。&lt;/p&gt;&lt;p&gt;　　——编  者&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　美食+美器&lt;/p&gt;&lt;p&gt;　　——从马王堆漆食器看汉代饮食&lt;/p&gt;&lt;p&gt;　　聂  菲&lt;/p&gt;&lt;p&gt;　　湖南长沙马王堆汉墓是中国20世纪的重大考古发现之一。据考证，此为汉初长沙国丞相、轪侯利苍家族墓葬。墓中出土的240余件漆食器精致华美，葬品清单中所列举的菜单，均为当时的美味佳肴，呈现了汉代人的生活方式和饮食文化。&lt;/p&gt;&lt;p&gt;　　马王堆汉墓出土食物，五谷杂粮、家禽野味、瓜果蔬菜应有尽有。1号墓共出土48个竹笥，大小基本一致，长方形，其内盛放食品等，其中一竹笥盛有鸡蛋。遣册所列菜单，含近百款菜式，分为烧烤类、煎炸类、蒸菜类、涮火锅和腌腊制品等，仅肉羹就有30款之多；副食品有糕点、酒和饮料、瓜果等，再现了汉代贵胄宴飨玉食盛况。遣册记载的调味品包括豆豉、豆豉姜、糖、酱、盐、姜、韭、橘皮、花椒、桂皮、茱萸等，讲究苦咸酸辛甘五味，其中豆豉姜、花椒、桂皮至今仍是湘菜特质。&lt;/p&gt;&lt;p&gt;　　汉代人以筵铺席，以席设位，宾主依次第跪坐于席上，面前摆放很矮的承盘，称之为“案”。案上置放耳杯、盘等成套餐具，大型器具直接放在席子外筵上。后世所说“筵席”，正是这种古老进餐方式的写照。马王堆1号墓出土的一件漆案上，置5个盛有食物的漆盘、两个漆卮和一个漆耳杯，还有串肉的竹串和一双竹筷。这是模仿墓主生前用餐的陈设。&lt;/p&gt;&lt;p&gt;　　墓中出土了大型漆鼎，其中一鼎出土时，内部还盛放着莲藕片。鼎最初的作用是煮食，商周时期青铜鼎分化出了烹煮牲肉的镬鼎和盛装熟肉并用于祭祀的升鼎，周礼又将这种分工明载祀典并加以规范。“天子九鼎，诸侯七鼎”，马王堆汉墓所出七鼎，反映了轪侯家在礼制中的等级地位。&lt;/p&gt;&lt;p&gt;　　最有趣的是墓中出土的30件狸猫纹漆食盘，盘中绘画狸猫共100多只，形象生动，堪称汉代漆工艺上乘之作。汉代流行低型矮案，上置敞口盘，盘中食物易受到鼠、蛇等侵扰。为避免它们偷食，古人画猫戒以警示。&lt;/p&gt;&lt;p&gt;　　汉代人常备的饮品是酒，无论日常宴饮还是婚丧嫁娶、祭祀典礼，都离不开酒。马王堆汉墓出土了许多精巧的盛酒、温酒和饮酒器具。其中漆钫和漆锺，遣册写明“盛白酒”或“盛米酒”。出土“君幸酒”漆卮用卷木胎制作而成，是汉代流行的新工艺。出土的漆具杯盒，内装有小酒杯8个，7个顺叠，1个反扣，设计巧妙，制作精细。&lt;/p&gt;&lt;p&gt;　　这些精美的饮食漆器，还原了2000多年前的宴飨画面，也丰富了大家对华夏文明、古代饮食文化的认识。&lt;/p&gt;&lt;p&gt;　　（作者为湖南省博物馆研究员）&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　《饮膳正要》&lt;/p&gt;&lt;p&gt;　　我国古代首部“营养膳食指南”&lt;/p&gt;&lt;p&gt;　　张燕婴&lt;/p&gt;&lt;p&gt;　　元朝中国人的餐桌上可能会出现哪些美味佳肴？当时的人们，是怎样认识饮食营养的？《饮膳正要》或许能给我们答案。&lt;/p&gt;&lt;p&gt;　　这部由元代太医编撰的典籍，堪称我国古代第一部营养学专著，体现了“药食同源”的饮馔传统、各民族饮食文化元素的深度融合以及中华与世界文明的交流互鉴。&lt;/p&gt;&lt;p&gt;　　元世祖忽必烈仿前代食医之制，设置掌管饮膳的太医四名，职责是“于本草内选无毒、无相反、可久食补益药味，与饮食相宜，调和五味”，并将每日所造珍品御膳详加记录，标注于历，“以验后效”。从元世祖即位到天历三年（1330年）饮膳太医忽思慧等进呈《饮膳正要》一书，已有60多年，可见该书所载经过了元代宫廷的长期验证。&lt;/p&gt;&lt;p&gt;　　《饮膳正要》全书三卷，集食疗、养生、本草与烹饪知识于一体，内容契合中医预防医学思维。卷一为养生避忌、饮酒避忌等内容，并有涉及各种珍稀食材的食谱94则。卷二包括多种汤煎、食疗方，并条举四时所宜、五味所宜、食物中毒等知识。卷三记米谷、禽兽、水产、果蔬等食材近200种，常用调味品28种，每种都有性味与主治介绍。书中所记膳食的主食材以肉类特别是羊肉居多，呈现多民族融合的饮食风尚。也采用不少外来食材，如香料“马思答吉”是一种树脂，原产于希腊；“回回豆子”即鹰嘴豆，原产于西亚。书中绘制各类插图190多幅，堪称当时的“世界美食图谱”。&lt;/p&gt;&lt;p&gt;　　《饮膳正要》还大量引述了中华优秀典籍的内容，涉及前代古籍就有40多种。如《备急千金要方》《唐本草》《洪氏集验方》《圣济总录》等医药饮食文献，还有葛洪《抱朴子》、陶弘景《养性延命录》等道家养生类书籍。&lt;/p&gt;&lt;p&gt;　　《饮膳正要》由忽思慧（蒙古族）、太医院院使耿允谦（汉族）等人合作编集，文学家虞集（汉族）撰序，中政院使拜住（蒙古族）“刻梓而广传之”，凝聚着多民族的精诚合作，是中华民族共同体的物证。该书现存内容完整的最早版本为明景泰七年（1456年）内府刻本，卷首有明代宗朱祁钰所撰《御制饮膳正要序》。可知直到明代，它仍是深受宫廷信任的“营养膳食指南”。&lt;/p&gt;&lt;p&gt;　　（作者单位：国家图书馆）&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　陪我熬过最难的日子&lt;/p&gt;&lt;p&gt;　　于振玲（中宁蒿子面制作技艺代表性传承人）&lt;/p&gt;&lt;p&gt;　　宁夏中宁蒿子面有着600多年的历史，大多是婆传媳、母传女，代代延续。我家也是如此。我母亲在十里八乡名气很大，大家都叫她“大脚凉面”。我13岁就跟着母亲学做蒿子面，经常随她赶集市摆摊。&lt;/p&gt;&lt;p&gt;　　19岁那年，一场重病让我的身体再也不能承受繁重的工作，只能长期休病假。后来，我们夫妻双双下岗。为了替家里分担，我开始做蒿子面。起初，摊子前常常无人问津。中宁家家户户都会做蒿子面，没人花钱买。我想出办法，买一把、送一把，让大家尝尝味道。吃过的人口口相传，“振玲蒿子面”渐渐有了名气。&lt;/p&gt;&lt;p&gt;　　2007年，中宁蒿子面成为自治区级非物质文化遗产。我常常背上一根擀面杖，到各地展示、传播蒿子面技艺。印象最深的是2012年，我来到毛里求斯唐人街美食节。现场人山人海，一位老华侨排了很久的队，终于端到一碗面，老泪纵横，颤抖着手吃下一口。他说，看见这碗面，就想起祖国、家乡，想起妈妈的味道。那一刻，我受到极大震撼，一下子明白了自己肩上的责任与使命。&lt;/p&gt;&lt;p&gt;　　如今，擀面杖传到了我女儿手里。她大学毕业后回乡创业，靠着年轻人的新思路，吸引了一大批青年。央视《远方的家》《寻味山海》等节目先后报道了我们的蒿子面。&lt;/p&gt;&lt;p&gt;　　蒿子面陪着我熬过最难的日子，更改变了我的人生。我会好好守住手艺，让它成为中宁一张亮眼的文化名片。&lt;/p&gt;&lt;p&gt;　　（本报记者耿磊采访整理）&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　恪守千年的冬捕习俗&lt;/p&gt;&lt;p&gt;　　张  文（查干淖尔冬捕习俗代表性传承人）&lt;/p&gt;&lt;p&gt;　　我们家世代以湖为生。我从小生长在吉林查干湖畔，耳濡目染，对冬捕十分熟悉。最初跟着长辈打下手、学基本功，后来慢慢摸清湖水习性、掌握辨鱼技巧，我成长为独当一面的“渔把头”。&lt;/p&gt;&lt;p&gt;　　查干淖尔冬捕是流传千年的古老习俗，是老祖宗渔猎生活的智慧结晶。其独门绝活是识冰辨鱼群，不靠现代设备，隔着厚厚的冰层，凭冰面纹路、水流声响判断鱼窝位置。全程沿用古法流程——凿冰眼、穿杆走网、马拉绞盘……我们一直恪守捕大放小、生态渔猎的古老准则，使用6寸网眼，4斤以下的鱼直接放生，守住湖鱼的根基。&lt;/p&gt;&lt;p&gt;　　起网捞上来的鱼，在严寒的天气中速冻，就地分拣保存。一部分作为当地人家平日里的肉食，一部分通过冷链销往全国，让各地的人们都能品尝到查干湖野生鱼的肥美。每年冬天，会举行吉林查干湖冰雪渔猎文化旅游节，开幕式上的祭湖醒网仪式，正是查干淖尔冬捕的传统习俗，出网的头鱼也会在节庆仪式上展示、竞拍，承载着渔人与食客的期待。&lt;/p&gt;&lt;p&gt;　　（本报记者耿磊采访整理）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194787&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194787.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194787.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中餐：绵延古今的生活史诗 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194787.html#[07版：文化遗产] 中餐：绵延古今的生活史诗</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[07版：文化遗产] 一餐一味，品懂中国</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194788.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 一餐一味，品懂中国 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							刘魁立&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 07 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　“民以食为天”。&lt;/p&gt;&lt;p&gt;　　提起中餐，人们先想到的往往是八大菜系、名菜佳肴和大厨的精湛技艺。但在我看来，饮食从来不只是一种技艺，它是亿万民众日复一日、代代延续的生活实践，是所有民俗中最普及、最持久、最鲜活的一种。&lt;/p&gt;&lt;p&gt;　　12月1日，“中餐——中国人关于食物烹饪及享用的知识和实践”被列入人类非物质文化遗产代表作名录，为这缕日常烟火，增添了一分文明的自觉与世界的回响。&lt;/p&gt;&lt;p&gt;　　中国人吃饭，讲究顺天时、应地利。立春“咬春”、春分食春芽，以清淡鲜灵的应季食材唤醒生机；夏至吃面，以清炖、清蒸、凉拌的温和技法适配体质；秋日燥气盛行，贴秋膘、食秋果、霜降食萝卜，实现养阴润肺；冬日天寒地冻，冬至进补，以温补食材、慢火技法抵御严寒，藏养精气。四时节律写在菜单上，也写在身体里。一方水土养一方人：北方苦寒，擅长煨炖温补；江淮温润，淮扬菜刀工精细、口味中和；巴蜀湿气重、云雾频发，川菜以麻辣祛湿；岭南湿热、山海物产丰富，粤菜擅煲汤清蒸，坚守本味，清热降火。各大菜系并无高下之分，都是先民因地制宜的生存智慧。天人合一，就这样被做进了一日三餐。&lt;/p&gt;&lt;p&gt;　　食物也是中国人庄重的仪式。清明的青团，是慎终追远；端午吃粽子，追念先贤、驱邪安康；中秋望月食饼，游子思乡，千里共婵娟；重阳花糕，传递尊老向善之美德。一桌年夜饭，圆桌围坐，长幼同席，象征团圆无缺、生生不息；菜品搭配讲究年年有余、步步高升，把抽象的祈愿做成餐桌上的活色生香。可以说，中国节日的文化内核，大半藏在岁时食俗里。食物是载体，仪式是传承，情感是内核，三者合一，便是跨越千年、跨越山海的文化共鸣。&lt;/p&gt;&lt;p&gt;　　《礼记》有言：“夫礼之初，始诸饮食”。中华礼仪文明，从餐桌上起步。尊长居中、晚辈侧坐，长者先动筷，是敬老；宾客居上，主人居下相陪，是礼让；围桌共食，全员共享，是和合。一粥一饭，当思来之不易。不挑食、不铺张、不翻拣……细碎的餐桌规矩，是日常生活中最持久的修身立德。&lt;/p&gt;&lt;p&gt;　　就连食材的获取，也体现出中国人善待万物、物尽其用的追求。五谷杂粮、果蔬茎叶、畜禽物产皆可充分利用；发酵、腌制、储存技艺，皆蕴含勤俭务实、敬天惜物之心。&lt;/p&gt;&lt;p&gt;　　支撑整套民俗数千年不断的，不是典籍里的名菜、高档餐厅大厨的绝技，而是千家万户的家常烟火。祖母立于灶台，凭手感调五味，看火候知生熟，孙辈在旁耳濡目染，接过的是手艺，也是和睦家风。北方的杂粮面食，南方的清鲜汤食，市井的家常小炒，看似朴素平淡，却是中华饮食文化最真实、最厚重的底色。家常烟火若在，文脉便有源头活水。&lt;/p&gt;&lt;p&gt;　　这套民俗从不封闭。古丝绸之路上，胡麻、胡桃、胡萝卜次第东来，被中式餐桌一一接纳；中国的茶与烹饪技法西传，深刻影响了世界的饮食版图。明代末年，辣椒漂洋过海进入中国，不过数百年，便与川湘山水融为一体，仿佛生来如此。今天，中餐馆遍布全球，依当地物产与口味适度调适，而五味调和的包容、团圆和睦的情怀从未改变。不同肤色、不同信仰的人，在一箸一碗间生出相似的暖意。&lt;/p&gt;&lt;p&gt;　　也要看到，当外卖替代了灶台，预制菜模糊了四季，一些“节日专属”吃食变为日常可得，饮食民俗的传承也面临着新考验。保护饮食民俗，不是复古守旧，而是让传统融入现代生活。守正，是守住天人合一的智慧、和合包容的品格、勤俭敬物的美德；创新，是让食俗依托短视频等新媒体平台走进校园，让老字号与家常味道同文旅、文创融合，文化传承与产业发展相互滋养。“十五五”时期，我国将开展第二次全国非遗普查，进一步完善非遗保护传承体系。中餐的申遗成功和保护传承，正当其时。&lt;/p&gt;&lt;p&gt;　　烟火不说话，却让世界品味了中国。一粥一饭藏大道，一餐一味载文脉。守护这缕升腾了数千年的烟火，中华文脉在每一个寻常日子里生生不息。&lt;/p&gt;&lt;p&gt;　　（作者为民俗学家，本报记者周飞亚整理） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;刘魁立&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194788&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194788.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194788.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 一餐一味，品懂中国 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194788.html#[07版：文化遗产] 一餐一味，品懂中国</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[07版：文化遗产] 本版责编：周飞亚</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194789.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本版责编：周飞亚 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 07 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本版邮箱：ysbjs@peopledaily.cn&lt;/p&gt;&lt;p&gt;　　版式设计：沈亦伶  蔡华伟 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194789&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194789.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194789.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本版责编：周飞亚 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194789.html#[07版：文化遗产] 本版责编：周飞亚</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：副刊] 在寺沟想起柳青</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194790.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 在寺沟想起柳青 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							白  描&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　初冬时节，陕北落了第一场雪。雪下得舒缓温润，静静铺洒在广袤的黄土高原上。一夜落雪之后，千山万壑褪去一年里最后的斑斓，变得清寂素净、沉稳安宁。薄雪如纱，笼在梁峁上，土的本色从纱里透出来，天地空阔辽远，高原透出初冬独有的肃穆沉静。&lt;/p&gt;&lt;p&gt;　　寺沟，是陕北高原上一条普通的山沟。&lt;/p&gt;&lt;p&gt;　　相传沟内旧有龙岩寺，寺虽早已湮没无存，地名却就此留存下来。陕北千沟万壑，像这样的沟道，遍地皆是。沟不深，山势迤逦盘曲，经长年风雨冲刷，黄土层层裸露，刻下分明的肌理。这里无奇峰秀水，也没有名胜景致，大地敦厚沉敛，村落古朴简易。千百年来，乡民依山而居，守着脚下土地度日，春种秋收，寒暑交替，烟火平淡寻常。它原是陕北高原上最普通不过的一条山沟。&lt;/p&gt;&lt;p&gt;　　可寺沟，又是一条极不普通的山沟。&lt;/p&gt;&lt;p&gt;　　这片寻常的黄土褶皱，正是柳青生命的起点、文心的原乡。他生于此，长于此，在本村私塾开蒙。日日穿行于沟壑崖畔之间，目睹陕北农人勤勉坚韧，饱尝底层生活的清苦与持守。闭塞的山野，厚重的黄土，质朴坚韧的乡亲，凝成他最初的生命底色，在心底埋下悲悯，也植下一生的志向。他渴望走出大山，去往更辽阔的天地求学问道，开阔眼界。十来岁的柳青，从吴堡寺沟出发，辗转佳县、米脂、绥德、榆林求学，在进步思想影响下加入共青团，后考入西安高中，在省城投身救亡运动，一步步踏上革命道路，并加入共产党。抗战爆发后，他毅然中断大学学业，奔赴延安。1943年春，响应《在延安文艺座谈会上的讲话》精神，经中央组织部安排，他奔赴米脂县吕家硷担任乡文书，亲身投入减租减息、大生产与变工互助运动，扎根乡土，收获了丰厚的生活素材，创作出《种谷记》，小说于1947年正式出版。其后，他再赴米脂，依托沙家店战役的支前史实，体察军民同心、共克时艰的奋斗图景，创作出《铜墙铁壁》，真实镌刻了陕北大地的时代波澜与人民力量。&lt;/p&gt;&lt;p&gt;　　人到中年，柳青舍弃城市安稳优渥的生活，主动扎根长安皇甫村，一驻便是14年。他与农民朝夕相伴，躬身体察乡村变迁、民生百态，彻底把自己融入土地、融入群众，沉心深耕、潜心创作，终以毕生心血铸就《创业史》，成为中国当代乡土文学的一座高峰。&lt;/p&gt;&lt;p&gt;　　如今的寺沟，依托原生古村窑洞群落，建成格局完整、气韵厚重的柳青文化园。园区最大限度保留陕北古村原貌，盘活利用20余处老院落、77孔百年古窑洞。园内完整保留柳青故居、童年私塾、柳青书院，复原他幼年生活、求学成长的场景。核心展馆区设有柳青文学主馆，系统梳理柳青生平履历、创作历程、文学思想，完整展陈其著作版本、手稿信札、影像资料。&lt;/p&gt;&lt;p&gt;　　弥足珍贵的，是文化园里保存有柳青生前那次重要的录音发言。1978年春，《延河》编辑部召开短篇小说创作座谈会，柳青身体已经很差，不能参会，在医院病房，他为会议做了一个录音发言。话语平实恳切，谈“三个学校”，谈“六十年一个单元”，谈“生活是创作的基础”，质朴无华，没有半句虚言空话，在不疾不徐的陕北口音里，句句沉淀着他一生对文学的真切感悟与恒久坚守。这是1978年3月20日留下的声音，同年6月13日，柳青的生命走到终点。这一段录音，是他留给陕西青年作家最后的郑重叮嘱。&lt;/p&gt;&lt;p&gt;　　在文学陕军后辈作家中，路遥全面继承柳青的文学观、生活观与奋斗观，坚持柳青等老一辈作家开创的现实主义创作道路，坚持书写平凡众生。从寺沟向南约120公里，黄河西岸的清涧县石嘴驿镇王家堡村，便是路遥的故乡。柳青在前，路遥继后，两代人隔着悠悠岁月，精神息息相通。站在这里回望，心中百感沉凝。&lt;/p&gt;&lt;p&gt;　　陈忠实研习柳青也下了很大功夫，《创业史》是他毕生的文学灯塔。他早年刊发于《陕西文艺》的《接班之后》，曾得到柳青悉心指点与殷切期许。这份指引与滋养，让陈忠实终身笃定以柳青为精神楷模，深耕关中大地数十年，终以《白鹿原》接续光大柳青开创的陕西乡土文学脉络。&lt;/p&gt;&lt;p&gt;　　上个世纪80年代中期，陕西文学迎来蓄力勃发的关键节点。彼时我任陕西作协书记处书记、《延河》主编，与时任省作协副主席路遥、省作协专业创作组组长李小巴一同，牵头组织筹办陕西省长篇小说创作促进会。会议自延安启幕，北上榆林，收官于毛乌素沙漠海子之畔。在那场沙漠篝火闭幕式上，一众陕西作家面对篝火、诚心立誓：传承延安文艺精神，接过柳青等老一辈作家的旗帜，开创陕西文学的新局面。&lt;/p&gt;&lt;p&gt;　　今日驻足柳青故里，遍览文脉遗存，回望陕西文学数十年风雨来路，方知所有辉煌，与寺沟这片朴素黄土密切相关，根植于柳青纯粹坚韧的文学精神。&lt;/p&gt;&lt;p&gt;　　缓步走出窑洞院落。初冬高原云开雾散，万丈霞光倾泻而下，整个山野被金光照彻，天地澄澈，一派盛大景象。&lt;/p&gt;&lt;p&gt;　　寻常沟壑，因一代文宗而不朽；三秦文心，因一脉薪火而长兴。黄土默默无言，文脉代代赓续。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;白  描&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194790&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194790.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194790.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 在寺沟想起柳青 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194790.html#[08版：副刊] 在寺沟想起柳青</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：副刊] 副刊之“志”（文思）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194791.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 副刊之“志”（文思） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							陈桥生&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　副刊之美，在其个性绽放，在“各言其志”。然而，个性中有其共性，那便是编辑意志，也就是要有舆论引导。正如《论语》中的子路、曾晳、冉有、公西华等，尽可以“各言其志”，孔子却或“哂之”，或叹“吾与点也”，通过对他们的点评，表达自己的志趣取舍。好的副刊亦当如此，要能组织起这场“各言其志”，也要能传达编辑的志趣与价值判断。&lt;/p&gt;&lt;p&gt;　　在长期的编辑实践中有一个深切体会，就是编辑编发什么类型、哪个层次的稿件，往往就吸引什么样的来稿，这便是编辑力，是副刊之“志”。&lt;/p&gt;&lt;p&gt;　　王蒙先生在《办气韵生动的副刊》一文中着重谈了三个问题：编者与作者，郑重与轻松，媒体与舆论。概言之，即副刊由谁来做、怎么做和做什么。前二者是基础，后者是根本，是落脚点。&lt;/p&gt;&lt;p&gt;　　王蒙先生谈到，媒体和副刊应该发挥引导作用，报纸等主流媒体就要有科学、稳定、健康的舆论引导，要更好发挥副刊在舆论中的亲切与成熟的引领作用。副刊之所以不副，就在于其不仅提供美文供人欣赏，还以科学、稳定、健康的价值导向，以亲切、成熟的表达方式，在轻松中见郑重，在故事中见真理，于春风化雨中传递向上向善之美。&lt;/p&gt;&lt;p&gt;　　《羊城晚报》自1957年创刊起，便设有《花地》《晚会》两大副刊。尤其是文艺副刊《花地》，已成为国内具有影响力的文化IP（知识产权）。回首过往，《花地》始终坚持做大做强副刊，持续实践和生动诠释着“副刊不副”理念。&lt;/p&gt;&lt;p&gt;　　要使副刊百花争艳、引人入胜，名家支持不可少，同时，发现、培养文学新人，也是《花地》一贯的宗旨。《花地》上大量反映现实、贴近生活的作品，大多出自业余作者之手。&lt;/p&gt;&lt;p&gt;　　作家陈国凯的成长经历颇具代表性。他的处女作《五叔与五婶》，就是《花地》编辑从成捆的自由来稿中筛选并刊出的，数年后，他又在《花地》发表成名作《部长下棋》，从此走上文学创作道路。&lt;/p&gt;&lt;p&gt;　　王蒙先生从副刊作者的角度谈到，编辑和作者之间需要一种结合与平衡。编辑要有容乃大，以真诚、尊敬、诚信和敬畏之心对待每一位作者、每一篇来稿，努力做到“同情之理解”。&lt;/p&gt;&lt;p&gt;　　当年，作家章以武将他约6000字的短篇小说《雅马哈鱼档》寄给《花地》，编辑认真阅读后回信建议，要么删减一半以便刊登，要么扩充为中篇小说。他觉得删减太可惜，就采纳了扩充建议，最终改写为中篇小说发表。他一生感念《花地》编辑。&lt;/p&gt;&lt;p&gt;　　2025年3月，《羊城晚报》联合东莞市文联共同举办“城里的阳光·素人写作与新大众文艺”座谈会。烧烤店店员温雄珍、清洁女工王瑛、体校校长章新宏、石材师傅曾为民等多位素人写作者分享写作体会。《花地》借此开设“新大众文艺”专栏，陆续刊出10余个专版，展示新大众文艺代表性作家作品，呈现“用生活写作”的本真样貌。&lt;/p&gt;&lt;p&gt;　　副刊不副，就要与新闻现场更近、与现实生活更近，从而更具热度和锐度。面对热点话题，副刊可作“迂回式”观照，可作“穿越式”追溯，或发掘出其中鲜为人知的常识，或颠覆某些先入为主的认知，不人云亦云，既具新鲜感又具分量感。&lt;/p&gt;&lt;p&gt;　　王蒙先生在《祝福〈花地〉》一文中谈道：“《花地》副刊办得亲切，自然，有文人气……《花地》一直保持着一定的品位，它的文风一直比较健康醇厚。这也不易。”“文人气”“健康醇厚”，大抵言其思想蕴含之深厚，其科学、稳定、健康的引领引导，这当然是对我们的勉励期许，需要我们持续努力。&lt;/p&gt;&lt;p&gt;　　当下，移动互联网、人工智能等新技术重构信息生产与传播格局，副刊也要因时而变，回答时代之问：顺应新的传播语境，走进新的应用场景，奔向新的受众群体。近年来，《花地》也在积极转型，着力构建“视觉+听觉+体验”的多维发展体系，让副刊可看、可听、可参与。&lt;/p&gt;&lt;p&gt;　　2025年1月1日，“花地有声”播客在多个音频平台同步上线，以专访文化名家、解读文艺作品、探讨文化热点为特色，以年轻态、轻量化形式传递文化厚度，在时效性与专业度之间寻求平衡。针对漓江文学奖获得者刘楚昕受到关注等文化热点，迅速推出独家点评与深度解读，引导公众进行深层文化思考。&lt;/p&gt;&lt;p&gt;　　在未来的文化传播生态中，持续扎根生活、尊重创作，主动拥抱新媒介、新技术、新场景，以大众需求为导向，构建多形态融合发展的融媒生态，副刊才能持续发挥文化传承、价值引领、连接大众的重要作用，成为传承中华优秀传统文化、繁荣新大众文艺的高地。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;陈桥生&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194791&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194791.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194791.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 副刊之“志”（文思） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194791.html#[08版：副刊] 副刊之“志”（文思）</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：副刊] 到皖南古村看戏</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194792.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 到皖南古村看戏 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							张  扬&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　尚未到腊月，处处粉墙黛瓦的皖南古村，传出一阵阵锣鼓声。&lt;/p&gt;&lt;p&gt;　　那天下午，零星的雨滴，滑过红黄绿三色树叶相映的乌桕树梢，落入近旁碧绿碧绿的油菜地里。在黟县石亭村的古道旁，我刚看罢一座开有四个门的松鹤亭，就听到锣鼓声响起，便急急回身，赶往村中的李氏祠堂。祠堂不大，背靠常年升腾着白云的碧山，对面是连片的良田菜地。石亭村位于闻名遐迩的西递、宏村两村之间，相距各10余公里。群山围合中，天赐一片平原，村民们世世代代在此耕作、生养。&lt;/p&gt;&lt;p&gt;　　戏台因地而设，搭在李氏祠堂的第二进。这座砖木结构的祠堂一度衰败不堪，经修缮，如今牢固可用。看戏的人大多落了座，也有斜倚石柱的。一聊，不仅有上了年纪的本地村民，还有返乡的大学生、本土文化能人等。&lt;/p&gt;&lt;p&gt;　　诸般杂声退去，一名带妆的年轻女演员款款亮相，甫一开嗓，便是温婉的黄梅戏腔。这不过是暖场，供人品赏的“主菜”则是随后上演的贵池傩戏、青阳腔、徽剧、皖南花鼓戏、岳西高腔。&lt;/p&gt;&lt;p&gt;　　对于这些剧种的名字，我并不陌生，曾在乡村舞台或城中剧场观看过一些经典或新编剧目的演出。就在今年夏天，我随友人在歙县、祁门等地的深山中，寻访徽剧和目连戏的传承人。一些会唱戏的老人无需伴奏，就地咿咿呀呀地哼唱起来。几百年前甚至更早的时候，在徽州大大小小的祠堂戏台上，一幕幕的地方戏上演着，村中如过年，老少皆欢。&lt;/p&gt;&lt;p&gt;　　此刻，充盈于我耳目的，是亦真亦幻的面容与腔调不一的戏声。别具意味的，是穿插演出之间的朗诵、对话，这些内容均涉及稀有剧种的传承。当龙形、马状、兔样的彩灯亮闪闪地映照着祠堂内外的各式雕刻，村中错落的屋舍一一点燃了灯火，众人这才惊觉已然黄昏，演出到了尾声。&lt;/p&gt;&lt;p&gt;　　随后的几日，天公作美，未有下雨。送戏下乡的人穿过一条条畅通的公路走向乡野，看戏的人则由相对封闭的室内，转换到开放式的乡村广场上。西递村古牌坊前，绩溪县伏岭镇的戏台上，演员们轮番上场，越来越多的村民与游客们聚拢，“同框”看戏，孩子们开心地现场学着比画。台上表演诙谐，让台下的人一次次开怀大笑。武戏动作快如闪电，引发了热浪般的叫好声。行走皖南古村的我也过足了戏瘾，或清丽或高亢或醇厚的唱腔声调久久回响在耳畔，一些唱词也随之入了心。&lt;/p&gt;&lt;p&gt;　　乡村是戏曲的根脉。从田间地头走出去的古老剧种，因缘际会，“汇合”在山乡田畴间。一路同行看戏的年轻人中，不乏写戏的能手，听说他们做好了驻村的准备，但愿他们的热情不减，乡村也永远有戏。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;张  扬&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194792&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194792.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194792.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 到皖南古村看戏 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194792.html#[08版：副刊] 到皖南古村看戏</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：副刊] 凌晨五点的街灯下</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194793.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 凌晨五点的街灯下 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							向  刚&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　我在鄂西北一个山区集镇开了家杂货店，除了销售高山绿茶、核桃、土蜂蜜等特产外，还附带卖一些日常百货。&lt;/p&gt;&lt;p&gt;　　每天凌晨4点半，我就被闹钟催醒。5点整从家里出发到店铺。此时天未亮，行走在明晃晃的街灯下，仿佛踏着一条银色大道。家离店铺500米，一路经过数十家门店。这个点，除了几家早点铺和农贸市场已营业，大多数门店还紧锁着。&lt;/p&gt;&lt;p&gt;　　街灯下，菜农们个个充满了干劲，一边拉家常，一边把蔬菜从车上搬下来，运到自己的摊位上。蔬菜是自家种的，菜地里现摘，散发着一股淡淡泥土香。他们每天清晨赶到农贸市场，遇人就开怀笑谈，言语间夸耀着自家蔬菜的优点。过硬的蔬菜质量，也让他们的钱袋子变鼓了。&lt;/p&gt;&lt;p&gt;　　凤梅阿姨种菜卖菜20多年了，女儿读大学的钱和嫁妆都是靠她种菜、卖菜挣来。她每天凌晨3点起床，顶着头灯到菜地摘菜。然后把摘好的蔬果分类装进胶筐。她的三轮车一次可以装6只胶筐。以前，她的菜在摊位上摆好，等待顾客来。后来有了微信，就建了一个微信群，群里都是老顾客，每日的菜类第一时间发布到群里。她摊位上的菜，每天都基本可以卖完。&lt;/p&gt;&lt;p&gt;　　我还曾遇见一个特别的卖菜商贩，沿街叫卖，隔几天就提着一只装满时蔬的竹篮从我店前经过。他还把篮子里的菜编成顺口溜，讲蔬菜的生长期、营养价值，朗朗上口，一听便知是个有学问的人。我买过他两次菜，交谈中得知他是名退休教师。退休后把家里的菜园扩大了，种的菜和老伴吃不完，就摘一些提到街上卖。他卖菜不是为了挣钱，而是享受劳动带来的快乐。&lt;/p&gt;&lt;p&gt;　　凌晨5点，早餐店里已热气腾腾，香味飘散。此时吃早点的人并不多，都是急匆匆地吃，赶时间。&lt;/p&gt;&lt;p&gt;　　我到了店铺后，先清点和整理绿茶。然后，整理酒水和饮料。把店里的货物全补齐，卫生做好，天空就露出了鱼肚白。&lt;/p&gt;&lt;p&gt;　　每天清晨，有位固定的熟人会来店里购买一瓶3元钱的大瓶矿泉水，她是位50岁左右的环卫大姐。每次付了钱后，就拧开瓶盖咕嘟咕嘟地大口喝起来。她每天凌晨4点开始打扫街道，到店铺买水时，已经工作了很久。集镇的街道被她和她的同事扫得干干净净。我常看见她工作时的身影，双手紧握扫帚，躬身劲扫，不漏掉任何垃圾，十分动人。&lt;/p&gt;&lt;p&gt;　　清晨来店购物的人较少，一般比较清闲。我通常不会让时间白白流逝，会拿起一本书阅读。我读书慢，遇到好的语句会逐字朗读出声。就这样，一年顶多读完30本书。&lt;/p&gt;&lt;p&gt;　　今年夏天，我爱上了三角梅。去年秋天沿街栽了三角梅，整条街变成三角梅的长廊，十分好看。店门口刚好有一棵。7月底，繁花盛开，满树万紫争艳。一轮花期一个月左右，到8月底，花朵渐渐泛白，往后半个月，残朵全部落光。9月下旬，新一轮的吐蕊开始了，树上紫色花朵又逐天多起来。听说，紫花三角梅开花勤，夏秋都能看见它盛放。&lt;/p&gt;&lt;p&gt;　　我的一天，是从凌晨5点开始。凌晨5点的街灯，照亮了我的人生，照亮了许多早起的勤劳的人。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;向  刚&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194793&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194793.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194793.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 凌晨五点的街灯下 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194793.html#[08版：副刊] 凌晨五点的街灯下</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：副刊] 图片报道</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194794.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 图片报道 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/05/22bb5184-8078-443a-bdaf-f5c613e5a201.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p&gt; 　　中国画《白菜蜻蜓》，作者齐白石，中国美术馆藏。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194794&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194794.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194794.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 图片报道 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194794.html#[08版：副刊] 图片报道</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：副刊] 每一粒雪都有善良的心</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194795.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 每一粒雪都有善良的心 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							黑小白&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　一些雪，选择留在山顶&lt;/p&gt;&lt;p&gt;　　让眺望故乡的人&lt;/p&gt;&lt;p&gt;　　看到炊烟一样的洁白&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　另一些雪，落在枝条上&lt;/p&gt;&lt;p&gt;　　让一无所有的树木&lt;/p&gt;&lt;p&gt;　　重新拥有茂密的叶子&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　还有一些雪，包裹住屋檐&lt;/p&gt;&lt;p&gt;　　让蜷缩在窝里的鸽子&lt;/p&gt;&lt;p&gt;　　梦到天空的蓝&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　更多的雪，贴紧大地&lt;/p&gt;&lt;p&gt;　　让冬眠的虫子&lt;/p&gt;&lt;p&gt;　　还能呼吸到潮润的空气&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;黑小白&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194795&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194795.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194795.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 每一粒雪都有善良的心 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194795.html#[08版：副刊] 每一粒雪都有善良的心</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：副刊] 魂牵梦萦小哈尔腾草原</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194796.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 魂牵梦萦小哈尔腾草原 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							刘  虎&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　10多年前，我调到现在的勘查院工作，次年，被派到南祁连察汗鄂博图岭一带的4个1∶50000图幅做矿产远景调查（1∶50000，一种按照不同比例尺确定的地质工作精度），全面主持技术工作。&lt;/p&gt;&lt;p&gt;　　察汗鄂博图岭一带几乎是地质空白区，此前唯一的系统工作是上世纪80年代完成的1∶200000区域地质调查。因测区海拔几乎全在4000米以上，山大沟深，人烟稀少，交通极其不便，当年未达实际工作精度，只提交了科考报告，前人资料中相互矛盾的地方很多。但是这对我来说不算难事。我在北祁连工作10多年，其中包括祁连山最经典的几个地质区块，相信以自己的专业素养、工作经验、现场能力和敬业精神，不会有大问题。&lt;/p&gt;&lt;p&gt;　　我在小哈尔腾首次带队上山测剖面，仅凭肉眼就鉴定出了许多火山岩。虽鉴定难度极大，但反复辨识后，还是坚持了自己的判断。接下来的几天，新的火山岩被大量发现，证实了我最初的认识。&lt;/p&gt;&lt;p&gt;　　察汗鄂博图岭条件异常艰苦，山势陡峻近乎直立，很多山体终年积雪难以攀登。我们虽住在工区，但每天仅往返交通就要消耗掉大量时间和体力。区内地形复杂，车辆几乎每天都会陷入沙坑、沼泽或河滩。在冰凉的水里徒手挖淤泥、搬石头垫轮胎，如家常便饭。&lt;/p&gt;&lt;p&gt;　　一次我带队检查一处异常，车辆陷入河里，手机没有信号，只能派一个年轻人徒步出山，搭车回工区找来援助，我们回到驻地已是第二天清晨。测区内野生动物众多，随时可能遭遇成群的野牛，还有狼和棕熊等猛兽，有个年轻同事就差点被野牛顶伤。天气也变幻莫测，每天都可能遭受狂风雨雪。一天我们正在山中作业，发生了强沙尘暴，多个同事被风沙卷倒，我也被混合着雪块的沙尘打了个跟头。&lt;/p&gt;&lt;p&gt;　　条件如此艰苦，工作进展一波三折，项目部同事的心却很齐，工作从不打折扣，只盼能在找矿或基础地质研究上有所突破。&lt;/p&gt;&lt;p&gt;　　为突击完成任务，院里先后请来两位外来专家指导我们进一步搭建填图单元。专家虽技术更强，但不熟悉测区基础情况，而野外地质勘查时，任何一个细节都需要全面考虑地质背景才能下结论，所以我依然每天坚持上山。第二批专家撤离那天，我随专家到敦煌，没想到起身送专家离开时，膝盖突然一阵剧痛，瞬间就摔倒在了地上。&lt;/p&gt;&lt;p&gt;　　我被确诊为膝盖过度劳损受伤，医生建议赶紧回兰州治疗。但当时马上就要系统铺开填图、化探样品采集等工作，我负责路线的设计，还要检查野外记录和各类样品，鉴定现场采回的岩石标本。于是只能回到野外，拖着伤病的腿跋涉在察汗鄂博图岭的崇山峻岭间，每天汇总资料、审阅野外记录，根据样品结果安排异常查证等等，休整日则带着年轻人熟悉标本，提高辨识岩性的能力。&lt;/p&gt;&lt;p&gt;　　岩矿标本需要外送。绝大多数鉴定都没问题，两个关键样品的镜下结果却出入较大。反复研究副样并结合现场地质环境，我认定鉴定有误，让对方复检，最终结果和我野外定名一致。我还据此撰写了学术论文。&lt;/p&gt;&lt;p&gt;　　第二年，虽然腿伤始终不见好转，我还是带着一个庞大的技术规划重返小哈尔腾。因天气寒冷连降大雪，驻地海拔太高，几乎全员发生了严重高原反应。人到中年的我，气短胸闷头疼欲裂，双眼脓肿，只得暂时撤离。在敦煌休整两天，症状略微转轻，便又上山，结果发生了更厉害的高反，眼球几乎突到眼眶外面，整个面部重度浮肿，呼吸困难意识模糊，被迫连夜下山。当晚因大雪，被堵在路上的车辆延伸了10多公里。我只得在公路服务区一个人挤人的房间凑合一晚，第二天中午才到敦煌。&lt;/p&gt;&lt;p&gt;　　此后，眼睛始终未能痊愈，腿伤也形影不离。万般无奈，两年前我提前退休。&lt;/p&gt;&lt;p&gt;　　多年来，我的心一直牵绊着小哈尔腾草原，不断重温当初在野外观察到的一手地质现象，多次梦回那片荒寂而富饶的旷野。我始终怀揣一个执念，地质构造、物化探异常及强烈的岩石蚀变都在预示，那是一片富集大矿之地，还暗藏着深入解开祁连山大地构造之谜的钥匙。&lt;/p&gt;&lt;p&gt;　　此生若有机会，我一定重返小哈尔腾草原，实现遗落在那里的学术梦想。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;刘  虎&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194796&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194796.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194796.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 魂牵梦萦小哈尔腾草原 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194796.html#[08版：副刊] 魂牵梦萦小哈尔腾草原</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：副刊] 本版责编：周舒艺</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194797.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本版责编：周舒艺 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月05日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本版邮箱：dadi@peopledaily.cn&lt;/p&gt;&lt;p&gt;　　欢迎广大读者来稿。来稿要求为原创首发，非一稿多投，非AI（人工智能）创作或编辑。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-05 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30194797&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194797.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/05/content_30194797.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本版责编：周舒艺 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/05/content_30194797.html#[08版：副刊] 本版责编：周舒艺</guid>
+      <pubDate>Sat, 05 Dec 2026 11:41:45 +0800</pubDate>
+    </item>
+  </channel>
+</rss>
