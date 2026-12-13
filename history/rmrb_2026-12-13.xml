@@ -1,0 +1,1308 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>人民日报 - 每日全文订阅</title>
+    <link>https://paper.people.com.cn/</link>
+    <description>基于 Python 自动化高并发抓取的人民日报全版面全正文 RSS</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sat, 12 Dec 2026 11:53:56 +0000</lastBuildDate>
+    <item>
+      <title>[01版：要闻] 同舟共济  共赴新程</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196001.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 同舟共济  共赴新程 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——写在习近平主席应邀赴美国出席二十国集团领导人第二十一次峰会之际 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  龚  鸣  刘玲玲  白紫微&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　新时代中国特色大国外交的篇章，即将再次写下浓墨重彩的一笔。&lt;/p&gt;&lt;p&gt;　　应美国总统特朗普邀请，习近平主席将于12月13日至16日赴美出席二十国集团领导人第二十一次峰会。&lt;/p&gt;&lt;p&gt;　　二十国集团是国际经济合作的主要平台，汇聚全球主要发达经济体和新兴市场经济体。2013年以来，习近平主席11次出席或主持二十国集团领导人峰会，就世界经济与全球治理的共同关切，提出倡议、推动合作、传递信心。&lt;/p&gt;&lt;p&gt;　　国际社会普遍期待，习近平主席此行将进一步凝聚全球合作共识，同各方一道助力世界经济增长、完善全球治理，携手开辟共同发展繁荣的美好未来。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;把握好增长繁荣稳定大方向&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“以更大的开放拥抱发展机遇，以更好的合作谋求互利共赢”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　“保持世界经济稳定发展的共同需要催生了二十国集团。”习近平主席曾深刻指出二十国集团成立初心。2008年国际金融危机发生，二十国集团同舟共济、勠力同心，推动世界经济走出衰退深渊。&lt;/p&gt;&lt;p&gt;　　当前，世界经济增长乏力，不确定性依然突出，二十国集团迈阿密峰会强调“促进经济增长和繁荣”。身处应对风险挑战、开拓增长空间的最前沿的二十国集团，应重拾同舟共济的伙伴精神，把握好促进世界经济增长繁荣稳定大方向。&lt;/p&gt;&lt;p&gt;　　——开放合作，为世界经济打开更加广阔的空间。&lt;/p&gt;&lt;p&gt;　　建设开放型世界经济，“是二十国集团应对国际金融危机的重要经验，也是推动世界经济增长的重要路径”。&lt;/p&gt;&lt;p&gt;　　2013年，习近平主席第一次出席二十国集团领导人峰会，就呼吁共同维护和建设开放型世界经济。2016年，杭州峰会发表《二十国集团领导人杭州峰会公报》，核准28份具体成果文件，形成“放眼长远、综合施策、扩大开放、包容发展”的“杭州共识”，倡议二十国集团坚持构建开放型世界经济，制定全球贸易增长战略和全球投资指导原则，增强贸易和投资对经济增长的拉动作用。10多年来，中国主张一脉相承，坚定如初。&lt;/p&gt;&lt;p&gt;　　保护主义政策如饮鸩止渴，人为割裂全球市场，损害的是共同利益。《2026年世界贸易报告》测算，在强化多边合作和全球贸易体系走向碎片化的两种不同情景下，全球国内生产总值的差距可达到10个百分点。&lt;/p&gt;&lt;p&gt;　　二十国集团加强宏观政策协调，以开放促合作，坚定维护多边主义和自由贸易，正是大势所趋、时代所盼、人心所向。&lt;/p&gt;&lt;p&gt;　　——创新合作，为世界经济积蓄更具潜力的动能。&lt;/p&gt;&lt;p&gt;　　创新是从根本上打开增长之锁的钥匙。世界经济历次跨越式发展，无不伴随科技和产业的深刻变革。&lt;/p&gt;&lt;p&gt;　　从推动二十国集团首次围绕创新采取行动，就《二十国集团创新增长蓝图》达成共识，到提出“携手构建普惠平衡、协调包容、合作共赢、共同繁荣的全球数字经济格局”，再到强调“完善全球数字治理，建设创新型世界经济”……创新增长的中国方案与时俱进，不断彰显现实意义。&lt;/p&gt;&lt;p&gt;　　新一轮科技革命和产业变革加速突破，向创新要动力，向合作要活力，比任何时候都更加紧迫。今年10月，世界贸易组织大幅上调全球货物贸易增长预期，人工智能相关投资的强劲增长是重要因素之一。&lt;/p&gt;&lt;p&gt;　　二十国集团应牢牢抓住新科技革命机遇，推进新技术应用、数字经济、人工智能等各领域合作，培育可持续增长动能，用实实在在的成果彰显二十国集团的生命力和领导力。&lt;/p&gt;&lt;p&gt;　　合作的空间，在开放中拓展；增长的动力，在创新中激发。从中国的发展故事，可以更好看清这一逻辑。&lt;/p&gt;&lt;p&gt;　　外资准入负面清单缩减至全国版29项，制造业领域外资准入限制全面“清零”，对53个非洲建交国全面实施零关税，进博会已举办9届……加入世界贸易组织25年来，中国坚持开放合作，维护多边贸易体制，开放的大门越开越大，共享的机遇越来越多。&lt;/p&gt;&lt;p&gt;　　专利申请量连续15年居全球第一，拥有25个全球百强创新集群，人工智能、机器人、创新药等新兴前沿技术迅猛发展，有望形成新的支柱产业……中国经济发展动能向新、结构向优，持续为世界经济注入宝贵的稳定性、确定性。&lt;/p&gt;&lt;p&gt;　　“以更大的开放拥抱发展机遇，以更好的合作谋求互利共赢”，二十国集团将为世界经济增长创造新机遇、注入新动力。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;做大分好全球发展蛋糕&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“我们的目标是让增长和发展惠及所有国家和人民”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　放眼世界，全球图景交织着多重挑战。加快落实联合国2030年可持续发展议程，实现更加强劲、绿色、健康的全球发展，二十国集团应该体现大国担当，发挥表率作用。&lt;/p&gt;&lt;p&gt;　　二十国集团领导人峰会，见证了中国以自身发展推动全球发展的实干笃行。&lt;/p&gt;&lt;p&gt;　　2016年，习近平主席主持杭州峰会，首次把发展问题置于全球宏观政策框架的突出位置；&lt;/p&gt;&lt;p&gt;　　2021年9月，习近平主席提出全球发展倡议，同年10月，在以视频方式出席二十国集团领导人第十六次峰会时，特别强调“这同二十国集团推动全球发展宗旨和重点方向高度契合，欢迎各国积极参与”；&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　2024年，习近平主席在里约热内卢峰会上，分享中国脱贫攻坚实践，讲述“弱鸟”先飞、高飞带来的信心和可能，并宣布中国支持全球发展的八项行动。&lt;/p&gt;&lt;p&gt;　　…………&lt;/p&gt;&lt;p&gt;　　各国共同发展才是真发展。中国以实实在在的行动引领二十国集团聚焦发展议题，既是对广大发展中国家期待的回应，也为世界经济增长增添持久动力。&lt;/p&gt;&lt;p&gt;　　——全力推动发展，把合作“蛋糕”做大。&lt;/p&gt;&lt;p&gt;　　中国同130多个国家和国际组织一道推进全球发展倡议，在八大重点领域开展2000多个合作项目、培训各类人才超过20万名。仅全球发展和南南合作基金框架下的务实合作，就在70多个国家落地200多个项目，直接惠及超过4000万民众。&lt;/p&gt;&lt;p&gt;　　“全球发展倡议相关合作领域不断拓展、合作内容持续深化，为推动国际社会重新聚焦发展问题、构建全球发展伙伴关系提供了重要平台。”联合国工业发展组织总干事格尔德·穆勒说。&lt;/p&gt;&lt;p&gt;　　在可持续发展挑战中，贫困问题排在前头。中国在8亿贫困人口全部脱贫基础上，积极与各国开展减贫合作、分享减贫经验。中方加入二十国集团“抗击饥饿与贫困全球联盟”，并宣布支持减贫和粮食安全国际合作，重振全球可持续发展伙伴关系。&lt;/p&gt;&lt;p&gt;　　“没有任何一个国家像中国一样，为推进全球消除贫困这一崇高事业作出如此巨大的贡献。”印度新南亚论坛创始人、主席苏廷德拉·库尔卡尼说。&lt;/p&gt;&lt;p&gt;　　——注重成果共享，坚持把“蛋糕”分好。&lt;/p&gt;&lt;p&gt;　　如何让发展成果更公平惠及每一个国家、每一个人，始终是中方心之所系。用好新技术和新业态发展带来的红利，防止出现新的鸿沟，是世界面临的新课题。&lt;/p&gt;&lt;p&gt;　　在二十国集团平台上，中方倡导普惠包容的经济全球化，鼓励国际创新合作，“让创新成果得以广泛应用，惠及更多国家和人民”“支持发展中国家更好融入数字化、智能化、绿色化发展潮流”。中方提出《二十国集团数字创新合作行动计划》，推动数字技术创新应用，并与多国发起“开放科学国际合作倡议”，推动全球科技创新成果更多惠及全球南方。&lt;/p&gt;&lt;p&gt;　　中国人工智能开源大模型全球累计下载量突破100亿次，“中国天眼”、可控核聚变、量子科技等大科学装置向全球开放，气象智能预警方案“妈祖”在8个国家落地应用、在50多个国家开展云端试用……一项项中国创新成果，成为造福全人类的国际公共产品。&lt;/p&gt;&lt;p&gt;　　“中国没有把技术‘圈在高墙之内’，而是努力推广新技术，帮助其他经济体发展。”加拿大韦博领创电子商务公司首席执行官雅各布·库克如是评价。&lt;/p&gt;&lt;p&gt;　　“我们的目标是让增长和发展惠及所有国家和人民，让各国人民特别是发展中国家人民的日子都一天天好起来！”杭州峰会上的回响，依旧激励着各方凝聚合力、共筑未来。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;构建更加公正合理的全球经济治理体系&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“继续做完善全球治理、推动历史进步的力量”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　世界百年变局加速演进，风险挑战层出不穷，全球治理赤字凸显。“站在新的起点上，二十国集团应该承前启后、继往开来，继续做完善全球治理、推动历史进步的力量。”习近平主席在里约热内卢峰会上这样强调。&lt;/p&gt;&lt;p&gt;　　完善全球治理，不仅事关公平，也直接影响应对挑战和危机的针对性和有效性。多年来，习近平主席在二十国集团这一多边舞台上，让中国的全球治理观愈加深入人心。去年9月，习近平主席提出全球治理倡议，以奉行主权平等、遵守国际法治、践行多边主义、倡导以人为本、注重行动导向为核心理念，获得国际社会广泛认同，其核心要义已写入二十国集团等多边会议文件。&lt;/p&gt;&lt;p&gt;　　联合国前副秘书长、联合国环境规划署前执行主任埃里克·索尔海姆认为，全球治理倡议倡导构建一个反映当下世界格局的全球治理体系、一个以成果为导向的全球治理体系，真正带来实实在在的改变。&lt;/p&gt;&lt;p&gt;　　世界命运由各国共同掌握，国际规则由各国共同书写，全球事务由各国共同治理，发展成果由各国共同分享——这是全球治理的愿景。落实到二十国集团平台，关键在于带头践行真正的多边主义，坚定维护以联合国为核心的国际体系、以国际法为基础的国际秩序、以联合国宪章宗旨和原则为基础的国际关系基本准则。&lt;/p&gt;&lt;p&gt;　　二十国集团本身就是协商合作的产物。成员既有发达国家，也有新兴市场国家，从成立之时起，各成员一起协商，共商规则，共建机制，共迎挑战，体现了世界经济格局变化和国际经济关系发展大趋势。2023年，非盟正式加入二十国集团，新兴经济体占到二十国集团成员总数一半以上，国际社会盛赞这一事件为“全球治理体系朝着更加公正合理方向发展的里程碑”。&lt;/p&gt;&lt;p&gt;　　面对气候变化、能源、粮食等多重挑战，二十国集团应展现更加积极的政治意愿，推动更为广泛的国际合作。要支持以世界贸易组织为核心的多边贸易体制，共同维护和加强最惠国待遇原则这一基石，为全球贸易注入稳定性和可预见性；以集体行动维护开放秩序，以可持续发展缩小全球鸿沟，以数智合作释放增长动能，增强全球经济增长动能与韧性。&lt;/p&gt;&lt;p&gt;　　在关键时刻为世界经济和全球治理把准航向，为市场增强信心，给人民带来希望，这是二十国集团肩负的重任与期待。二十国集团应以伙伴精神为指引，超越分歧、凝聚合力，扛起推动全球增长、共克全球性难题的时代使命。&lt;/p&gt;&lt;p&gt;　　中国将与二十国集团各成员一道，以负责任大国担当，继续发挥建设性作用，提供多元国际公共产品，推动构建更加公正合理的全球经济治理体系，推动更加包容、更加普惠、更有韧性的全球发展。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  龚  鸣  刘玲玲  白紫微&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——写在习近平主席应邀赴美国出席二十国集团领导人第二十一次峰会之际 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196001&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196001.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196001.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 同舟共济  共赴新程 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196001.html#[01版：要闻] 同舟共济  共赴新程</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 习近平将赴美国出席二十国集团领导人峰会</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196002.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 习近平将赴美国出席二十国集团领导人峰会 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 外交部介绍有关安排和中方期待 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月11日电  外交部发言人12月11日宣布：应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。&lt;/p&gt;&lt;p&gt;　　本报北京12月11日电  （记者崔琦）应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。外交部发言人毛宁11日在例行记者会上介绍有关安排和中方期待。&lt;/p&gt;&lt;p&gt;　　毛宁表示，当前，百年变局加速演进，国际形势变乱交织，世界经济增长乏力。国际社会普遍期待二十国集团发挥国际经济合作主要论坛作用，为促进世界增长注入动力，为完善全球经济治理作出贡献。&lt;/p&gt;&lt;p&gt;　　“习近平主席将出席峰会并发表重要讲话，围绕‘促进经济增长和繁荣’主题，阐述中方立场主张。”毛宁表示，中方愿同各方一道努力，合作应对挑战，共谋全球治理，共商全球发展，推动迈阿密峰会取得积极成果。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 外交部介绍有关安排和中方期待 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196002&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196002.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196002.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 习近平将赴美国出席二十国集团领导人峰会 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196002.html#[01版：要闻] 习近平将赴美国出席二十国集团领导人峰会</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 习近平《建设亚太共同体，续写“亚太奇迹”新篇章——在亚太经合组织第三十三次领导人非正式会议上的讲话》单行本出版</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196003.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 习近平《建设亚太共同体，续写“亚太奇迹”新篇章——在亚太经合组织第三十三次领导人非正式会议上的讲话》单行本出版 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　新华社北京12月11日电  国家主席习近平《建设亚太共同体，续写“亚太奇迹”新篇章——在亚太经合组织第三十三次领导人非正式会议上的讲话》单行本，已由人民出版社出版，即日起在全国新华书店发行。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196003&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196003.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196003.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 习近平《建设亚太共同体，续写“亚太奇迹”新篇章——在亚太经合组织第三十三次领导人非正式会议上的讲话》单行本出版 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196003.html#[01版：要闻] 习近平《建设亚太共同体，续写“亚太奇迹”新篇章——在亚太经合组织第三十三次领导人非正式会议上的讲话》单行本出版</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 习近平《坚定信心，勇毅前行  共创亚太光明未来——在亚太经合组织工商领导人峰会上的主旨演讲》单行本出版</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196004.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 习近平《坚定信心，勇毅前行  共创亚太光明未来——在亚太经合组织工商领导人峰会上的主旨演讲》单行本出版 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　新华社北京12月11日电  国家主席习近平《坚定信心，勇毅前行  共创亚太光明未来——在亚太经合组织工商领导人峰会上的主旨演讲》单行本，已由人民出版社出版，即日起在全国新华书店发行。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196004&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196004.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196004.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 习近平《坚定信心，勇毅前行  共创亚太光明未来——在亚太经合组织工商领导人峰会上的主旨演讲》单行本出版 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196004.html#[01版：要闻] 习近平《坚定信心，勇毅前行  共创亚太光明未来——在亚太经合组织工商领导人峰会上的主旨演讲》单行本出版</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 不断开创文艺事业繁荣发展新局面</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196005.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 不断开创文艺事业繁荣发展新局面 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——论学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报评论员&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　文艺是时代前进的号角，一个时代有一个时代的文艺。&lt;/p&gt;&lt;p&gt;　　在中国文联十二大、中国作协十一大开幕式上，习近平总书记着眼于建设社会主义文化强国、铸就中华文化新辉煌，寄望文艺战线和广大文艺工作者“以奋进姿态和扎实工作不断开创文艺事业繁荣发展新局面”。&lt;/p&gt;&lt;p&gt;　　文化是一个国家、一个民族的灵魂。&lt;/p&gt;&lt;p&gt;　　没有先进文化的积极引领，没有人民精神世界的极大丰富，没有民族精神力量的不断增强，一个国家、一个民族不可能屹立于世界民族之林。&lt;/p&gt;&lt;p&gt;　　实现中华民族伟大复兴，是近代以来中国人民最伟大的梦想。实现这个伟大梦想，需要物质文明极大发展，也需要精神文明极大发展。可以说，没有中华文化繁荣兴盛，就没有中华民族伟大复兴。&lt;/p&gt;&lt;p&gt;　　看今日中国，经济总量连续跨越新关口，“两大奇迹”不断续写新篇章；&lt;/p&gt;&lt;p&gt;　　机器人“进场打工”、机器狗“下乡务农”，“创新中国”活力竞相涌流；&lt;/p&gt;&lt;p&gt;　　“进博之约”持续扩容、广交会常办常新、APEC“中国年”世界瞩目，“开放中国”彰显强大吸引力……&lt;/p&gt;&lt;p&gt;　　我国经济实力、科技实力、国防实力、综合国力和国际影响力显著提升，全国各族人民更加自信、自立、自强，中华民族伟大复兴势不可挡。&lt;/p&gt;&lt;p&gt;　　越是接近宏伟目标，越需要振奋民族精神、凝聚奋进力量，越需要发挥文艺聚人心、暖民心、强信心的重要作用。&lt;/p&gt;&lt;p&gt;　　不断开创文艺事业繁荣发展新局面，推出更多反映时代呼声、展现人民奋斗、振奋民族精神、陶冶高尚情操的优秀作品，必能不断激发强国建设、民族复兴的强大力量。&lt;/p&gt;&lt;p&gt;　　“盖有非常之功，必待非常之人。”人是事业发展最关键的因素。一个民族的文化丰碑，一个时代的精神大厦，需要一代又一代文化人才铸就和支撑。&lt;/p&gt;&lt;p&gt;　　习近平总书记强调：“繁荣发展文艺事业必须造就一批有影响力、有代表性的文艺领军人才，建设一支规模宏大、结构合理的文艺人才队伍。”&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　从中国国家话剧院推出“青年编剧创作扶持计划”，到国家京剧院推行青年演员“一人一策”精准培养模式，再到各地推进文艺创作孵化平台建设……&lt;/p&gt;&lt;p&gt;　　尊重文艺人才成长规律，营造良好学习和工作环境，将人才培养、使用、服务综合贯通起来，敢于让青年人挑大梁、当主角，才能促进文艺领域人才辈出。&lt;/p&gt;&lt;p&gt;　　文艺的生命力在于创新创造。与时俱进、自强不息，是中华民族的鲜明禀赋，也是我国文艺不断繁荣发展的强大动力。&lt;/p&gt;&lt;p&gt;　　动画作品《长安三万里》《中国奇谭》取材于古代经典、根植于美学传统，尽显“以古人之规矩，开自己之生面”；&lt;/p&gt;&lt;p&gt;　　红色舞台剧《重庆·1949》以新技术创造新体验，引发海内外观众共情共鸣；&lt;/p&gt;&lt;p&gt;　　中央民族乐团联合直播平台，打造民乐演出“第二舞台”，让悠扬民乐抵达更多受众……&lt;/p&gt;&lt;p&gt;　　新时代文艺坚持守正创新，在对中华优秀传统文化的创造性转化、创新性发展中实现面向未来的创造，神州大地升腾起“郁郁乎文哉”的盛大气象。&lt;/p&gt;&lt;p&gt;　　今天，文艺形态不断丰富，传播方式快速迭代，新的文艺组织、文艺群体大量涌现。增强文艺创新创造活力，既需要文艺工作者大胆探索，锐意进取，把创新精神贯穿文艺创作全过程；也需要深化改革、改进管理，破除一切束缚创新的条条框框。&lt;/p&gt;&lt;p&gt;　　从创新管理理念、机制、方式、手段，到强化各类政策协同发力，不断提高改革综合效应，多措并举，才能让文艺创新创造的源泉充分涌流、活力竞相迸发。&lt;/p&gt;&lt;p&gt;　　伟大事业需要伟大精神。&lt;/p&gt;&lt;p&gt;　　实现中华民族伟大复兴，文艺的作用不可替代，文艺工作者大有可为。奋进新征程，以习近平文化思想为指引，广大文艺工作者坚定文化自信，矢志创新创造，努力实干担当，定能铸就新时代文艺高峰，为阔步走向复兴的伟大民族提供源源不竭的精神动力。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报评论员&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——论学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196005&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196005.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196005.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 不断开创文艺事业繁荣发展新局面 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196005.html#[01版：要闻] 不断开创文艺事业繁荣发展新局面</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 培育和激发内需潜力</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196006.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 培育和激发内需潜力 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——论学习贯彻中央经济工作会议精神 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报评论员&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　明年经济怎么干？把握重点是关键。&lt;/p&gt;&lt;p&gt;　　12月9日至10日举行的中央经济工作会议围绕六个重大问题作出系统部署，排在首位的是“培育和激发内需潜力”。这是以习近平同志为核心的党中央科学分析当前经济形势、把握我国发展大势作出的战略谋划，为我们纲举目张、狠抓落实指明了主攻方向。&lt;/p&gt;&lt;p&gt;　　大国经济的优势是内需为主导、内部可循环。习近平总书记高度重视扩大内需，深刻指出“让内需成为经济发展的主动力”，反复强调要“牢牢把握扩大内需这个战略基点”，引领推动内需成为拉动经济增长的主动力和稳定锚。&lt;/p&gt;&lt;p&gt;　　“十五五”开局之年，我国经济在闯关夺隘中稳健前行、保持强大韧性和活力，一个重要方面就在于坚持扩大内需这个战略基点，坚持惠民生和促消费、投资于物和投资于人紧密结合，充分挖掘强大国内市场的潜力。&lt;/p&gt;&lt;p&gt;　　从“加力扩围”走向“提质增效”，2026年前11个月，以旧换新累计带动相关商品销售超2.2万亿元；深入实施提振消费专项行动，今年1到10月份社会消费商品和服务零售总额同比增长2.5%……政策精准，深挖内需潜力、激发强劲动能。数据显示，今年前三季度内需对经济增长的贡献率超过七成，最终消费支出贡献率达46.7%，拉动经济增长2.1个百分点。&lt;/p&gt;&lt;p&gt;　　从经济发展历程看，外需跌宕起伏的情况时有发生，而内需更可把控。扩大内需既关系经济稳定，也关系社会民生，始终是我们应对风险挑战、牢牢把握发展主动权的战略基点，是长期战略，不是权宜之计。越是经济发展环境出现许多新变化、国际形势演变深刻影响国内发展，越要用好用足宏观政策，深入挖掘内需潜力，充分发挥内需的主动力作用。&lt;/p&gt;&lt;p&gt;　　这次会议强调“把实施扩大内需战略和就业优先战略摆在突出位置”，彰显了统筹经济发展和民生改善的鲜明导向。会议部署“培育和激发内需潜力”，提出“整体优化扩大内需政策”，具有很强的针对性和指向性。&lt;/p&gt;&lt;p&gt;　　当前我国经济处在转型发展的关键时期。既要看到，居民消费正在向发展型、改善型消费升级，投资结构也发生新的变化，供给体系和需求结构存在一些错配。又要看到，我国内需潜力仍然巨大，培育和激发内需潜力大有可为。&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　从消费看，我国是全球第二大消费市场，拥有全球最大规模中等收入群体，蕴含着巨大消费潜力。商品消费持续扩容提质，智能绿色商品零售额持续快速增长。服务消费正在成为新引擎，2025年服务性消费支出占居民人均消费支出的比重达到46.1%，但与发达国家相比仍有较大提升空间。顺应消费结构升级趋势，加快服务业扩能提质，将有效释放内需潜力。&lt;/p&gt;&lt;p&gt;　　从投资看，我国产业转型升级、传统和新型基础设施建设等蕴含巨大投资潜力。今年1至10月份，全国知识产权产品投资同比增长9.2%，拉动全部投资增长1.3个百分点。包括“六张网”在内的一大批重大工程项目加快落地建设，带动现代化基础设施体系相关投资较快增长。我国城市更新发展空间广阔，未来五年有望完成投资15万亿元。&lt;/p&gt;&lt;p&gt;　　整体优化扩大内需政策，关键在于加强各类政策统筹协调，破除卡点堵点，把潜力变为势能。既要制定实施以高质量发展促进居民增收的政策措施，优化财政金融协同促内需政策，落实养老和生育支持政策等，培育更多消费增长点，推动消费扩容提质；又要加快推进“十五五”规划109项重大工程项目和“六张网”规划建设，优化用好新型政策性金融工具，加强知识产权等无形资产投资，有效激发民间投资活力。&lt;/p&gt;&lt;p&gt;　　市场潜力巨大，产业体系完整，人才资源雄厚，基础设施完备，新动能增势强劲，经济发展基础稳、韧性强、后劲足的综合优势突出，这是我们的底气所在。坚定信心、发挥优势、鼓足干劲，不折不扣抓好党中央决策部署落地落实，我们定能推动经济持续向新向优向好发展。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报评论员&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——论学习贯彻中央经济工作会议精神 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196006&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196006.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196006.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 培育和激发内需潜力 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196006.html#[01版：要闻] 培育和激发内需潜力</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 李强主持召开国务院常务会议</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196007.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 李强主持召开国务院常务会议 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　新华社北京12月11日电  国务院总理李强12月11日主持召开国务院常务会议，深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》。&lt;/p&gt;&lt;p&gt;　　会议强调，要自觉把思想和行动统一到党中央关于经济形势的科学判断和对明年经济工作的决策部署上来，对发展环境中的新情况新变化做到心中有数，对经济运行中的风险挑战保持清醒认识，进一步增强责任感、紧迫感，不折不扣抓好贯彻落实，确保各项工作符合党中央决策意图。国务院各部门要准确把握经济工作中的重大问题，结合自身职责，找准工作切口，围绕突出矛盾、卡点堵点谋划政策举措，把党中央部署转化为本领域具体工作清单。要强化大局意识，加强跨领域政策和事项的统筹协调，牵头部门切实担起主体责任，相关部门积极配合，协同攻坚抓出工作实效。要靠前发力保持明年经济平稳运行，对已经明确的举措抓紧推动实施，能往前赶的尽量往前赶，做好各项政策跨年度衔接，扎实有力推进各项工作，以实际行动为发展大局多作贡献。&lt;/p&gt;&lt;p&gt;　　会议指出，一年多来，有关部门和地方认真组织实施要素市场化配置综合改革试点工作，结合实际开展差异化探索，取得阶段性成效。要及时总结经验，加快形成一批可复制可推广的制度成果，适时向全国推广，在更大范围释放改革红利。要聚焦完善要素市场化配置体制机制，进一步深化拓展改革试点，促进各类要素跨区域高效流动、精准对接，推动全国统一大市场建设取得更大成效。&lt;/p&gt;&lt;p&gt;　　会议决定，对《防止拆船污染环境管理条例》等12部行政法规的部分条款予以修改，废止《建设项目环境保护管理条例》。&lt;/p&gt;&lt;p&gt;　　会议还研究了其他事项。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196007&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196007.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196007.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 李强主持召开国务院常务会议 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196007.html#[01版：要闻] 李强主持召开国务院常务会议</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 王沪宁出席纪念西安事变90周年座谈会并讲话</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196008.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 王沪宁出席纪念西安事变90周年座谈会并讲话 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　本报北京12月11日电  纪念西安事变90周年座谈会11日在京举行。中共中央政治局常委、全国政协主席王沪宁出席并讲话。&lt;/p&gt;&lt;p&gt;　　王沪宁表示，西安事变是在20世纪30年代中国遭受空前严重民族危机的形势下发生的、具有重大意义和深远影响的历史事件。90年前，在抗日民族统一战线政策的影响和全国抗日救亡运动的感召下，张学良、杨虎城两位将军毅然发动西安事变，中国共产党从民族大义出发，促成西安事变和平解决。张学良、杨虎城两位将军的崇高爱国义举“有大功于抗战事业”，是中华民族的“千古功臣”。西安事变及其和平解决，成为时局转换的枢纽，为全民族抗战的实现和争取抗日战争的胜利创造了条件、凝聚了力量。&lt;/p&gt;&lt;p&gt;　　王沪宁表示，今天的中国走过不平凡的发展历程，中国共产党团结带领全国各族人民创造了经济快速发展和社会长期稳定两大奇迹，书写了中华民族几千年历史上最恢宏的史诗，迎来了中华民族从站起来、富起来到强起来的伟大飞跃。我们纪念西安事变，就是要铭记历史、面向未来，在以习近平同志为核心的中共中央坚强领导下，不断把先辈们开创的伟大事业推向前进，同心协力共襄中华民族伟大复兴盛举。要弘扬伟大的爱国主义精神，坚持爱国和爱党、爱社会主义相统一，深入学习贯彻习近平新时代中国特色社会主义思想，激励海内外中华儿女共同把伟大祖国建设得更加繁荣富强。要凝聚全民族团结奋斗的强大力量，弘扬中华民族伟大团结精神，巩固和发展最广泛的爱国统一战线，铸牢中华民族共同体意识，为推进中国式现代化广泛凝聚人心、凝聚共识、凝聚智慧、凝聚力量。要坚定实现民族复兴、国家统一的信心决心，广泛团结两岸同胞，推动两岸关系和平发展、推进祖国统一大业，携手共创民族复兴、祖国统一的美好未来。&lt;/p&gt;&lt;p&gt;　　座谈会由中共中央政治局委员、中央统战部部长李干杰主持。全国人大常委会副委员长、民革中央主席郑建邦，张学良将军侄女张闾蘅，杨虎城将军之孙杨瀚，台湾同胞代表纪欣，中央党史和文献研究院院长曲青山在会上发言。&lt;/p&gt;&lt;p&gt;　　王毅、苏辉、王东峰，中央党政军群有关部门和陕西省负责同志，各民主党派中央、全国工商联负责人和无党派人士代表，西安事变亲历者亲属、港澳台同胞和海外侨胞代表及专家学者参加座谈会。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196008&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196008.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196008.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 王沪宁出席纪念西安事变90周年座谈会并讲话 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196008.html#[01版：要闻] 王沪宁出席纪念西安事变90周年座谈会并讲话</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 粮食单产首超400公斤</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196009.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 2026年粮食实现增产丰收 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 粮食单产首超400公斤 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202612/12/525304ce-5248-4d35-b9bc-1df0060bb2e4.jpg" class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　12月7日，浙江温岭市坞根镇白璧村，收割机在收获晚稻。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　吴达夫摄（影像中国）&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/525304ce-5248-4d35-b9bc-1df0060bb2e4.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt; 　　本报北京12月11日电  （记者刘志强、郁静娴）国家统计局11日发布2026年粮食产量数据：全国粮食产量14446.9亿斤，比上年增加149.4亿斤，增长1.0%，连续3年稳定在1.4万亿斤以上，全年粮食实现增产丰收。全国粮食单产首超400公斤，达402.7公斤/亩。&lt;/p&gt;&lt;p&gt;　　（相关报道见第四版） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 2026年粮食实现增产丰收 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196009&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196009.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196009.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 粮食单产首超400公斤 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196009.html#[01版：要闻] 粮食单产首超400公斤</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 中管干部学习贯彻党的二十届五中全会精神研讨班在京举办</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196010.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中管干部学习贯彻党的二十届五中全会精神研讨班在京举办 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 蔡奇出席开班式并讲话 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　本报北京12月11日电  第1期中管干部学习贯彻党的二十届五中全会精神研讨班11日上午在中央党校（国家行政学院）开班，中共中央政治局常委、中央书记处书记蔡奇出席开班式并讲话。他表示，中管干部要在学习贯彻党的二十届五中全会精神上带好头、履好责，更加深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，进一步把思想和行动统一到党中央决策部署上来，勠力同心，真抓实干，以实际行动迎接党的二十一大胜利召开。&lt;/p&gt;&lt;p&gt;　　为深入学习贯彻党的二十届五中全会精神，经党中央批准，12月中下旬在中央党校（国家行政学院）举办4期研讨班，对中管干部进行集中轮训。&lt;/p&gt;&lt;p&gt;　　蔡奇在讲话中指出，深入学习贯彻党的二十届五中全会精神是当前和今后一个时期全党的重大政治任务。要进一步深刻认识新时代全面从严治党取得的重大成就，搞清楚怎么来的、有什么重大影响、如何巩固发展，坚定前进信心，努力创造经得起实践、人民、历史检验的新业绩。进一步深刻认识持之以恒推进全面从严治党的重要性紧迫性，保持越是长期执政越谨慎、越是承平日久越警醒、越是环境复杂越坚定的状态，聚精会神把党建设好、建设强。进一步深刻认识习近平党建思想为深入推进新时代党的建设新的伟大工程提供了根本遵循和行动指南，更加自觉运用这一思想指导解决党的建设面临的突出问题。进一步深刻认识持之以恒推进全面从严治党的总体要求，在管党治党实践中全面把握、统筹贯彻、综合运用并不断丰富发展。进一步深刻认识全会《决定》部署的战略任务和重大举措，带头把加强党性修养作为终身课题，提高贯彻执行民主集中制的素养和能力，深入贯彻新时代党的组织路线，落实新时代好干部标准，体系化推进各层级各领域党组织建设，驰而不息正风肃纪，坚定走好中国特色反腐败之路，持续高质量推进党内法规制度建设。进一步深刻认识持之以恒推进全面从严治党必须扭住管党治党责任制“牛鼻子”，严于律己、严负其责、严管所辖，种好党建工作责任田。要把自己摆进去，把职责摆进去，把工作摆进去，把全会部署和要求转化为加强本地区本部门本单位党的建设的有效举措，将全会的“规划图”变为具体的“施工图”，不断开创新时代管党治党、兴党强党新局面，为推进中国式现代化提供根本保证。&lt;/p&gt;&lt;p&gt;　　石泰峰主持开班式，李书磊、陈文清、刘金国、王小洪出席开班式。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 蔡奇出席开班式并讲话 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196010&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196010.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196010.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中管干部学习贯彻党的二十届五中全会精神研讨班在京举办 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196010.html#[01版：要闻] 中管干部学习贯彻党的二十届五中全会精神研讨班在京举办</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 为世界经济增长和全球发展繁荣注入新动力</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196011.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 为世界经济增长和全球发展繁荣注入新动力 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——国际社会期待习近平主席出席二十国集团领导人第二十一次峰会 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　应美利坚合众国总统特朗普邀请，国家主席习近平将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。接受本报记者采访的国际人士表示，期待习近平主席在本次峰会上阐述有关推进开放合作、完善全球经济治理的中国主张，为世界经济增长和全球发展繁荣注入新动力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“推动各经济体开展对话、增进互信、促进务实合作”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　俄罗斯人民友谊大学副教授奥列格·季莫费耶夫表示，作为二十国集团重要成员和最大发展中国家，中国致力于提升广大发展中国家代表性和发言权，为推动构建更加公正合理的全球治理体系作出突出贡献。“期待中国提出更多推动全球发展的建设性举措和主张，为促进平等有序的世界多极化、普惠包容的经济全球化贡献中国方案。”&lt;/p&gt;&lt;p&gt;　　“过去几十年，中国发展成就斐然，对全球经济增长的重要性毋庸置疑。”澳大利亚小企业协会主席比尔·朗表示，全球不确定性日益上升，二十国集团比以往任何时候都更需要倡导开放市场、自由贸易、国际合作与良性竞争，“期待中国继续发挥重要作用，推动各经济体开展对话、增进互信、促进务实合作”。&lt;/p&gt;&lt;p&gt;　　“当今世界面临诸多挑战，中国聚焦发展议题，帮助全球南方国家增强自主发展能力。”乌干达发展观察中心执行主任阿拉维·塞曼达表示，期待习近平主席在此次峰会上提出更多发展主张，也希望中国继续通过基础设施建设、产业投资、技术合作和发展经验分享，助力广大发展中国家更好地融入全球产业链价值链。&lt;/p&gt;&lt;p&gt;　　墨西哥大都会自治大学副教授爱德华多·齐利—阿潘戈表示，当前，世界经济增长放缓，联合国2030年可持续发展议程落实进度滞后。“期待中国在二十国集团中继续发挥引领作用，推动各方把发展置于全球宏观政策框架的突出位置，帮助全球南方国家增强自主发展能力。”&lt;/p&gt;&lt;p&gt;　　沙特专栏作家穆罕默德·哈齐姆认为，国际社会不仅期待中国推动二十国集团加大对发展中国家的支持力度、深化务实合作，更期待中国进一步发挥引领作用，推动落实全球发展、经济合作和人道主义援助等领域倡议，为广大发展中国家创造更多发展机遇。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“为促进全球创新增长、互联互通和合作共赢带来更多新活力”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　“当今世界经济面临的问题，任何一个国家都无法独自解决。单边主义和保护主义看似保护本国利益，从长期来看可能导致全球经济衰退。”韩国东亚研究所所长、韩中全球协会会长禹守根表示，中国扩大高水平对外开放，坚定维护多边贸易体制，保障全球产供链稳定，将为世界经济注入新的活力。“相信中国将为世界经济稳定与繁荣作出更大贡献，让更多国家民众受益。”&lt;/p&gt;&lt;p&gt;　　印度尼西亚前国会议长马祖基·阿利耶高度评价中国倡导的开放合作理念。他表示，气候变化、能源安全、贫困问题等是全球性挑战，开放合作在各国应对共同挑战中发挥重要作用。“期待聆听中方支持全球南方发展的新方案，期待更多合作安排落地。”&lt;/p&gt;&lt;p&gt;　　比尔·朗表示，开放合作和公平竞争有助于激发企业创新活力、提高生产效率，为世界经济增长注入持久动力。二十国集团应着力消除贸易和投资壁垒，维护全球产供链稳定畅通，营造开放、公平、富有活力的市场环境，为不同规模的企业参与全球经济合作创造更多机遇。&lt;/p&gt;&lt;p&gt;　　季莫费耶夫认为，创新驱动和开放合作是全球经济发展的重要动力。中国在加快创新发展的同时，积极同二十国集团成员开展人工智能、数字经济、新能源等领域互利合作。“相信中国将以自身高质量发展和高水平开放，进一步推动建设开放型世界经济，为促进全球创新增长、互联互通和合作共赢带来更多新活力。”&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“推动经济全球化朝着更加开放、包容、普惠、均衡的方向发展”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　德国国际问题专家斯特凡·卢比奇表示，中国在推动二十国集团重视创新增长方面发挥了重要作用。当前，面对能源转型和人工智能发展，如何让技术进步成果惠及更多国家和民众，是二十国集团面临的重要课题。“中国在推动清洁能源技术规模化应用、降低绿色转型成本等方面积累了丰富经验，并在人工智能领域提出一系列重要倡议。”卢比奇表示，期待中国在此次峰会上进一步推动各方凝聚共识，深化清洁能源、人工智能等领域务实合作，促进技术共享、发展融资和人才培养，帮助发展中国家弥合技术鸿沟、增强自主发展能力，让科技创新更好助力各国共同发展。&lt;/p&gt;&lt;p&gt;　　“中国在人工智能、数字经济、电动汽车、太阳能等新兴产业领域实现了快速发展，积累了丰富经验和技术实力。期待中国与国际社会共享更多成果，在技术、人才培养和基础设施建设等方面予以广大发展中国家支持，促进共同发展。”禹守根表示。&lt;/p&gt;&lt;p&gt;　　齐利—阿潘戈表示，新兴经济体在世界经济中的分量日益上升，在国际经济机构中的代表性也应相应提高。非盟加入二十国集团，为非洲国家参与全球经济治理拓宽了渠道。期待中国发挥桥梁作用，推动各方共同维护以世界贸易组织为核心的多边贸易体制，让全球南方国家在技术治理、气候融资等领域的关切得到更充分体现。&lt;/p&gt;&lt;p&gt;　　塞曼达表示，中国支持非盟成为二十国集团正式成员，推动全球经济治理体系更好反映世界经济格局新现实。“希望二十国集团成员共同推动国际金融机构改革，推动经济全球化朝着更加开放、包容、普惠、均衡的方向发展。”&lt;/p&gt;&lt;p&gt;　　（本报曼谷、莫斯科、堪培拉、约翰内斯堡、墨西哥城、利雅得、首尔、雅加达、柏林12月11日电  记者杨一、肖新新、车斌、戴楷然、程是颉、任皓宇、莽九晨、曹师韵、刘仲华）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——国际社会期待习近平主席出席二十国集团领导人第二十一次峰会 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196011&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196011.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196011.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 为世界经济增长和全球发展繁荣注入新动力 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196011.html#[02版：要闻] 为世界经济增长和全球发展繁荣注入新动力</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 为共同发展汇聚合力  为全球治理注入信心（和音）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196012.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 为共同发展汇聚合力  为全球治理注入信心（和音） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　中方愿同各方一道，推动建设开放型世界经济，完善全球治理体系，为世界和平与发展贡献更大力量&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　岁末年终，中国特色大国外交即将书写新的篇章。应美利坚合众国总统特朗普邀请，习近平主席将于12月13日至16日赴迈阿密出席二十国集团领导人第二十一次峰会。在世界经济复苏乏力、全球性挑战层出不穷的背景下，习近平主席出席二十国集团领导人第二十一次峰会，将为助力世界经济增长、完善全球治理贡献中国智慧和方案，为推进世界共同繁荣、开创人类更加美好未来汇聚更大合力。&lt;/p&gt;&lt;p&gt;　　二十国集团是国际经济合作主要论坛，汇聚全球主要发达经济体和新兴市场经济体。2013年以来，习近平主席多次出席或主持二十国集团领导人峰会，在2016年二十国集团杭州峰会上首次把发展议题置于全球宏观政策协调的突出位置，此后又提出全球发展倡议，推动国际社会聚焦发展、共谋发展。2024年，在里约热内卢峰会上，习近平主席为全球治理把脉开方，以坚持命运与共回应全球治理变革，强调应该推动更加包容、更加普惠、更有韧性的全球发展，建设一个共同发展的公正世界。中方主张一脉相承，在关键时刻为世界经济和全球治理把准航向，彰显负责任大国的格局与担当。&lt;/p&gt;&lt;p&gt;　　当前，百年变局加速演进，国际形势变乱交织，世界经济增长乏力，国际社会普遍期待二十国集团发挥积极作用，为促进世界增长注入动力，为完善全球经济治理作出贡献。迈阿密峰会上，习近平主席将发表重要讲话，围绕“促进经济增长和繁荣”主题，阐述中方立场主张，为解决全球发展面临的重大现实问题、完善全球经济治理提供重要理念指引。中方愿同各方一道努力，合作应对挑战，共谋全球治理，共商全球发展，推动迈阿密峰会取得积极成果。&lt;/p&gt;&lt;p&gt;　　二十国集团是协商合作的产物，因合作而生，更应因合作而兴。面对发展鸿沟、粮食能源安全、气候变化等全球性问题，二十国集团成员应该发挥表率作用，为各国谋发展，为人类谋福祉，为世界谋进步。新一轮科技革命和产业变革加速突破，既为世界经济增长开辟新空间，也带来数字鸿沟扩大、治理规则滞后等新挑战。如何促进创新合作、弥合发展差距，让创新成果更多更公平惠及各国人民，是二十国集团成员必须回答好的时代课题。国际社会普遍期待，二十国集团坚持真正的多边主义，秉持伙伴精神，把共同利益作为合作基础，把共同发展作为重要目标，既凝聚应对挑战共识，又拿出务实有效行动，以开放合作激发创新动能，以创新合作促进共同发展，推动峰会成果更多惠及各国人民。&lt;/p&gt;&lt;p&gt;　　今年是中国“十五五”开局之年。在世界经济面临地缘冲突频发、保护主义加剧等多重挑战的背景下，中国经济顶压前行，今年前三季度增长4.6%，在全球主要经济体中继续保持领先，动能向新、结构向优态势更趋明显，不仅实现“十五五”良好开局，而且有力维护国际产供链稳定，不断壮大全球发展动能。中国坚持高质量发展，推进高水平对外开放，不断以自身新发展为世界提供新机遇。一个坚定不移办好自己的事、走和平发展道路的中国，将继续做全球开放发展的中坚力量和全球治理的建设力量。&lt;/p&gt;&lt;p&gt;　　同舟共济，方能穿越风浪；携手合作，才能开创未来。二十国集团成员承载国际社会共同期待，理应展现担当、凝聚共识、采取行动。中方愿同各方一道，推动建设开放型世界经济，完善全球治理体系，为世界和平与发展贡献更大力量。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196012&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196012.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196012.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 为共同发展汇聚合力  为全球治理注入信心（和音） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196012.html#[02版：要闻] 为共同发展汇聚合力  为全球治理注入信心（和音）</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 同舟共济  共赴新程</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196013.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 同舟共济  共赴新程 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——写在习近平主席应邀赴美国出席二十国集团领导人第二十一次峰会之际 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  龚  鸣  刘玲玲  白紫微&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　新时代中国特色大国外交的篇章，即将再次写下浓墨重彩的一笔。&lt;/p&gt;&lt;p&gt;　　应美国总统特朗普邀请，习近平主席将于12月13日至16日赴美出席二十国集团领导人第二十一次峰会。&lt;/p&gt;&lt;p&gt;　　二十国集团是国际经济合作的主要平台，汇聚全球主要发达经济体和新兴市场经济体。2013年以来，习近平主席11次出席或主持二十国集团领导人峰会，就世界经济与全球治理的共同关切，提出倡议、推动合作、传递信心。&lt;/p&gt;&lt;p&gt;　　国际社会普遍期待，习近平主席此行将进一步凝聚全球合作共识，同各方一道助力世界经济增长、完善全球治理，携手开辟共同发展繁荣的美好未来。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;把握好增长繁荣稳定大方向&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“以更大的开放拥抱发展机遇，以更好的合作谋求互利共赢”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　“保持世界经济稳定发展的共同需要催生了二十国集团。”习近平主席曾深刻指出二十国集团成立初心。2008年国际金融危机发生，二十国集团同舟共济、勠力同心，推动世界经济走出衰退深渊。&lt;/p&gt;&lt;p&gt;　　当前，世界经济增长乏力，不确定性依然突出，二十国集团迈阿密峰会强调“促进经济增长和繁荣”。身处应对风险挑战、开拓增长空间的最前沿的二十国集团，应重拾同舟共济的伙伴精神，把握好促进世界经济增长繁荣稳定大方向。&lt;/p&gt;&lt;p&gt;　　——开放合作，为世界经济打开更加广阔的空间。&lt;/p&gt;&lt;p&gt;　　建设开放型世界经济，“是二十国集团应对国际金融危机的重要经验，也是推动世界经济增长的重要路径”。&lt;/p&gt;&lt;p&gt;　　2013年，习近平主席第一次出席二十国集团领导人峰会，就呼吁共同维护和建设开放型世界经济。2016年，杭州峰会发表《二十国集团领导人杭州峰会公报》，核准28份具体成果文件，形成“放眼长远、综合施策、扩大开放、包容发展”的“杭州共识”，倡议二十国集团坚持构建开放型世界经济，制定全球贸易增长战略和全球投资指导原则，增强贸易和投资对经济增长的拉动作用。10多年来，中国主张一脉相承，坚定如初。&lt;/p&gt;&lt;p&gt;　　保护主义政策如饮鸩止渴，人为割裂全球市场，损害的是共同利益。《2026年世界贸易报告》测算，在强化多边合作和全球贸易体系走向碎片化的两种不同情景下，全球国内生产总值的差距可达到10个百分点。&lt;/p&gt;&lt;p&gt;　　二十国集团加强宏观政策协调，以开放促合作，坚定维护多边主义和自由贸易，正是大势所趋、时代所盼、人心所向。&lt;/p&gt;&lt;p&gt;　　——创新合作，为世界经济积蓄更具潜力的动能。&lt;/p&gt;&lt;p&gt;　　创新是从根本上打开增长之锁的钥匙。世界经济历次跨越式发展，无不伴随科技和产业的深刻变革。&lt;/p&gt;&lt;p&gt;　　从推动二十国集团首次围绕创新采取行动，就《二十国集团创新增长蓝图》达成共识，到提出“携手构建普惠平衡、协调包容、合作共赢、共同繁荣的全球数字经济格局”，再到强调“完善全球数字治理，建设创新型世界经济”……创新增长的中国方案与时俱进，不断彰显现实意义。&lt;/p&gt;&lt;p&gt;　　新一轮科技革命和产业变革加速突破，向创新要动力，向合作要活力，比任何时候都更加紧迫。今年10月，世界贸易组织大幅上调全球货物贸易增长预期，人工智能相关投资的强劲增长是重要因素之一。&lt;/p&gt;&lt;p&gt;　　二十国集团应牢牢抓住新科技革命机遇，推进新技术应用、数字经济、人工智能等各领域合作，培育可持续增长动能，用实实在在的成果彰显二十国集团的生命力和领导力。&lt;/p&gt;&lt;p&gt;　　合作的空间，在开放中拓展；增长的动力，在创新中激发。从中国的发展故事，可以更好看清这一逻辑。&lt;/p&gt;&lt;p&gt;　　外资准入负面清单缩减至全国版29项，制造业领域外资准入限制全面“清零”，对53个非洲建交国全面实施零关税，进博会已举办9届……加入世界贸易组织25年来，中国坚持开放合作，维护多边贸易体制，开放的大门越开越大，共享的机遇越来越多。&lt;/p&gt;&lt;p&gt;　　专利申请量连续15年居全球第一，拥有25个全球百强创新集群，人工智能、机器人、创新药等新兴前沿技术迅猛发展，有望形成新的支柱产业……中国经济发展动能向新、结构向优，持续为世界经济注入宝贵的稳定性、确定性。&lt;/p&gt;&lt;p&gt;　　“以更大的开放拥抱发展机遇，以更好的合作谋求互利共赢”，二十国集团将为世界经济增长创造新机遇、注入新动力。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;做大分好全球发展蛋糕&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“我们的目标是让增长和发展惠及所有国家和人民”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　放眼世界，全球图景交织着多重挑战。加快落实联合国2030年可持续发展议程，实现更加强劲、绿色、健康的全球发展，二十国集团应该体现大国担当，发挥表率作用。&lt;/p&gt;&lt;p&gt;　　二十国集团领导人峰会，见证了中国以自身发展推动全球发展的实干笃行。&lt;/p&gt;&lt;p&gt;　　2016年，习近平主席主持杭州峰会，首次把发展问题置于全球宏观政策框架的突出位置；&lt;/p&gt;&lt;p&gt;　　2021年9月，习近平主席提出全球发展倡议，同年10月，在以视频方式出席二十国集团领导人第十六次峰会时，特别强调“这同二十国集团推动全球发展宗旨和重点方向高度契合，欢迎各国积极参与”；&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　2024年，习近平主席在里约热内卢峰会上，分享中国脱贫攻坚实践，讲述“弱鸟”先飞、高飞带来的信心和可能，并宣布中国支持全球发展的八项行动。&lt;/p&gt;&lt;p&gt;　　…………&lt;/p&gt;&lt;p&gt;　　各国共同发展才是真发展。中国以实实在在的行动引领二十国集团聚焦发展议题，既是对广大发展中国家期待的回应，也为世界经济增长增添持久动力。&lt;/p&gt;&lt;p&gt;　　——全力推动发展，把合作“蛋糕”做大。&lt;/p&gt;&lt;p&gt;　　中国同130多个国家和国际组织一道推进全球发展倡议，在八大重点领域开展2000多个合作项目、培训各类人才超过20万名。仅全球发展和南南合作基金框架下的务实合作，就在70多个国家落地200多个项目，直接惠及超过4000万民众。&lt;/p&gt;&lt;p&gt;　　“全球发展倡议相关合作领域不断拓展、合作内容持续深化，为推动国际社会重新聚焦发展问题、构建全球发展伙伴关系提供了重要平台。”联合国工业发展组织总干事格尔德·穆勒说。&lt;/p&gt;&lt;p&gt;　　在可持续发展挑战中，贫困问题排在前头。中国在8亿贫困人口全部脱贫基础上，积极与各国开展减贫合作、分享减贫经验。中方加入二十国集团“抗击饥饿与贫困全球联盟”，并宣布支持减贫和粮食安全国际合作，重振全球可持续发展伙伴关系。&lt;/p&gt;&lt;p&gt;　　“没有任何一个国家像中国一样，为推进全球消除贫困这一崇高事业作出如此巨大的贡献。”印度新南亚论坛创始人、主席苏廷德拉·库尔卡尼说。&lt;/p&gt;&lt;p&gt;　　——注重成果共享，坚持把“蛋糕”分好。&lt;/p&gt;&lt;p&gt;　　如何让发展成果更公平惠及每一个国家、每一个人，始终是中方心之所系。用好新技术和新业态发展带来的红利，防止出现新的鸿沟，是世界面临的新课题。&lt;/p&gt;&lt;p&gt;　　在二十国集团平台上，中方倡导普惠包容的经济全球化，鼓励国际创新合作，“让创新成果得以广泛应用，惠及更多国家和人民”“支持发展中国家更好融入数字化、智能化、绿色化发展潮流”。中方提出《二十国集团数字创新合作行动计划》，推动数字技术创新应用，并与多国发起“开放科学国际合作倡议”，推动全球科技创新成果更多惠及全球南方。&lt;/p&gt;&lt;p&gt;　　中国人工智能开源大模型全球累计下载量突破100亿次，“中国天眼”、可控核聚变、量子科技等大科学装置向全球开放，气象智能预警方案“妈祖”在8个国家落地应用、在50多个国家开展云端试用……一项项中国创新成果，成为造福全人类的国际公共产品。&lt;/p&gt;&lt;p&gt;　　“中国没有把技术‘圈在高墙之内’，而是努力推广新技术，帮助其他经济体发展。”加拿大韦博领创电子商务公司首席执行官雅各布·库克如是评价。&lt;/p&gt;&lt;p&gt;　　“我们的目标是让增长和发展惠及所有国家和人民，让各国人民特别是发展中国家人民的日子都一天天好起来！”杭州峰会上的回响，依旧激励着各方凝聚合力、共筑未来。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;构建更加公正合理的全球经济治理体系&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“继续做完善全球治理、推动历史进步的力量”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　世界百年变局加速演进，风险挑战层出不穷，全球治理赤字凸显。“站在新的起点上，二十国集团应该承前启后、继往开来，继续做完善全球治理、推动历史进步的力量。”习近平主席在里约热内卢峰会上这样强调。&lt;/p&gt;&lt;p&gt;　　完善全球治理，不仅事关公平，也直接影响应对挑战和危机的针对性和有效性。多年来，习近平主席在二十国集团这一多边舞台上，让中国的全球治理观愈加深入人心。去年9月，习近平主席提出全球治理倡议，以奉行主权平等、遵守国际法治、践行多边主义、倡导以人为本、注重行动导向为核心理念，获得国际社会广泛认同，其核心要义已写入二十国集团等多边会议文件。&lt;/p&gt;&lt;p&gt;　　联合国前副秘书长、联合国环境规划署前执行主任埃里克·索尔海姆认为，全球治理倡议倡导构建一个反映当下世界格局的全球治理体系、一个以成果为导向的全球治理体系，真正带来实实在在的改变。&lt;/p&gt;&lt;p&gt;　　世界命运由各国共同掌握，国际规则由各国共同书写，全球事务由各国共同治理，发展成果由各国共同分享——这是全球治理的愿景。落实到二十国集团平台，关键在于带头践行真正的多边主义，坚定维护以联合国为核心的国际体系、以国际法为基础的国际秩序、以联合国宪章宗旨和原则为基础的国际关系基本准则。&lt;/p&gt;&lt;p&gt;　　二十国集团本身就是协商合作的产物。成员既有发达国家，也有新兴市场国家，从成立之时起，各成员一起协商，共商规则，共建机制，共迎挑战，体现了世界经济格局变化和国际经济关系发展大趋势。2023年，非盟正式加入二十国集团，新兴经济体占到二十国集团成员总数一半以上，国际社会盛赞这一事件为“全球治理体系朝着更加公正合理方向发展的里程碑”。&lt;/p&gt;&lt;p&gt;　　面对气候变化、能源、粮食等多重挑战，二十国集团应展现更加积极的政治意愿，推动更为广泛的国际合作。要支持以世界贸易组织为核心的多边贸易体制，共同维护和加强最惠国待遇原则这一基石，为全球贸易注入稳定性和可预见性；以集体行动维护开放秩序，以可持续发展缩小全球鸿沟，以数智合作释放增长动能，增强全球经济增长动能与韧性。&lt;/p&gt;&lt;p&gt;　　在关键时刻为世界经济和全球治理把准航向，为市场增强信心，给人民带来希望，这是二十国集团肩负的重任与期待。二十国集团应以伙伴精神为指引，超越分歧、凝聚合力，扛起推动全球增长、共克全球性难题的时代使命。&lt;/p&gt;&lt;p&gt;　　中国将与二十国集团各成员一道，以负责任大国担当，继续发挥建设性作用，提供多元国际公共产品，推动构建更加公正合理的全球经济治理体系，推动更加包容、更加普惠、更有韧性的全球发展。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  龚  鸣  刘玲玲  白紫微&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——写在习近平主席应邀赴美国出席二十国集团领导人第二十一次峰会之际 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196013&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196013.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196013.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 同舟共济  共赴新程 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196013.html#[02版：要闻] 同舟共济  共赴新程</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 李强主持召开国务院常务会议</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196014.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 李强主持召开国务院常务会议 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　新华社北京12月11日电  国务院总理李强12月11日主持召开国务院常务会议，深入学习贯彻习近平总书记在中央经济工作会议上的重要讲话精神，对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》。&lt;/p&gt;&lt;p&gt;　　会议强调，要自觉把思想和行动统一到党中央关于经济形势的科学判断和对明年经济工作的决策部署上来，对发展环境中的新情况新变化做到心中有数，对经济运行中的风险挑战保持清醒认识，进一步增强责任感、紧迫感，不折不扣抓好贯彻落实，确保各项工作符合党中央决策意图。国务院各部门要准确把握经济工作中的重大问题，结合自身职责，找准工作切口，围绕突出矛盾、卡点堵点谋划政策举措，把党中央部署转化为本领域具体工作清单。要强化大局意识，加强跨领域政策和事项的统筹协调，牵头部门切实担起主体责任，相关部门积极配合，协同攻坚抓出工作实效。要靠前发力保持明年经济平稳运行，对已经明确的举措抓紧推动实施，能往前赶的尽量往前赶，做好各项政策跨年度衔接，扎实有力推进各项工作，以实际行动为发展大局多作贡献。&lt;/p&gt;&lt;p&gt;　　会议指出，一年多来，有关部门和地方认真组织实施要素市场化配置综合改革试点工作，结合实际开展差异化探索，取得阶段性成效。要及时总结经验，加快形成一批可复制可推广的制度成果，适时向全国推广，在更大范围释放改革红利。要聚焦完善要素市场化配置体制机制，进一步深化拓展改革试点，促进各类要素跨区域高效流动、精准对接，推动全国统一大市场建设取得更大成效。&lt;/p&gt;&lt;p&gt;　　会议决定，对《防止拆船污染环境管理条例》等12部行政法规的部分条款予以修改，废止《建设项目环境保护管理条例》。&lt;/p&gt;&lt;p&gt;　　会议还研究了其他事项。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 对贯彻落实中央经济工作会议决策部署作出安排，听取要素市场化配置综合改革试点进展情况汇报，审议通过《国务院关于修改和废止部分行政法规的决定（草案）》 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196014&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196014.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196014.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 李强主持召开国务院常务会议 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196014.html#[02版：要闻] 李强主持召开国务院常务会议</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 王沪宁出席纪念西安事变90周年座谈会并讲话</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196015.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 王沪宁出席纪念西安事变90周年座谈会并讲话 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　本报北京12月11日电  纪念西安事变90周年座谈会11日在京举行。中共中央政治局常委、全国政协主席王沪宁出席并讲话。&lt;/p&gt;&lt;p&gt;　　王沪宁表示，西安事变是在20世纪30年代中国遭受空前严重民族危机的形势下发生的、具有重大意义和深远影响的历史事件。90年前，在抗日民族统一战线政策的影响和全国抗日救亡运动的感召下，张学良、杨虎城两位将军毅然发动西安事变，中国共产党从民族大义出发，促成西安事变和平解决。张学良、杨虎城两位将军的崇高爱国义举“有大功于抗战事业”，是中华民族的“千古功臣”。西安事变及其和平解决，成为时局转换的枢纽，为全民族抗战的实现和争取抗日战争的胜利创造了条件、凝聚了力量。&lt;/p&gt;&lt;p&gt;　　王沪宁表示，今天的中国走过不平凡的发展历程，中国共产党团结带领全国各族人民创造了经济快速发展和社会长期稳定两大奇迹，书写了中华民族几千年历史上最恢宏的史诗，迎来了中华民族从站起来、富起来到强起来的伟大飞跃。我们纪念西安事变，就是要铭记历史、面向未来，在以习近平同志为核心的中共中央坚强领导下，不断把先辈们开创的伟大事业推向前进，同心协力共襄中华民族伟大复兴盛举。要弘扬伟大的爱国主义精神，坚持爱国和爱党、爱社会主义相统一，深入学习贯彻习近平新时代中国特色社会主义思想，激励海内外中华儿女共同把伟大祖国建设得更加繁荣富强。要凝聚全民族团结奋斗的强大力量，弘扬中华民族伟大团结精神，巩固和发展最广泛的爱国统一战线，铸牢中华民族共同体意识，为推进中国式现代化广泛凝聚人心、凝聚共识、凝聚智慧、凝聚力量。要坚定实现民族复兴、国家统一的信心决心，广泛团结两岸同胞，推动两岸关系和平发展、推进祖国统一大业，携手共创民族复兴、祖国统一的美好未来。&lt;/p&gt;&lt;p&gt;　　座谈会由中共中央政治局委员、中央统战部部长李干杰主持。全国人大常委会副委员长、民革中央主席郑建邦，张学良将军侄女张闾蘅，杨虎城将军之孙杨瀚，台湾同胞代表纪欣，中央党史和文献研究院院长曲青山在会上发言。&lt;/p&gt;&lt;p&gt;　　王毅、苏辉、王东峰，中央党政军群有关部门和陕西省负责同志，各民主党派中央、全国工商联负责人和无党派人士代表，西安事变亲历者亲属、港澳台同胞和海外侨胞代表及专家学者参加座谈会。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196015&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196015.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196015.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 王沪宁出席纪念西安事变90周年座谈会并讲话 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196015.html#[02版：要闻] 王沪宁出席纪念西安事变90周年座谈会并讲话</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 王毅会见英国首相国家安全事务顾问鲍威尔</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196016.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 王毅会见英国首相国家安全事务顾问鲍威尔 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月11日电  中共中央政治局委员、中央外办主任王毅11日在北京会见英国首相国家安全事务顾问鲍威尔。&lt;/p&gt;&lt;p&gt;　　王毅表示，在两国领导人战略引领下，中英关系今年实现了企稳向好、稳中有进。中方愿同英方保持高层交往，增进政治互信，深化务实合作，加强人文交流。中英要带头遵守联合国宪章，践行多边主义，致力于和平解决争端，推进世界多极化进程。&lt;/p&gt;&lt;p&gt;　　鲍威尔表示，在双方高层共同努力下，英国工党政府致力于发展长期稳定的英中全面战略伙伴关系。英方重视中国在国际地区事务中的重要作用，期待同中方保持密切战略沟通。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196016&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196016.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196016.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 王毅会见英国首相国家安全事务顾问鲍威尔 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196016.html#[02版：要闻] 王毅会见英国首相国家安全事务顾问鲍威尔</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 中管干部学习贯彻党的二十届五中全会精神研讨班在京举办</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196017.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中管干部学习贯彻党的二十届五中全会精神研讨班在京举办 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 蔡奇出席开班式并讲话 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　本报北京12月11日电  第1期中管干部学习贯彻党的二十届五中全会精神研讨班11日上午在中央党校（国家行政学院）开班，中共中央政治局常委、中央书记处书记蔡奇出席开班式并讲话。他表示，中管干部要在学习贯彻党的二十届五中全会精神上带好头、履好责，更加深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，进一步把思想和行动统一到党中央决策部署上来，勠力同心，真抓实干，以实际行动迎接党的二十一大胜利召开。&lt;/p&gt;&lt;p&gt;　　为深入学习贯彻党的二十届五中全会精神，经党中央批准，12月中下旬在中央党校（国家行政学院）举办4期研讨班，对中管干部进行集中轮训。&lt;/p&gt;&lt;p&gt;　　蔡奇在讲话中指出，深入学习贯彻党的二十届五中全会精神是当前和今后一个时期全党的重大政治任务。要进一步深刻认识新时代全面从严治党取得的重大成就，搞清楚怎么来的、有什么重大影响、如何巩固发展，坚定前进信心，努力创造经得起实践、人民、历史检验的新业绩。进一步深刻认识持之以恒推进全面从严治党的重要性紧迫性，保持越是长期执政越谨慎、越是承平日久越警醒、越是环境复杂越坚定的状态，聚精会神把党建设好、建设强。进一步深刻认识习近平党建思想为深入推进新时代党的建设新的伟大工程提供了根本遵循和行动指南，更加自觉运用这一思想指导解决党的建设面临的突出问题。进一步深刻认识持之以恒推进全面从严治党的总体要求，在管党治党实践中全面把握、统筹贯彻、综合运用并不断丰富发展。进一步深刻认识全会《决定》部署的战略任务和重大举措，带头把加强党性修养作为终身课题，提高贯彻执行民主集中制的素养和能力，深入贯彻新时代党的组织路线，落实新时代好干部标准，体系化推进各层级各领域党组织建设，驰而不息正风肃纪，坚定走好中国特色反腐败之路，持续高质量推进党内法规制度建设。进一步深刻认识持之以恒推进全面从严治党必须扭住管党治党责任制“牛鼻子”，严于律己、严负其责、严管所辖，种好党建工作责任田。要把自己摆进去，把职责摆进去，把工作摆进去，把全会部署和要求转化为加强本地区本部门本单位党的建设的有效举措，将全会的“规划图”变为具体的“施工图”，不断开创新时代管党治党、兴党强党新局面，为推进中国式现代化提供根本保证。&lt;/p&gt;&lt;p&gt;　　石泰峰主持开班式，李书磊、陈文清、刘金国、王小洪出席开班式。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 蔡奇出席开班式并讲话 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196017&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196017.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196017.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中管干部学习贯彻党的二十届五中全会精神研讨班在京举办 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196017.html#[02版：要闻] 中管干部学习贯彻党的二十届五中全会精神研讨班在京举办</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 刘海星会见法国外长巴罗</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196018.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 刘海星会见法国外长巴罗 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月11日电  12月11日，中共中央对外联络部部长刘海星在北京会见法国外长巴罗，就共同落实两国领导人重要共识，加强党际交往，推动中法、中欧关系健康稳定发展等交换意见。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196018&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196018.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196018.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 刘海星会见法国外长巴罗 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196018.html#[02版：要闻] 刘海星会见法国外长巴罗</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 我国牵头制定的全球首个法定数字货币ISO国际标准发布</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196019.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 我国牵头制定的全球首个法定数字货币ISO国际标准发布 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　据新华社北京12月11日电  （记者吴雨）记者12月11日从中国人民银行获悉：由我国牵头制定的全球首个法定数字货币ISO国际标准——《数字货币硬件钱包安全参考模型》于近日经国际标准化组织（ISO）批准发布。&lt;/p&gt;&lt;p&gt;　　据介绍，标准明确了法定数字货币硬件钱包的分类方法、系统架构、安全要求等，为各国央行、运营机构、相关产业厂商等开展法定数字货币设计开发与安全治理提供了统一的国际参考规范。来自美国、英国、德国、日本、澳大利亚、巴西等20多个国家的专家共同参与了标准制定。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196019&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196019.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196019.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 我国牵头制定的全球首个法定数字货币ISO国际标准发布 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196019.html#[02版：要闻] 我国牵头制定的全球首个法定数字货币ISO国际标准发布</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 中国—印尼人工智能应用合作中心在雅加达启动</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196020.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中国—印尼人工智能应用合作中心在雅加达启动 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报雅加达12月10日电  （记者曹师韵）中国—印尼人工智能应用合作中心9日在印度尼西亚雅加达启动。中心旨在推动两国人工智能技术交流、产业对接和应用合作，促进人工智能技术与印尼本地发展需求深度融合。&lt;/p&gt;&lt;p&gt;　　印尼国家发展规划部长拉赫马特·潘布迪在致辞中说，期待双方合作加强人才培养和本土创新能力建设，提升印尼自主发展人工智能的能力，使印尼不仅成为人工智能技术的使用者，也成为技术创新和应用发展的参与者。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196020&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196020.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196020.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中国—印尼人工智能应用合作中心在雅加达启动 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196020.html#[02版：要闻] 中国—印尼人工智能应用合作中心在雅加达启动</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 一版责编：杨  旭  赵  政  张宇杰  二版责编：韩晓明  韩  硕  姜  波  三版责编：吕  莉  郭雪岩  陈  震  四版责编：袁振喜  崔  斌  张雪妍</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196021.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 一版责编：杨  旭  赵  政  张宇杰  二版责编：韩晓明  韩  硕  姜  波  三版责编：吕  莉  郭雪岩  陈  震  四版责编：袁振喜  崔  斌  张雪妍 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196021&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196021.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196021.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 一版责编：杨  旭  赵  政  张宇杰  二版责编：韩晓明  韩  硕  姜  波  三版责编：吕  莉  郭雪岩  陈  震  四版责编：袁振喜  崔  斌  张雪妍 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196021.html#[02版：要闻] 一版责编：杨  旭  赵  政  张宇杰  二版责编：韩晓明  韩  硕  姜  波  三版责编：吕  莉  郭雪岩  陈  震  四版责编：袁振喜  崔  斌  张雪妍</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 在纪念西安事变90周年座谈会上的讲话</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196022.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 在纪念西安事变90周年座谈会上的讲话 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; （2026年12月11日） &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							王沪宁&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;同志们，朋友们：&lt;/p&gt;&lt;p&gt;　　今天，我们召开座谈会，隆重纪念西安事变90周年。首先，我代表中共中央，向张学良、杨虎城两位将军，向在西安事变中作出贡献的爱国志士们，向所有为国家独立和民族解放而奋斗的前辈和先烈们，表示崇高的敬意和深切的怀念！&lt;/p&gt;&lt;p&gt;　　西安事变是在20世纪30年代中国遭受空前严重民族危机的形势下发生的、具有重大意义和深远影响的历史事件。1931年，日本军国主义发动九一八事变侵占我国东北，进而进攻华北，侵略步步紧逼，妄图霸占整个中国。面对国土沦丧、国难日亟的危局，中国共产党率先高举武装抗日旗帜，提出建立抗日民族统一战线的主张，广泛开展抗日救亡运动。在中国共产党抗日民族统一战线政策的影响和全国抗日救亡运动的感召下，张学良、杨虎城两位将军“为中华民族及抗日前途利益计”，于1936年12月12日毅然发动西安事变，要求蒋介石停止内战，联共抗日。西安事变发生后，中国共产党从民族大义出发，经过与张学良、杨虎城两位将军以及国民党内主张抗日的力量和社会各界爱国人士的共同努力，促成西安事变和平解决。张学良、杨虎城两位将军的崇高爱国义举“有大功于抗战事业”，是中华民族的“千古功臣”。&lt;/p&gt;&lt;p&gt;　　西安事变及其和平解决，成为时局转换的枢纽，对推动国共再次合作、团结抗日起了重大历史作用，为全民族抗战的实现和争取抗日战争的胜利创造了条件、凝聚了力量。&lt;/p&gt;&lt;p&gt;　　同志们、朋友们！&lt;/p&gt;&lt;p&gt;　　历史承载过去，也启迪未来。今天的中国走过不平凡的发展历程，中国共产党领导人民创造了新民主主义革命、社会主义革命和建设、改革开放和社会主义现代化建设、新时代中国特色社会主义的伟大成就，创造了经济快速发展和社会长期稳定两大奇迹，书写了中华民族几千年历史上最恢宏的史诗，迎来了中华民族从站起来、富起来到强起来的伟大飞跃。我们纪念西安事变，就是要铭记历史、面向未来，致敬张学良、杨虎城两位将军的崇高爱国义举，传承中国共产党人和中国人民在民族危亡中表现出来的爱国主义和民族团结精神，把先辈们开创的伟大事业不断推向前进，同心协力共襄中华民族伟大复兴盛举。&lt;/p&gt;&lt;p&gt;　　——我们纪念西安事变，就要弘扬伟大的爱国主义精神。习近平总书记强调：“爱国主义是激励中国人民维护民族独立和民族尊严、在历史洪流中奋勇向前的强大精神动力，是驱动中华民族这艘航船乘风破浪、奋勇前行的强劲引擎，是引领中国人民和中华民族迸发排山倒海的历史伟力、战胜前进道路上一切艰难险阻的壮丽旗帜！”中华民族是富有爱国主义光荣传统的伟大民族，面对国家和民族生死存亡，以爱国主义为核心的中华民族精神像火山一样迸发出来，形成同仇敌忾、众志成城、气壮山河、敢于胜利的伟大力量。西安事变及其和平解决，是伟大爱国主义精神的集中体现，生动诠释着生而为中国人的坚定不移爱国信念和生生不息精神基因。新征程上，我们要弘扬伟大的爱国主义精神，坚持爱国和爱党、爱社会主义相统一，深入学习贯彻习近平新时代中国特色社会主义思想，增强中国特色社会主义道路自信、理论自信、制度自信、文化自信，激励海内外中华儿女厚植爱国情怀、砥砺强国之志，以更加昂扬的奋斗姿态、更加坚定的历史主动，共同把伟大祖国建设得更加繁荣富强。&lt;/p&gt;&lt;p&gt;　　——我们纪念西安事变，就要凝聚全民族团结奋斗的强大力量。习近平总书记强调：“围绕明确奋斗目标形成的团结才是最牢固的团结，依靠紧密团结进行的奋斗才是最有力的奋斗。我们靠团结奋斗创造了辉煌历史，还要靠团结奋斗开辟美好未来。”团结奋斗是中国人民创造历史伟业的必由之路，党和人民取得的一切成就都是团结奋斗的结果。西安事变及其和平解决，充分表明只要坚守民族大义、民族立场、民族利益，就能够团结起来、共同奋斗、战胜困难、成就伟业。新征程上，我们要弘扬中华民族伟大团结精神，坚持大团结大联合，坚持敢于斗争、善于斗争，巩固和发展最广泛的爱国统一战线，巩固和发展全体中华儿女大团结，铸牢中华民族共同体意识，夯实团结奋斗共同思想政治基础，为推进中国式现代化广泛凝聚人心、凝聚共识、凝聚智慧、凝聚力量。&lt;/p&gt;&lt;p&gt;　　——我们纪念西安事变，就要坚定实现民族复兴、国家统一的信心决心。实现民族复兴、国家统一是海内外中华儿女共同的事业、共同的使命，无比崇高、无上荣光。西安事变及其和平解决，充分表明在中国人民心中，没有什么比捍卫国家主权和领土完整更神圣，没有什么比维护和实现国家统一更重要。现在，我们更有信心、更有能力实现中华民族伟大复兴，也更有信心、更有能力完成祖国统一大业。新征程上，我们要坚决贯彻新时代党解决台湾问题的总体方略，坚持“和平统一、一国两制”方针，坚持一个中国原则和“九二共识”，广泛团结两岸同胞，推动两岸关系和平发展、推进祖国统一大业，坚决打击“台独”分裂势力、反对外部势力干涉。我们坚信，两岸中国人一定能够把握历史大势、肩负时代大任，携手共创民族复兴、祖国统一的美好未来。&lt;/p&gt;&lt;p&gt;　　同志们、朋友们！&lt;/p&gt;&lt;p&gt;　　回首往事，我们无限感慨；展望未来，我们充满信心。今天，我们实现了全面建成小康社会的第一个百年奋斗目标，正朝着全面建成社会主义现代化强国的第二个百年奋斗目标奋勇前进。让我们更加紧密地团结在以习近平同志为核心的中共中央周围，勠力同心、团结奋斗，为以中国式现代化全面推进中华民族伟大复兴作出更大贡献！&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;王沪宁&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; （2026年12月11日） &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196022&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196022.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196022.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 在纪念西安事变90周年座谈会上的讲话 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196022.html#[03版：要闻] 在纪念西安事变90周年座谈会上的讲话</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 形成推动高质量发展的强大合力（谈体会 话落实）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196023.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 形成推动高质量发展的强大合力（谈体会 话落实） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——与会同志谈贯彻落实中央经济工作会议精神 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  李心萍  林丽鹂  刘志强&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　12月9日至10日，中央经济工作会议在北京举行，习近平总书记出席会议并发表重要讲话。&lt;/p&gt;&lt;p&gt;　　会议期间，部分与会同志接受本报记者采访时表示，将深刻理解把握习近平总书记重要讲话的丰富内涵、精髓要义和实践要求，自觉把思想和行动统一到党中央对形势的科学判断上来，全面贯彻明年经济工作的总体要求和政策取向，形成推动高质量发展的强大合力。&lt;/p&gt;&lt;p&gt;　　“一年来，面对国内外各种风险挑战，以习近平同志为核心的党中央运筹帷幄、从容驾驭，带领我们化危局、应变局、开新局，我国经济增速在全球主要经济体中位居前列，成绩来之不易。”商务部党组书记、部长王文涛表示，过去一年的实践，让我们更加深刻领悟“两个确立”的决定性意义，也更有信心、更有干劲应对各类风险挑战。&lt;/p&gt;&lt;p&gt;　　“习近平总书记的重要讲话紧扣高质量发展主题，明确了明年经济工作中需要把握好的重大问题，为我们在高质量发展轨道上砥砺奋进提供了施工图、任务书。”河南省委书记周祖翼表示，中央经济工作会议对明年经济工作作出的重要部署有利于增强发展动力、激发社会活力、畅通经济循环，体现出鲜明的问题导向和目标导向。&lt;/p&gt;&lt;p&gt;　　“会上，习近平总书记对明年经济工作进行了系统部署，彰显出高瞻远瞩的战略擘画、实事求是的科学精神、系统辩证的思维方法，必将引领中国经济航船行稳致远。”西藏自治区党委书记胡昌升表示，西藏将增强大局观，强化执行力，推动中央经济工作会议精神在西藏不折不扣落地落实。&lt;/p&gt;&lt;p&gt;　　“习近平总书记的重要讲话，清晰地告诉我们做好明年经济工作的总体要求和政策取向，对各方面的重点工作作了系统部署，为抓好明年经济发展指明了努力方向、提供了根本遵循。”广东省省长孟凡利表示，要认真学习领会好、坚决贯彻落实好习近平总书记重要讲话和中央经济工作会议精神，切实担负起经济大省挑大梁的责任担当。&lt;/p&gt;&lt;p&gt;　　培育和激发内需潜力、推动经济转型发展、统筹发展和安全、推进百年变局下高水平对外开放、加强民生保障和促进共同富裕、统筹近中远期问题……中央经济工作会议明确了明年经济工作的总体要求、政策取向和重点工作。&lt;/p&gt;&lt;p&gt;　　与会同志表示，将攻坚克难、奋勇拼搏，以奋发有为的精神状态和“时时放心不下”的责任意识做好经济工作，抓好明年经济工作任务落实。&lt;/p&gt;&lt;p&gt;　　“广东将牢记粤港澳大湾区的战略定位，发挥好作为改革开放排头兵、先行地、实验区的作用，以有力有效的措施和行动推动明年高质量发展取得更大成果更好成效。”孟凡利表示，广东将把实施扩大内需战略和就业优先战略摆在突出位置，巩固拓展亚太经合组织（APEC）会议成果，进一步激活改革、开放、创新三大动力，奋力在推进中国式现代化建设中走在前列。&lt;/p&gt;&lt;p&gt;　　胡昌升表示，西藏将积极扩大有效投资，加力推动“十五五”规划重大工程项目落地；推动消费扩容提质，培育消费新业态、新模式、新场景；加快发展高原特色优势产业，扎实推进生态文明建设，坚定信心、豪情满怀，奋力推进西藏长治久安和高质量发展。&lt;/p&gt;&lt;p&gt;　　“河南将坚决贯彻落实党中央决策部署，全面加强党对经济工作的全面领导，把准经济工作正确政治方向。”周祖翼表示，河南将更好统筹发展和安全、发展和环保、发展和民生，坚决扛稳为保障国家粮食安全作贡献重任、加快建设农业强省、加快建设现代化产业体系，突出促消费扩投资、全面融入服务全国统一大市场、深化以人为本的新型城镇化等工作，以高质量发展和高效能治理奋力谱写中原大地推进中国式现代化新篇章。&lt;/p&gt;&lt;p&gt;　　王文涛表示，商务部将综合施策、分类施策，优化消费品以旧换新政策，加快智能产品应用推广，扩大优质商品和服务供给，更好满足人民群众多层次、多样化消费需求。同时，更好统筹国内国际两个大局，更好统筹发展和安全，努力塑造自主推动、安全韧性、合作共赢的对外开放新格局。&lt;/p&gt;&lt;p&gt;　　明年经济工作的大政方针已定，任务艰巨，意义重大。与会同志表示，将更加紧密地团结在以习近平同志为核心的党中央周围，以习近平新时代中国特色社会主义思想为指导，完整准确全面贯彻新发展理念，加快构建新发展格局，着力推动高质量发展，以实际行动迎接党的二十一大胜利召开。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  李心萍  林丽鹂  刘志强&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——与会同志谈贯彻落实中央经济工作会议精神 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196023&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196023.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196023.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 形成推动高质量发展的强大合力（谈体会 话落实） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196023.html#[03版：要闻] 形成推动高质量发展的强大合力（谈体会 话落实）</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 自动驾驶新能源汽车将规模应用（解码“十五五”专项规划）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196024.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 技术攻坚与商业化落地并行推进，到2030年—— &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 自动驾驶新能源汽车将规模应用（解码“十五五”专项规划） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  王  政&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　早高峰的广东广州天河区小鹏科技园，记者打开“悠游”小程序点击呼叫，几分钟后，一辆小鹏GX自动驾驶测试车稳稳停在面前。近30分钟行程，驾驶座的安全员无一次接管。&lt;/p&gt;&lt;p&gt;　　在北京、上海、广州等城市的部分区域，不少乘客都曾有过类似体验。工业和信息化部等九部门联合印发《智能网联新能源汽车产业发展“十五五”规划》，提出到2030年，具备自动驾驶功能的汽车实现规模应用。这是否意味着真正的自动驾驶已经近在眼前？记者进行了采访。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　规模应用基础已夯实&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　“当前，人工智能与汽车产业深度融合，自动驾驶技术迭代提速，我国智能网联新能源汽车产业正处于技术攻坚与商业化落地并行推进的关键窗口期。”工业和信息化部副部长辛国斌表示。&lt;/p&gt;&lt;p&gt;　　2026世界智能网联汽车大会开幕式主旨报告预测，到2030年，我国具有L2级辅助驾驶功能的乘用车新车渗透率将达95%以上，L3级自动驾驶渗透率将超过35%。多家车企负责人认为，2028年将成为L4级自动驾驶规模化落地的关键节点。&lt;/p&gt;&lt;p&gt;　　这一判断有坚实的数据与事实支撑。&lt;/p&gt;&lt;p&gt;　　——关键技术持续突破。国产大算力芯片、舱驾融合技术迭代升级，高性能激光雷达、智能线控底盘等关键部件批量装车，中央集中式电子电气架构加快量产应用。&lt;/p&gt;&lt;p&gt;　　——示范应用深入拓展。今年前7月，我国具备L2级组合驾驶辅助功能的乘用车新车渗透率达72.34%。首批L3级有条件自动驾驶车型已在特定区域上路通行试点，智慧物流、矿区、机场等多场景示范应用有序落地。截至目前，全国开放测试示范道路5.7万公里，部署智能化设备6万余台套，累计测试里程突破2.2亿公里。&lt;/p&gt;&lt;p&gt;　　——管理政策逐步完善。在现有汽车生产准入基础上，工业和信息化部以技术标准为关键支撑，逐步构建了涵盖企业安全保障、产品过程保障、产品测试验证、车辆在用监测等关键环节的驾驶辅助和自动驾驶管理框架。&lt;/p&gt;&lt;p&gt;　　有关专家表示，经过多年发展，我国智能网联汽车顶层规划基本形成，产业生态不断完善，测试示范成果显著，处于全球“并跑”水平。&lt;/p&gt;&lt;p&gt;　　在今年的巴黎车展上，小鹏MONA L03开放了公开道路高阶辅助驾驶试乘体验，得到海外媒体高度评价。小鹏汽车董事长何小鹏介绍，国内复杂交通环境的数据训练让小鹏VLA2.0基座模型在法国巴黎市中心复杂道路上“更接地气”。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　自动驾驶出租车走出中国路径&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　在Robotaxi（自动驾驶出租车）领域，中国正走出一条特色发展路径。&lt;/p&gt;&lt;p&gt;　　小马智行、萝卜快跑是这条路径上的先行者。截至目前，小马智行在北上广深提供无人驾驶出租车商业化运营，累积超1亿公里的自动驾驶路测里程。萝卜快跑全球自动驾驶总里程超3.3亿公里，其中全无人驾驶超2.2亿公里。&lt;/p&gt;&lt;p&gt;　　主机厂也发挥各自差异化优势。依托软硬件及人工智能技术体系，小鹏汽车基于量产车型前装打造L4级自动驾驶车辆，日前获批广州市智能网联汽车应用示范运营资格，可在广州全域开展L4级Robotaxi示范运营。吉利在今年北京车展首发前装Robotaxi车型后，也加快了测试和示范运营步伐。依托旗下曹操出行网约车运营体系，吉利今年上半年在浙江杭州开放了Robotaxi公众体验，计划在上海、四川成都、江苏苏州、浙江乌镇等地开启示范运营。&lt;/p&gt;&lt;p&gt;　　中国Robotaxi的商业发展路径，与海外不同。“特斯拉、Waymo无人驾驶出租车进入的是增量市场，填补的是服务空白，而我国拥有庞大的网约车市场。”小鹏Robotaxi运营专家李贽淼说，这并不意味着我国的应用场景不够大。“我国有如此多城市，即便只拿出少量份额来做自动驾驶出租车，头部企业能有数万台运营规模，积累的数据就可用于基座模型的迭代以及运营服务水平的持续提升。”&lt;/p&gt;&lt;p&gt;　　海外市场同样具有重要意义。国外网约车平台希望在特斯拉和Waymo之外有更多合作选项，这为中国Robotaxi企业打开了广阔空间。李贽淼介绍，自宣布开展Robotaxi业务以来，已有来自世界各地的出租车运营商、网约车平台主动寻求合作。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　商用车特定场景规模应用提速&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　矿山、港口等特定场景，也成为自动驾驶率先实现规模应用的先行领域。&lt;/p&gt;&lt;p&gt;　　矿山无人驾驶是典型代表。截至今年9月，易控智驾投入常态化运行的无人矿卡超3600台，落地应用40余座矿山，国内露天矿无人驾驶市场占有率保持50%以上，矿山无人驾驶落地体量居全球前列。&lt;/p&gt;&lt;p&gt;　　“矿山无人驾驶直面矿山安全生产、绿色转型、生产效能提升等现实课题。”易控智驾相关负责人表示。今年7月，由东北大学牵头、易控智驾作为第二完成单位攻关的项目，获得国家科学技术进步奖二等奖——这是该奖项首次授予矿山无人驾驶相关项目。&lt;/p&gt;&lt;p&gt;　　港口场景的规模应用同样瞩目。西井科技正推动自动驾驶从单车运行向全场协同、从设备交付向运营优化升级。目前，西井科技业务触达30多个国家和地区，服务200余家客户。今年上半年，西井科技密集拓展海外港口场景，中国人工智能与自动驾驶技术正加速融入全球航运物流网络。&lt;/p&gt;&lt;p&gt;　　“将持续开展智能网联汽车生产准入和上路通行试点，稳妥推进高速领航、自动泊车及物流配送等场景拓展；稳妥有序做好驾驶辅助和自动驾驶相关强制性国家标准的落地实施，优化准入管理制度，持续强化安全监管，保障产业安全有序发展。”工业和信息化部装备工业一司司长郭守刚说。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  王  政&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 技术攻坚与商业化落地并行推进，到2030年—— &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196024&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196024.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196024.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 自动驾驶新能源汽车将规模应用（解码“十五五”专项规划） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196024.html#[03版：要闻] 自动驾驶新能源汽车将规模应用（解码“十五五”专项规划）</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] C919飞机载客突破一千万人次</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196025.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; C919飞机载客突破一千万人次 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202612/12/58bff9df-1fc9-4fd4-91d5-f16569f4dabf.jpg" class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　C919飞机在上海浦东国际机场起飞。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　徐炳南摄（人民视觉）&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/58bff9df-1fc9-4fd4-91d5-f16569f4dabf.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt; 　　本报北京12月11日电  （记者谷业凯）记者从中国商飞获悉：截至12月10日，C919飞机安全承运旅客已突破1000万人次。&lt;/p&gt;&lt;p&gt;　　C919飞机是我国首款按照国际通行适航标准自行研制、具有自主知识产权的喷气式干线客机。自商业载客首航以来，东航、国航、南航全面参与运营C919飞机，共开通70余条航线、通航27座城市（其中境外航点1个）。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196025&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196025.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196025.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; C919飞机载客突破一千万人次 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196025.html#[03版：要闻] C919飞机载客突破一千万人次</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 不断开创文艺事业繁荣发展新局面</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196026.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 不断开创文艺事业繁荣发展新局面 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——论学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报评论员&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　文艺是时代前进的号角，一个时代有一个时代的文艺。&lt;/p&gt;&lt;p&gt;　　在中国文联十二大、中国作协十一大开幕式上，习近平总书记着眼于建设社会主义文化强国、铸就中华文化新辉煌，寄望文艺战线和广大文艺工作者“以奋进姿态和扎实工作不断开创文艺事业繁荣发展新局面”。&lt;/p&gt;&lt;p&gt;　　文化是一个国家、一个民族的灵魂。&lt;/p&gt;&lt;p&gt;　　没有先进文化的积极引领，没有人民精神世界的极大丰富，没有民族精神力量的不断增强，一个国家、一个民族不可能屹立于世界民族之林。&lt;/p&gt;&lt;p&gt;　　实现中华民族伟大复兴，是近代以来中国人民最伟大的梦想。实现这个伟大梦想，需要物质文明极大发展，也需要精神文明极大发展。可以说，没有中华文化繁荣兴盛，就没有中华民族伟大复兴。&lt;/p&gt;&lt;p&gt;　　看今日中国，经济总量连续跨越新关口，“两大奇迹”不断续写新篇章；&lt;/p&gt;&lt;p&gt;　　机器人“进场打工”、机器狗“下乡务农”，“创新中国”活力竞相涌流；&lt;/p&gt;&lt;p&gt;　　“进博之约”持续扩容、广交会常办常新、APEC“中国年”世界瞩目，“开放中国”彰显强大吸引力……&lt;/p&gt;&lt;p&gt;　　我国经济实力、科技实力、国防实力、综合国力和国际影响力显著提升，全国各族人民更加自信、自立、自强，中华民族伟大复兴势不可挡。&lt;/p&gt;&lt;p&gt;　　越是接近宏伟目标，越需要振奋民族精神、凝聚奋进力量，越需要发挥文艺聚人心、暖民心、强信心的重要作用。&lt;/p&gt;&lt;p&gt;　　不断开创文艺事业繁荣发展新局面，推出更多反映时代呼声、展现人民奋斗、振奋民族精神、陶冶高尚情操的优秀作品，必能不断激发强国建设、民族复兴的强大力量。&lt;/p&gt;&lt;p&gt;　　“盖有非常之功，必待非常之人。”人是事业发展最关键的因素。一个民族的文化丰碑，一个时代的精神大厦，需要一代又一代文化人才铸就和支撑。&lt;/p&gt;&lt;p&gt;　　习近平总书记强调：“繁荣发展文艺事业必须造就一批有影响力、有代表性的文艺领军人才，建设一支规模宏大、结构合理的文艺人才队伍。”&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　从中国国家话剧院推出“青年编剧创作扶持计划”，到国家京剧院推行青年演员“一人一策”精准培养模式，再到各地推进文艺创作孵化平台建设……&lt;/p&gt;&lt;p&gt;　　尊重文艺人才成长规律，营造良好学习和工作环境，将人才培养、使用、服务综合贯通起来，敢于让青年人挑大梁、当主角，才能促进文艺领域人才辈出。&lt;/p&gt;&lt;p&gt;　　文艺的生命力在于创新创造。与时俱进、自强不息，是中华民族的鲜明禀赋，也是我国文艺不断繁荣发展的强大动力。&lt;/p&gt;&lt;p&gt;　　动画作品《长安三万里》《中国奇谭》取材于古代经典、根植于美学传统，尽显“以古人之规矩，开自己之生面”；&lt;/p&gt;&lt;p&gt;　　红色舞台剧《重庆·1949》以新技术创造新体验，引发海内外观众共情共鸣；&lt;/p&gt;&lt;p&gt;　　中央民族乐团联合直播平台，打造民乐演出“第二舞台”，让悠扬民乐抵达更多受众……&lt;/p&gt;&lt;p&gt;　　新时代文艺坚持守正创新，在对中华优秀传统文化的创造性转化、创新性发展中实现面向未来的创造，神州大地升腾起“郁郁乎文哉”的盛大气象。&lt;/p&gt;&lt;p&gt;　　今天，文艺形态不断丰富，传播方式快速迭代，新的文艺组织、文艺群体大量涌现。增强文艺创新创造活力，既需要文艺工作者大胆探索，锐意进取，把创新精神贯穿文艺创作全过程；也需要深化改革、改进管理，破除一切束缚创新的条条框框。&lt;/p&gt;&lt;p&gt;　　从创新管理理念、机制、方式、手段，到强化各类政策协同发力，不断提高改革综合效应，多措并举，才能让文艺创新创造的源泉充分涌流、活力竞相迸发。&lt;/p&gt;&lt;p&gt;　　伟大事业需要伟大精神。&lt;/p&gt;&lt;p&gt;　　实现中华民族伟大复兴，文艺的作用不可替代，文艺工作者大有可为。奋进新征程，以习近平文化思想为指引，广大文艺工作者坚定文化自信，矢志创新创造，努力实干担当，定能铸就新时代文艺高峰，为阔步走向复兴的伟大民族提供源源不竭的精神动力。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报评论员&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——论学习贯彻习近平总书记在中国文联十二大、中国作协十一大开幕式上重要讲话 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196026&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196026.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196026.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 不断开创文艺事业繁荣发展新局面 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196026.html#[03版：要闻] 不断开创文艺事业繁荣发展新局面</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 培育和激发内需潜力</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196027.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 培育和激发内需潜力 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——论学习贯彻中央经济工作会议精神 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报评论员&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　明年经济怎么干？把握重点是关键。&lt;/p&gt;&lt;p&gt;　　12月9日至10日举行的中央经济工作会议围绕六个重大问题作出系统部署，排在首位的是“培育和激发内需潜力”。这是以习近平同志为核心的党中央科学分析当前经济形势、把握我国发展大势作出的战略谋划，为我们纲举目张、狠抓落实指明了主攻方向。&lt;/p&gt;&lt;p&gt;　　大国经济的优势是内需为主导、内部可循环。习近平总书记高度重视扩大内需，深刻指出“让内需成为经济发展的主动力”，反复强调要“牢牢把握扩大内需这个战略基点”，引领推动内需成为拉动经济增长的主动力和稳定锚。&lt;/p&gt;&lt;p&gt;　　“十五五”开局之年，我国经济在闯关夺隘中稳健前行、保持强大韧性和活力，一个重要方面就在于坚持扩大内需这个战略基点，坚持惠民生和促消费、投资于物和投资于人紧密结合，充分挖掘强大国内市场的潜力。&lt;/p&gt;&lt;p&gt;　　从“加力扩围”走向“提质增效”，2026年前11个月，以旧换新累计带动相关商品销售超2.2万亿元；深入实施提振消费专项行动，今年1到10月份社会消费商品和服务零售总额同比增长2.5%……政策精准，深挖内需潜力、激发强劲动能。数据显示，今年前三季度内需对经济增长的贡献率超过七成，最终消费支出贡献率达46.7%，拉动经济增长2.1个百分点。&lt;/p&gt;&lt;p&gt;　　从经济发展历程看，外需跌宕起伏的情况时有发生，而内需更可把控。扩大内需既关系经济稳定，也关系社会民生，始终是我们应对风险挑战、牢牢把握发展主动权的战略基点，是长期战略，不是权宜之计。越是经济发展环境出现许多新变化、国际形势演变深刻影响国内发展，越要用好用足宏观政策，深入挖掘内需潜力，充分发挥内需的主动力作用。&lt;/p&gt;&lt;p&gt;　　这次会议强调“把实施扩大内需战略和就业优先战略摆在突出位置”，彰显了统筹经济发展和民生改善的鲜明导向。会议部署“培育和激发内需潜力”，提出“整体优化扩大内需政策”，具有很强的针对性和指向性。&lt;/p&gt;&lt;p&gt;　　当前我国经济处在转型发展的关键时期。既要看到，居民消费正在向发展型、改善型消费升级，投资结构也发生新的变化，供给体系和需求结构存在一些错配。又要看到，我国内需潜力仍然巨大，培育和激发内需潜力大有可为。&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　从消费看，我国是全球第二大消费市场，拥有全球最大规模中等收入群体，蕴含着巨大消费潜力。商品消费持续扩容提质，智能绿色商品零售额持续快速增长。服务消费正在成为新引擎，2025年服务性消费支出占居民人均消费支出的比重达到46.1%，但与发达国家相比仍有较大提升空间。顺应消费结构升级趋势，加快服务业扩能提质，将有效释放内需潜力。&lt;/p&gt;&lt;p&gt;　　从投资看，我国产业转型升级、传统和新型基础设施建设等蕴含巨大投资潜力。今年1至10月份，全国知识产权产品投资同比增长9.2%，拉动全部投资增长1.3个百分点。包括“六张网”在内的一大批重大工程项目加快落地建设，带动现代化基础设施体系相关投资较快增长。我国城市更新发展空间广阔，未来五年有望完成投资15万亿元。&lt;/p&gt;&lt;p&gt;　　整体优化扩大内需政策，关键在于加强各类政策统筹协调，破除卡点堵点，把潜力变为势能。既要制定实施以高质量发展促进居民增收的政策措施，优化财政金融协同促内需政策，落实养老和生育支持政策等，培育更多消费增长点，推动消费扩容提质；又要加快推进“十五五”规划109项重大工程项目和“六张网”规划建设，优化用好新型政策性金融工具，加强知识产权等无形资产投资，有效激发民间投资活力。&lt;/p&gt;&lt;p&gt;　　市场潜力巨大，产业体系完整，人才资源雄厚，基础设施完备，新动能增势强劲，经济发展基础稳、韧性强、后劲足的综合优势突出，这是我们的底气所在。坚定信心、发挥优势、鼓足干劲，不折不扣抓好党中央决策部署落地落实，我们定能推动经济持续向新向优向好发展。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报评论员&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——论学习贯彻中央经济工作会议精神 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196027&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196027.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196027.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 培育和激发内需潜力 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196027.html#[03版：要闻] 培育和激发内需潜力</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 深入学习贯彻习近平总书记重要讲话精神  书写文化强国建设的精彩文艺篇章</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196028.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 蔡奇在中国文联中国作协全委会上强调 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 深入学习贯彻习近平总书记重要讲话精神  书写文化强国建设的精彩文艺篇章 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月11日电  中国文学艺术界联合会第十二届全国委员会、中国作家协会第十一届全国委员会全体会议11日在北京举行。中共中央政治局常委、中央书记处书记蔡奇出席会议并讲话。他表示，要深入学习贯彻习近平总书记重要讲话精神，以坚定的文化自信、强烈的使命担当、丰沛的艺术创造，努力构筑起新时代的文艺高峰，书写文化强国建设的精彩文艺篇章。&lt;/p&gt;&lt;p&gt;　　蔡奇指出，习近平总书记在中国文联十二大、中国作协十一大开幕式上的重要讲话，充分肯定五年来文艺事业取得的新成就，深刻阐明繁荣发展社会主义文艺的一系列根本性、战略性问题，对文艺战线和广大文艺工作者寄予殷切希望，对坚持和加强党对文艺工作的领导，做好文联、作协工作提出了明确要求。讲话高屋建瓴、内涵丰富、饱含深情，具有很强的政治性、思想性、针对性、指导性，是引领新时代文艺事业繁荣发展、推进社会主义文化强国建设的重要遵循。我们要认真学习领会，全面贯彻落实。&lt;/p&gt;&lt;p&gt;　　蔡奇强调，要对标到2035年建成文化强国战略目标和“十五五”时期目标任务，以奋进姿态和扎实工作展现新担当新作为。要深入学习贯彻习近平文化思想，坚定正确的政治立场，深化理论研究阐释，注重实践运用，把科学理论转化为做好文艺工作的思路举措。要践行社会主义核心价值观，坚持与时代同行，牢固树立以人民为中心的创作导向，推动优质文艺资源直达基层，努力为人民奉献更多优质精神食粮。要尊重文艺人才成长规律，坚持出成果与出人才相结合、抓作品与抓环境相结合，加强艺德艺风建设，营造风清气正的人才成长环境，持续促进文艺领域人才辈出。要深化文艺领域改革创新，坚持把社会效益放在首位、社会效益和经济效益相统一，积极培育发展文艺新形态、新业态，更好激发文艺创新创造活力。要践行全球文明倡议，着力推进文明交流互鉴，持续提升中国文艺出海效能，深化中外艺术家作家人文交流、创作合作和学术对话，用艺术方式讲好中国故事。&lt;/p&gt;&lt;p&gt;　　蔡奇强调，文联、作协要认真学习宣传贯彻党的二十届五中全会精神，坚持党建引领，加强自身建设，最大程度发现和团结优秀文艺人才，深入推进文艺领域行风建设，引导广大文艺工作者坚定不移听党话、跟党走，优化“深入生活、扎根人民”工作机制，提升创作专业化水平。&lt;/p&gt;&lt;p&gt;　　中共中央政治局委员、中宣部部长李书磊，全国人大常委会副委员长、中国文联主席铁凝，国务委员谌贻琴出席会议。&lt;/p&gt;&lt;p&gt;　　中央和国家机关有关部门负责同志，中国文联第十二届、中国作协第十一届全国委员会委员参加会议。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 蔡奇在中国文联中国作协全委会上强调 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196028&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196028.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196028.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 深入学习贯彻习近平总书记重要讲话精神  书写文化强国建设的精彩文艺篇章 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196028.html#[04版：要闻] 深入学习贯彻习近平总书记重要讲话精神  书写文化强国建设的精彩文艺篇章</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 三个视角看一点四四万亿斤</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196029.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 今年我国粮食再次实现高位增产 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 三个视角看一点四四万亿斤 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  郁静娴  邓剑洋&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　国家统计局12月11日发布数据显示，2026年全国粮食产量约1.44万亿斤，较上年增加149.4亿斤，增长1.0%，再次实现高位增产，连续3年保持在1.4万亿斤以上。&lt;/p&gt;&lt;p&gt;　　习近平总书记强调：“越是面对风险挑战，越要稳住农业，越要确保粮食和重要副食品安全。”&lt;/p&gt;&lt;p&gt;　　如何看待“十五五”时期的首次全年粮食丰收？从种粮人到产能根基，再到新质生产力，从这三个视角观察，不断筑牢粮食安全根基。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;一位站上联合国领奖台的种粮户——&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　强化经营体系创新，充分保护和调动“两个积极性”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　湖南岳阳县，冬日的田野一片静谧。回忆起站上联合国颁奖台的那一幕，岳阳县丰瑞农机专业合作社理事长董敏芳眼眶微热。&lt;/p&gt;&lt;p&gt;　　10月15日，意大利罗马，联合国粮农组织为“百位巾帼英雄”颁奖，表彰她们在农业、粮食体系和农村发展领域作出的突出贡献。里面有三位来自中国，董敏芳是其中之一。&lt;/p&gt;&lt;p&gt;　　一名中国的种粮户，从田野阡陌走上联合国领奖台，绝非偶然。&lt;/p&gt;&lt;p&gt;　　从国际看，全球供应链动荡频仍，不时触动粮食安全这根敏感神经。12月初，联合国粮农组织发布的《谷物供求简报》预计，今年全球谷物产量为30亿吨，比上年减少1.7%。&lt;/p&gt;&lt;p&gt;　　反观国内，不足全球9%的耕地，却生产出约占世界1/4的粮食。&lt;/p&gt;&lt;p&gt;　　大国小农，谁来种地，又如何种好地？董敏芳的农民合作社是探寻答案的一个窗口。回乡10余年，她干的全是普通农户干不了、干不好、干起来不划算的事：投入上千万元建成粮食产业社会化服务中心；发展订单农业，带动村民稻米售价提升10%；建起旱地育秧工厂，育出的秧苗根壮苗实……&lt;/p&gt;&lt;p&gt;　　在筻口镇，农民们放心把地里的活儿交给合作社。通过集中育秧、飞防、烘干等，一亩水稻可节本100元以上；晒田、浇水管理得当，效益还能再增加200元左右。今年秋收，合作社服务了1万多亩晚稻。&lt;/p&gt;&lt;p&gt;　　“带着乡亲们种好粮。”董敏芳对明年有不少新打算，“洞庭湖区域土壤磷含量较高，测土配肥要尽快做起来。”前些天，她还找来县里几家合作社，一起商议明年种植的早稻品种，“市场需要什么，我们就种什么”。&lt;/p&gt;&lt;p&gt;　　目前，全国有约600万个家庭农场、农民合作社，108万个经营性主体服务近8900万小农户，是把小农户引入现代农业发展轨道的重要力量。&lt;/p&gt;&lt;p&gt;　　“理念、机制和技术手段协同发力，保障我国粮食连续稳产增产，这是我国农业向‘大产业’跨越的坚实底气。”中国农业风险管理研究会会长张红宇说。&lt;/p&gt;&lt;p&gt;　　2026年中央一号文件明确，落实好粮食产销区省际横向利益补偿政策，支持粮食主产区补充财力、发展粮食产业；秋粮收购旺季，湖北、湖南等地启动中晚稻最低收购价执行预案；四部门联合印发方案，到2030年三大主粮保险覆盖率将稳定在90%左右……我国持续优化价格、补贴、保险等政策支持和协同机制，千方百计保护和调动“两个积极性”。&lt;/p&gt;&lt;p&gt;　　农业农村部有关负责人表示，“十五五”时期，将继续坚持“宜大则大、宜小则小”，培育壮大新型农业经营主体，完善便捷高效的农业社会化服务体系，建立健全支撑产业发展、带动农民增收的现代农业经营体系，促进小农户和现代农业发展有机衔接。&lt;/p&gt;&lt;p&gt;　&lt;strong&gt;　一块产出“吨半粮”的良田——&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　多元夯实产能根基，促进大面积单产均衡提升&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　今年，全国粮食单产首次突破400公斤。&lt;/p&gt;&lt;p&gt;　　在高基点上，粮食产量越往上走难度越大。单产提升成为破局之策。近3年，单产提升对粮食增产贡献率在九成左右。“十五五”时期，提升粮食产能的主攻方向，就是在确保播种面积稳定的基础上，进一步提高单产水平。&lt;/p&gt;&lt;p&gt;　　如何实现高位增产？不妨看看一块产出“吨半粮”的良田。&lt;/p&gt;&lt;p&gt;　　山东德州市平原县桃园街道，鲁望农场的麦田里新绿铺展。“今年一亩小麦1320斤、玉米1709斤，‘一吨半’稳稳的。”公司负责人张研生说。受前期干旱影响，新一季小麦晚播一周左右，通过积极造墒整地，提高播种质量，目前已出苗分蘖，长势良好。&lt;/p&gt;&lt;p&gt;　　德州所在的黄淮海平原，是我国重要粮食主产区。2021年起，平原县启动创建18万亩“吨半粮”引领区，其中山东鲁望农业发展集团有限公司的2000亩地块也在其中。&lt;/p&gt;&lt;p&gt;　　在鲁望农场，小麦玉米周年亩产3000斤以上，而2017年时两季亩产不足2000斤。&lt;/p&gt;&lt;p&gt;　　产量的逆袭和跨越，离不开每一环精耕细作。张研生说，就拿玉米这一“增产大户”来说，高密度精量播种，亩均成苗比过去增加600株；生长期严控株高和穗位高度，降低倒伏风险；利用水肥一体化设施实现滴水齐苗，促进水、肥、气、热科学协调。&lt;/p&gt;&lt;p&gt;　　更深层次的动力，来自产能根基的夯实。&lt;/p&gt;&lt;p&gt;　　“‘吨半粮’引领区建设，不是只盯着某一季产量，而是通过技术和要素集成发力，提高粮食综合生产能力。”德州市农业科学研究院高级农艺师靳义荣说。眼下，平原县18万亩“吨半粮”引领区里，已有超过10万亩地块达到“吨半粮”产能。&lt;/p&gt;&lt;p&gt;　　“十五五”规划纲要把粮食综合生产能力达到1.45万亿斤左右列为约束性指标。通过“良田、良种、良机、良法”多要素深度融合，产能潜力将不断释放。&lt;/p&gt;&lt;p&gt;　　今年，全国粮油作物大面积单产提升整建制推进县扩大到1000个，新增20个整建制推进市，“整建制”格局初步构建。&lt;/p&gt;&lt;p&gt;　　水利部结合国家水网建设，持续推进灌区现代化建设与改造，有效提升农田灌溉保障程度。今年，水利部会同国家发展改革委安排中央预算内资金37.65亿元，支持实施14个重点涝区治理项目，实施后可有效提升300多万亩低洼易涝农田排涝标准和农业防灾减灾能力。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;一个面向未来的智慧农场——&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　让科技这一关键变量，为保障粮食安全注入更多新动能&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　仲冬时节，河北雄安新区中国科学院伏羲农场依旧火热。&lt;/p&gt;&lt;p&gt;　　伏羲农场核心耕地面积2600亩，统一接入智能拖拉机、田间机器人、土壤快检装备和气象、墒情等传感设备，构建“天空地人机”全要素立体监测网络，实现从种植到收获全流程精准管控。&lt;/p&gt;&lt;p&gt;　　农场作为新质生产力在粮食生产领域的鲜活注脚，正在勾勒出未来农业的模样。&lt;/p&gt;&lt;p&gt;　　“雄安基地积累的数据，支撑农业智能模型与算法开展验证，目前这一模式已经复制到内蒙古、重庆、安徽、湖北等地。”中国科学院计算技术研究所正高级工程师张玉成介绍，全国已落地13处伏羲农场，自主种植面积近2万亩。今年上半年，各地伏羲农场每亩作物同比增产12.3%。&lt;/p&gt;&lt;p&gt;　　“农场将打磨适配白洋淀沼泽土、高地下水位的大田作物本地化模型，建立‘雄安大米’数字化种植标准；持续测试迭代第三代鸿鹄纯电农机；依托伽马能谱土壤快检技术给耕地做精准‘体检’。”张玉成说。&lt;/p&gt;&lt;p&gt;　　当前，我国农业科技进步贡献率已超过64%，粮食安全背后的科技动能愈加强劲。&lt;/p&gt;&lt;p&gt;　　今年，我国依托116个国家智慧农业创新应用项目，分区域、分品种推进技术装备中试熟化和集成应用，累计发布大田农机装备自主作业等40余项智慧农业主推技术，“人工智能+”农业新场景正向全链条延伸。&lt;/p&gt;&lt;p&gt;　　农业农村部相关负责人表示，将大力发展智慧农业，加快“人工智能+”农业技术创新、应用场景拓展和产业生态营造，赋能农业科研范式变革、生产经营方式转变、管理服务模式创新。&lt;/p&gt;&lt;p&gt;　　沉甸甸的丰收粮，给中国饭碗增添了满满的安全感。“十五五”时期，面对外部风险挑战，坚持把粮食安全主动权牢牢攥在自己手中，让中国式现代化的“压舱石”更加稳固。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  郁静娴  邓剑洋&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 今年我国粮食再次实现高位增产 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196029&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196029.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196029.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 三个视角看一点四四万亿斤 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196029.html#[04版：要闻] 三个视角看一点四四万亿斤</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 高位再增产，为何还要毫不放松抓好粮食生产（经济时评）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196030.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 高位再增产，为何还要毫不放松抓好粮食生产（经济时评） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							邓剑洋&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　粮食生产爬坡难、滑坡易，上来慢、下去快，上坡路走得越高，越不能松劲&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　我国全年粮食产量连续3年保持在1.4万亿斤以上，为“十五五”良好开局奠定坚实基础。粮食高位再增产，为何还要毫不放松抓好粮食生产？&lt;/p&gt;&lt;p&gt;　　客观来看，我国粮食供求紧平衡的格局长期不会改变。2021年至2025年，全国人均口粮消费量从215.8公斤降至200公斤左右，而人均肉、蛋、水产品消费量分别从68.5公斤、24.1公斤、47.7公斤增加到75.1公斤、24.8公斤、56.6公斤，肉蛋奶是通过玉米、大豆等饲料粮转化出来的，在口粮减、饲料粮增这“一减一增”中，粮食总需求还在继续增长。粮食产量在高位，需求也在高位爬坡，稍有松懈，紧平衡就可能被打破。&lt;/p&gt;&lt;p&gt;　　从历史看，粮食生产爬坡难、滑坡易，上来慢、下去快，上坡路走得越高，越不能松劲。近年来，受极端天气多发频发等因素影响，农业生产面临巨大挑战。我国扎实做好农业防灾减灾工作，农作物受灾面积占播种面积的比例由“十一五”时期的27.7%降至“十四五”时期的7%左右，做到重灾少减产、轻灾保稳产、无灾多增产。&lt;/p&gt;&lt;p&gt;　　粮食安全没有松劲歇脚，只有久久为功。面对外部风险挑战，更要坚持把粮食安全主动权牢牢攥在自己手中。&lt;/p&gt;&lt;p&gt;　　筑牢底线，“稳”字当头。14亿多中国人的饭碗牢牢端在自己手中，2025年我国粮食人均占有量超过500公斤，做到了谷物基本自给、口粮绝对安全。面向未来，要坚持稳面积、增单产两手发力，加力实施新一轮千亿斤粮食产能提升行动，深入推进粮油作物大面积单产提升。&lt;/p&gt;&lt;p&gt;　　丰富供给，“广”字发力。要牢固树立大农业观、大食物观，着力构建多元化食物供给体系。向设施农业要食物，积极发展日光温室、集约化养殖等。向江河湖海要食物，打造海上牧场、“蓝色粮仓”。向森林草原要食物，大力发展林下经济，丰富“森林粮库”。&lt;/p&gt;&lt;p&gt;　　仓廪实，天下安。坚持产量产能、生产生态、增产增收一起抓，提升农业综合生产能力和质量效益，中国饭碗定能越端越稳、成色更足。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;邓剑洋&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196030&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196030.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196030.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 高位再增产，为何还要毫不放松抓好粮食生产（经济时评） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196030.html#[04版：要闻] 高位再增产，为何还要毫不放松抓好粮食生产（经济时评）</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 深入学习贯彻党的二十届五中全会和中央经济工作会议精神  扎实做好2027年金融重点工作</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196031.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 何立峰在全国金融系统工作会议上强调 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 深入学习贯彻党的二十届五中全会和中央经济工作会议精神  扎实做好2027年金融重点工作 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月11日电  全国金融系统工作会议12月11日在京召开。中共中央政治局委员、中央金融委员会办公室主任何立峰出席会议并讲话。他强调，在以习近平同志为核心的党中央坚强领导下，“十五五”金融工作实现良好开局。金融系统要认真学习深刻领会深入贯彻党的二十届五中全会和中央经济工作会议精神，清醒认识明年金融工作形势，统筹推进防风险、强监管工作，不断强化对经济高质量发展的金融支持并实现金融自身高质量发展，以实际行动迎接党的二十一大胜利召开。要继续有力有序有效防范化解金融风险，严防增量、妥处存量、严防“爆雷”。健全用好资本市场稳市机制，促进资本市场平稳运行。坚持金融监管严的基调不放松，持续加强从准入到退出的全过程监管，推动金融机构强身健体，不断提升监管履职能力，加大金融风险追责问责力度。更好发挥金融对经济发展的支撑作用，认真实施好适度宽松的货币政策，强化重点领域金融支持，持续深化金融法制建设和改革开放，做好预期管理，力促经济向新向优向好发展。持之以恒推进金融系统全面从严治党，坚决有力贯彻党中央决策部署，加强各级党组织和金融干部队伍建设，驰而不息正风肃纪反腐，把党的领导政治优势转化为金融治理效能。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 何立峰在全国金融系统工作会议上强调 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196031&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196031.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196031.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 深入学习贯彻党的二十届五中全会和中央经济工作会议精神  扎实做好2027年金融重点工作 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196031.html#[04版：要闻] 深入学习贯彻党的二十届五中全会和中央经济工作会议精神  扎实做好2027年金融重点工作</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 深入学习贯彻习近平法治思想  加快构建中国法学自主知识体系</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196032.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 陈文清在第十七届中国法学家论坛上表示 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 深入学习贯彻习近平法治思想  加快构建中国法学自主知识体系 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月11日电  （记者金歆）中共中央政治局委员、中央政法委书记陈文清11日出席第十七届中国法学家论坛暨法学青年论坛、第十一届“全国杰出青年法学家”颁奖仪式并讲话。陈文清表示，要深入学习贯彻习近平法治思想，加快构建中国法学自主知识体系，为开创法治中国建设新局面作出新的更大贡献。&lt;/p&gt;&lt;p&gt;　　陈文清指出，构建中国法学自主知识体系，必须坚持习近平法治思想的指导地位，坚持党的领导，坚持以人民为中心，坚持中国特色社会主义法治道路。必须坚守马克思主义法治理论的“魂脉”，传承中华优秀传统法律文化的“根脉”，立足中国丰富的社会主义法治实践，借鉴世界优秀的法治文明成果，做到理论联系实际，把论文写在祖国大地上、写进人民心坎里。必须坚持系统谋划、整体推进，全面加强法学学科体系、学术体系、教材体系和话语体系建设。中国法学会要充分发挥桥梁纽带作用，为加快构建中国法学自主知识体系提供有力保障。全国法学研究工作者要勇担时代使命，坚定法治自信，为繁荣法学研究作出贡献。&lt;/p&gt;&lt;p&gt;　　其间，陈文清等参观了“中国法学会深入学习贯彻习近平法治思想  认真做好全国杰出青年法学家评选表彰工作  努力建设德才兼备的高素质法治工作队伍”专题展示，并为10位全国杰出青年法学家和20位提名奖获得者颁奖。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 陈文清在第十七届中国法学家论坛上表示 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196032&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196032.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196032.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 深入学习贯彻习近平法治思想  加快构建中国法学自主知识体系 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196032.html#[04版：要闻] 深入学习贯彻习近平法治思想  加快构建中国法学自主知识体系</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 中国文联第十二次全国代表大会闭幕</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196033.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中国文联第十二次全国代表大会闭幕 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月11日电  中国文学艺术界联合会第十二次全国代表大会11日在京闭幕，铁凝连任中国文联主席。&lt;/p&gt;&lt;p&gt;　　会议审议并通过了中国文联第十一届全国委员会工作报告，修订了中国文联章程，选举产生了中国文联新一届领导机构。&lt;/p&gt;&lt;p&gt;　　铁凝在致闭幕词时表示，习近平总书记的重要讲话充分肯定了中国文联十一大以来我国文艺事业取得的新成就，深刻阐明了文艺工作者肩负的使命任务，为新征程上文艺事业繁荣发展指明前进方向、提供根本遵循。&lt;/p&gt;&lt;p&gt;　　铁凝说，未来五年，新一届主席团将以习近平文化思想为指引，以高度的历史使命感认真履职尽责，竭诚服务奉献，携手推动文艺文联事业高质量发展。广大文艺工作者要振奋精神、潜心创作，礼赞伟大时代，回应人民期盼，勇攀文艺高峰，以更加强烈的历史主动精神和昂扬向上的蓬勃气象，奋力抒写新时代文艺事业繁荣发展的崭新篇章。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196033&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196033.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196033.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中国文联第十二次全国代表大会闭幕 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196033.html#[04版：要闻] 中国文联第十二次全国代表大会闭幕</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 中国文联新一届领导机构产生</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196034.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中国文联新一届领导机构产生 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 铁凝连任中国文联主席 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月11日电  中国文联第十二届全国委员会第一次会议10日在京举行，会议选举产生新一届领导机构，铁凝连任中国文联主席。&lt;/p&gt;&lt;p&gt;　　王六顺、卢映川、朱彤、李宁（回族）、李舸、张政、张继、陈涌泉、林蓝（女）、迪丽娜尔·阿布拉（女，维吾尔族）、孟广禄、胡智锋、美朗多吉（藏族）、徐姗娜（女）、高世名、诸迪、盛小云（女）、阎晶明、彭丽媛（女）、傅若清、潘鲁生21人当选新一届中国文联副主席。&lt;/p&gt;&lt;p&gt;　　李昕、杨发航、吴越（女）、周莉亚（女）、赵麟、靳东、霍启刚7人当选主席团委员。&lt;/p&gt;&lt;p&gt;　　张政、诸迪、高世名、徐姗娜（女）、陈涌泉、李昕、杨发航、任孟山（挂职）8人被推举为中国文联第十二届书记处书记。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 铁凝连任中国文联主席 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196034&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196034.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196034.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中国文联新一届领导机构产生 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196034.html#[04版：要闻] 中国文联新一届领导机构产生</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 中国作协第十一次全国代表大会闭幕</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196035.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中国作协第十一次全国代表大会闭幕 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月11日电  中国作家协会第十一次全国代表大会11日在京闭幕，张宏森连任中国作协主席。&lt;/p&gt;&lt;p&gt;　　会议审议并通过了中国作协第十届全国委员会工作报告，修订了中国作协章程，选举产生了中国作协新一届领导机构。&lt;/p&gt;&lt;p&gt;　　张宏森在致闭幕词时表示，开幕式上，习近平总书记发表重要讲话，立足强国建设、民族复兴的战略高度，贯通中华文明根脉与人类文明长河，为新时代文艺事业指明了前行方向、提供了根本遵循。&lt;/p&gt;&lt;p&gt;　　张宏森说，五年来，在以习近平同志为核心的党中央坚强领导下，全国文学界笃行不怠，新时代文学高质量发展迈出坚实步伐。面向未来，要以习近平文化思想为指引，团结带领广大作家和文学工作者奋力投身中国式现代化伟大实践，以文心映照时代，以精品奉献人民，为强国建设、民族复兴伟业贡献文学力量。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196035&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196035.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196035.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中国作协第十一次全国代表大会闭幕 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196035.html#[04版：要闻] 中国作协第十一次全国代表大会闭幕</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 中国作协新一届领导机构产生</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196037.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中国作协新一届领导机构产生 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 张宏森连任中国作协主席 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月11日电  中国作家协会第十一届全委会第一次会议10日在北京举行，会议选举产生新一届领导机构，张宏森连任中国作家协会主席。&lt;/p&gt;&lt;p&gt;　　王斌来（满族）、毕飞宇、刘亮程、刘笑伟、麦家、李敬泽、吴义勤、邱华栋、何向阳（女）、迟子建（女）、阿来（藏族）、陈彦、格非、谢有顺当选新一届中国作家协会副主席。&lt;/p&gt;&lt;p&gt;　　马伯庸（满族）、王跃文、毛广程、艾伟、东西、叶尔克西·胡尔曼别克（女，哈萨克族）、老藤、乔叶（女）、刘慈欣、孙甘露、苏童、李一鸣、李少君、李骏虎、吴志良、张威（唐家三少）、张楚、陈二厚、邵丽（女）、范稳、欧阳黔森、金仁顺（女，朝鲜族）、柳建伟、施战军、徐则臣、郭文斌当选主席团委员。&lt;/p&gt;&lt;p&gt;　　张宏森、邱华栋、何向阳（女）、王斌来（满族）、毛广程、陈二厚、徐则臣、刘大先（挂职）被推举为中国作家协会第十一届书记处书记。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 张宏森连任中国作协主席 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196037&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196037.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196037.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中国作协新一届领导机构产生 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196037.html#[04版：要闻] 中国作协新一届领导机构产生</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 前10月规上轻工企业实现营收18.9万亿元</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196036.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 前10月规上轻工企业实现营收18.9万亿元 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 家电出口同比增长21％ &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月11日电  （记者韩鑫）记者从轻工业联合会获悉：前10月，规模以上轻工企业13.6万家，轻工业增加值同比增长5.4%，实现营业收入18.9万亿元、同比增长3.7%，行业总体稳中有升。&lt;/p&gt;&lt;p&gt;　　绿色制造产业动能强劲。受新能源汽车和新型储能需求增长拉动，前10月，锂离子电池产量同比增长40%，锂离子电池制造业投资增长18%，成为拉动轻工生产总体平稳的重要力量。&lt;/p&gt;&lt;p&gt;　　消费市场持续提质扩容。今年以来，提振消费专项行动深入实施，轻工商品总体市场规模保持增长。前10月，轻工11类商品零售额69844亿元，同比增长3.4%。以旧换新补贴叠加“双11”促销前置，驱动居民耐用消费品加快向绿色、智能方向升级。10月高能效等级家电、可穿戴智能设备零售额继续保持较快增长。前10月，可穿戴智能设备零售额增速超70%。&lt;/p&gt;&lt;p&gt;　　出口韧性进一步强化。品质优、性价比高，叠加多元化国际市场建设，今年以来轻工商品出口增速明显。前10月，轻工商品出口8402亿美元，同比增长11.7%。其中，家用电器出口1245.8亿美元，同比增长21%。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 家电出口同比增长21％ &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196036&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196036.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196036.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 前10月规上轻工企业实现营收18.9万亿元 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196036.html#[04版：要闻] 前10月规上轻工企业实现营收18.9万亿元</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 矢志国防科研，向“无人区”挺进（最美新时代革命军人）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195980.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 军事科学院国防科技创新研究院研究员常超——&lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 矢志国防科研，向“无人区”挺进（最美新时代革命军人） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  金正波&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　常超在办公室查阅资料。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　军事科学院国防科技创新研究院供图&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/ec8390cd-4e61-45c9-a5ca-71eb2fd1be94.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　夜幕低垂，军事科学院国防科技创新研究院某实验室里，研究员常超一边调试设备，一边紧盯着仪器上的数据。他正和团队一起攻关某科研课题。&lt;/p&gt;&lt;p&gt;　　从清华大学到西部某科研基地，再到军事科学院国防科技创新研究院，常超锚定科技前沿，不懈求索、锐意创新，在高功率微波和太赫兹辐射物理前沿研究方面取得丰硕成果，获国家自然科学奖二等奖1项、军队科技进步奖一等奖2项，荣立二等功1次。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“祖国需要的地方，就是最好的人生舞台”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　2002年7月，常超凭借全国数学、物理竞赛两个一等奖的优异成绩，保送清华大学。4年本科，他的成绩一直名列前茅。&lt;/p&gt;&lt;p&gt;　　大四毕业那年，常超成为清华大学工程物理系的一名直博生，投身于高功率微波研究。&lt;/p&gt;&lt;p&gt;　　高功率微波研究是国际公认的科研“硬骨头”。因技术难度大、投入周期长、成果产出慢，很多人望而却步。&lt;/p&gt;&lt;p&gt;　　可常超偏偏一头扎了进去。他说，越是冷门科研领域，越需要人去开拓。&lt;/p&gt;&lt;p&gt;　　读博期间，常超刻苦学习、埋头钻研，取得了系列成果，并获得清华大学特等奖学金，获评清华大学优秀博士毕业生。2011年博士毕业后，常超来到了国外某知名大学做博士后。他广泛学习前沿知识，全方位拓宽学术视野，科研能力快速提升。&lt;/p&gt;&lt;p&gt;　　博士后出站时，履历过硬的常超有许多选择，但他却做出了令很多人意外的决定——回到祖国，奔向西部某科研基地，继续投身高功率微波研究。正如他作为清华大学毕业生代表在典礼上的郑重承诺：“祖国需要的地方，就是最好的人生舞台！”&lt;/p&gt;&lt;p&gt;　　火车从北京一路向西，车窗外的风景从高楼大厦变成农田村落，再变成黄土丘陵。常超明白，从这一刻起，他的战场不再是校园的书桌，而是一片没有鲜花掌声，甚至没有退路的科研“无人区”。&lt;/p&gt;&lt;p&gt;　　这一去，便是5年。&lt;/p&gt;&lt;p&gt;　　坐落于城市远郊的科研基地，环境简陋、条件艰苦。外场试验时，冬日寒风刺骨，身着厚棉衣，依旧冷得人瑟瑟发抖；夏日酷暑难耐，试验场地如同桑拿房，令人汗流浃背。无数个日夜，常超与难题博弈，与设备为伴，实验失败了就推倒重来，验证受挫了就咬牙坚持。&lt;/p&gt;&lt;p&gt;　　经过无数个日夜沉潜的攻坚，常超和团队成功解决了微波系统“自击穿”这一难题，提升了高功率微波作用距离。&lt;/p&gt;&lt;p&gt;　　他作为第一完成人，获得国家自然科学奖二等奖。那一年，他36岁，是该奖项最年轻的第一完成人。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“没有偶然的成功，只有日复一日的深耕”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　2018年，一纸调令，常超进入新组建的军事科学院国防科技创新研究院，开展太赫兹辐射物理科学技术研究。这是一个尚在起步阶段的前沿技术。&lt;/p&gt;&lt;p&gt;　　身边的朋友劝他“别自讨苦吃”。但常超明白：抢占太赫兹战略制高点，是国家急需、战略必需，总得有人冲在前、蹚先路、辟新途。就这样，他再一次选择跳出舒适区，以一名科研“新兵”的身份，冲向全新的战场。&lt;/p&gt;&lt;p&gt;　　这一次更难。队伍还没完全拉起来，实验室连一张像样的实验台都没有。“难关面前有战士，战士面前无难关。”常超带着团队不等不靠。白天跑手续、找场地、协调资源，晚上查文献、搭框架、设计实验，率队建成了全院首个光学超净间实验室，拿下全院首个国家杰出青年科学基金项目，论文登上国际学术期刊《科学》《自然》。&lt;/p&gt;&lt;p&gt;　　丰硕成果背后，是常超和同伴们在实验室里度过的无数个不眠之夜。&lt;/p&gt;&lt;p&gt;　　“没有偶然的成功，只有日复一日的深耕、日复一日的求索。”常超说。&lt;/p&gt;&lt;p&gt;　　在科研征程上，常超的头脑经常像飞速旋转的陀螺，他习惯于利用碎片化时间和夜间思考。在西部某科研基地工作时，他要乘公交从城东南角穿梭到西北角。在嘈杂的车厢里，别人或刷手机或打盹，他却将堵点和瓶颈一遍遍在头脑中“播放”，有好想法就赶快记下来。&lt;/p&gt;&lt;p&gt;　　“不停地苦思冥想，很多神奇的灵感就会像火山岩浆一样迸发出来。但前提是，须坐定冷板凳，肯下笨功夫。只有极致坚守、深度思考，才能真出成果、出大成果。”常超说。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“科研不是单打独斗，创新需要协同作战”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　如今，新一轮军事科技革命加速演进。高水平科技自立自强，需要一代又一代科研人接续奋斗。&lt;/p&gt;&lt;p&gt;　　清华大学原校长顾秉林的一句话，常超一直记在心里：“要做第一等的事业，做中国的脊梁。”&lt;/p&gt;&lt;p&gt;　　常超不仅以此激励自己，更以自身行动树立榜样。他说：“科研人从来不缺攻坚克难的能力，缺的往往是坚守初心的定力。那些冷门方向、艰苦岗位、攻坚难题，恰恰是最需要我们科技工作者扎根奋斗的阵地。”&lt;/p&gt;&lt;p&gt;　　单丝不成线，独木难成林。没有人才的托底，哪来国家自主创新的实力。&lt;/p&gt;&lt;p&gt;　　常超最看重的，不是自己拿了多少奖、发了几篇顶刊，而是团队里的人能不能成才。无论多忙，他每周都要抽出时间，和年轻人面对面坐在一起，帮他们梳理思路、解答困惑。&lt;/p&gt;&lt;p&gt;　　常超团队的组会有一个固定环节，叫“排雷”。名字是常超起的。每周组会最后半小时，不讲进展、不报喜讯，专门讲“这周哪里走不通了”。谁手上的课题卡了壳、哪个参数反复调都稳不住，都摆到桌面上来。&lt;/p&gt;&lt;p&gt;　　这个环节是2020年前后定下的。当时团队同时推进几个方向，常超发现一个问题：大家汇报时都挑好听的说，卡住的地方往往轻描淡写地带过去。结果同一个坑，不同的人反复踩。&lt;/p&gt;&lt;p&gt;　　团队负责人不能只盯着谁跑得快，更得知道谁在哪儿被绊住了。他说：“负责人不是催进度的人，是清路障的人。路障不清，催得越急，大家绕得越远。”&lt;/p&gt;&lt;p&gt;　　有一回，一名年轻骨干在分享某关键实验连续多次不达标时，语气里带着自责，说“可能我能力不够”。常超轻声说：“先别给自己下结论，把失败的过程讲清楚。”这名年轻骨干把几次实验的条件、排除过的因素一条条摆出来。讲到最后，常超发现了一个被忽略的变量——实验环境的温湿度在特定时段有波动。常超当场协调设备资源，组织把环境监测补上，打通了实验“堵点”。&lt;/p&gt;&lt;p&gt;　　“科研不是单打独斗，创新需要协同作战。”一个人的科研突击，变成了一个人才方阵的冲锋。常超正带领团队向国防科技新的“无人区”挺进，书写新的梦想与荣光。&lt;/p&gt;&lt;p&gt;　　（邢玉婷、向鹏程参与采写）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  金正波&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 军事科学院国防科技创新研究院研究员常超——&lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195980&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195980.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195980.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 矢志国防科研，向“无人区”挺进（最美新时代革命军人） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195980.html#[05版：要闻] 矢志国防科研，向“无人区”挺进（最美新时代革命军人）</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 一门老手艺，拓出产业新空间（大国小村）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195981.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 甘肃甘谷永安村发展脊兽特色产业 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 一门老手艺，拓出产业新空间（大国小村） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  曾亦辰&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　午后的阳光斜落在案台一角，33岁的王万春坐在案台前，一手托着泥坯，一手握着木刻刀。刀尖轻轻一挑，又反复修了几下，一只原本有些粗犷的兽首顿时多了几分神气。&lt;/p&gt;&lt;p&gt;　　脊兽，是中国古代建筑屋脊上安放的瑞兽，作为一种建筑构件，大量用于寺庙、宫观等传统建筑之中。&lt;/p&gt;&lt;p&gt;　　“以前脊兽主要放在屋顶上，站在地面看，讲究的是造型、气势。”王万春把泥坯转过来端详，“现在大家对这门手艺的了解和要求都上来了，作品得经得住细看。”&lt;/p&gt;&lt;p&gt;　　王万春是甘肃甘谷县安远镇蔺家店子村人，2009年来到甘谷县新兴镇永安村学做脊兽。甘谷脊兽制作技艺集雕塑、绘画、烧造技艺于一体，2006年被列入甘肃省非物质文化遗产名录。一门有着百年历史的老手艺，为什么今天还能吸引外村年轻人？&lt;/p&gt;&lt;p&gt;　　答案，写在变化中。过去，这门技艺牢牢守在少数人手中。“老规矩是不外传，以前的人认为，手艺就是饭碗，哪能随便让别人学。”甘谷脊兽制作技艺省级非遗传承人张云中说。&lt;/p&gt;&lt;p&gt;　　上世纪90年代，古建筑修缮等需求增加，订单渐渐多起来，一家几双手忙不过来了。“脊兽不是一两天就能做出来，手工活急不得。单靠一家人，订单来了也接不住。”张云中说，“做脊兽的人多了，品种多、供货快，外地客商反而更愿意来。”曾经怕人学走的手艺，开始盼着更多人学会。&lt;/p&gt;&lt;p&gt;　　村民张永录就是其中一名学艺者。过去，他的家庭收入主要靠种地和外出打零工，看到邻居做脊兽有活干，便跟着师傅从最简单的活学起。头几个月，他做得最多的是和泥、打坯、晾坯。&lt;/p&gt;&lt;p&gt;　　几年下来，张永录已经能独立接活，家里的院子也渐渐变了模样：从前墙根下堆的是农具、柴草，如今一排排泥坯沿着墙根摆开，等着阴干、入窑。妻子帮着修坯，家里年轻人负责联系客户。订单紧的时候，邻居也会来搭把手。&lt;/p&gt;&lt;p&gt;　　随着从业者增加，脊兽制作从一门手艺成长为一个产业：有人擅长塑形，有人专攻雕刻，有人负责烧制，还有人跑市场、接订单。不同环节相互衔接，一家一户的小作坊逐渐融为一条产业链。如今，当地脊兽产业还带动周边群众就近务工，产业年收益达5000万元，户均增收10万元左右。&lt;/p&gt;&lt;p&gt;　　产量上来了，新的问题也随之而来——窑怎么烧？&lt;/p&gt;&lt;p&gt;　　过去，村里的脊兽多用传统土窑烧制。烧窑看火候主要凭经验，耗能高、烟尘大，温度控制也不够稳定。近年来，新兴镇推动脊兽产业绿色改造，推广配套环保设施的新型窑炉。&lt;/p&gt;&lt;p&gt;　　从选土、泡泥，到成型、捏画、雕刻、烧制，一件脊兽需经过许多工序。在张云中的作坊里，和泥等繁重环节借助机器设备完成，案台前的匠人则将精力留给捏画、雕刻等决定神韵的环节。&lt;/p&gt;&lt;p&gt;　　“既要把老手艺留下来，也要让产业跟得上时代。”新兴镇镇长张建华介绍，近年来，当地整理传统工艺资料、培养各级非遗传承人80余名，同时推动成立脊兽产业协会、打造“土桥子脊兽”品牌，让过去分散的小作坊逐步向绿色化、品牌化方向发展。&lt;/p&gt;&lt;p&gt;　　从不外传到愿意教，从传统土窑到绿色生产，一门老手艺连起农户，成为特色产业，带动乡亲致富、乡村发展。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  曾亦辰&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 甘肃甘谷永安村发展脊兽特色产业 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195981&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195981.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195981.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 一门老手艺，拓出产业新空间（大国小村） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195981.html#[05版：要闻] 一门老手艺，拓出产业新空间（大国小村）</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 从源头保障饮水安全</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195982.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 两部门发布标准 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 从源头保障饮水安全 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月11日电  （记者寇江泽）近日，生态环境部与国家市场监督管理总局联合发布了《饮用水水源地水环境质量标准》，加强饮用水水源地环境保护，从源头保障饮水安全，保障公众健康。&lt;/p&gt;&lt;p&gt;　　目前，我国饮用水安全保障体系日趋完善，饮用水水源地监管力度持续加强，2025年地级及以上城市集中式饮用水水源地水质达到或优于Ⅲ类的比例为96.5%，较2016年提高了6.1个百分点。尽管成绩显著，但现行标准难以适应当前水环境治理的新形势、新要求。&lt;/p&gt;&lt;p&gt;　　本次发布的标准是我国第一个针对饮用水水源功能单独制定的水环境质量标准，坚持“健康优先、科学合理、统筹兼顾、务实可行”原则，充分吸纳国内外水质基准和最新研究成果，科学确定水质项目和标准限值，为从源头防控水质风险、守护群众身体健康提供科学依据。&lt;/p&gt;&lt;p&gt;　　标准的制定实施，将统筹“地表”和“地下”，衔接“源头”到“龙头”，筑牢饮用水水源地水质安全底线，让人民群众喝上更安全、更放心的水。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 两部门发布标准 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195982&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195982.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195982.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 从源头保障饮水安全 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195982.html#[05版：要闻] 从源头保障饮水安全</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 湖北鄂州长江大桥建成通车</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195983.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 湖北鄂州长江大桥建成通车 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202612/12/8ef2d2a5-5066-4843-9d08-b48641788dc2.jpg" class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　通车后的鄂州长江大桥。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　向昌文摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/8ef2d2a5-5066-4843-9d08-b48641788dc2.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt; 　　本报武汉12月11日电  （记者范昊天、韩鑫）11日，湖北鄂州长江大桥正式建成通车。大桥全长约26公里，横跨鄂州与黄冈两地，采用一跨过江方式，主跨1860米，是我国已建成最大跨径桥梁，同时是目前世界最大跨径四主缆悬索桥。大桥通车后，黄冈城区至鄂州花湖国际机场的车程由此前的40分钟压缩至15分钟，鄂黄两岸过江时间仅需5分钟，有效补齐武鄂黄黄都市圈过江通道短板。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195983&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195983.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195983.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 湖北鄂州长江大桥建成通车 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195983.html#[05版：要闻] 湖北鄂州长江大桥建成通车</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 福建宁夏立法推进闽宁协作高质量发展</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195984.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 福建宁夏立法推进闽宁协作高质量发展 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报银川12月11日电  （记者田豆豆）今年是闽宁协作30年。近日，福建省人大常委会、宁夏回族自治区人大常委会同步公布施行《关于协同推进闽宁协作高质量发展的决定》，立足“福建所能、宁夏所需、闽宁所长”，围绕产业联动、科技赋能、人才共育、人文交融、作风互鉴搭建常态长效协作制度框架，形成两省区共同遵循的制度规范。&lt;/p&gt;&lt;p&gt;　　闽宁两省区将总结运用闽宁协作等有益经验，进一步完善协作机制、优化协作方式、拓展协作领域，推动产业互补、人员互动、技术互学、观念互通、作风互鉴，实现互利共赢、共同发展，推动全方位、多层次、宽领域协作。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195984&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195984.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195984.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 福建宁夏立法推进闽宁协作高质量发展 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195984.html#[05版：要闻] 福建宁夏立法推进闽宁协作高质量发展</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 十四届全国政协原常委、农业和农村委员会原副主任王晓东严重违纪违法被开除党籍和公职</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195985.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 十四届全国政协原常委、农业和农村委员会原副主任王晓东严重违纪违法被开除党籍和公职 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月11日电  （记者史一棋）经中共中央批准，中央纪委国家监委对十四届全国政协原常委、农业和农村委员会原副主任王晓东严重违纪违法问题进行了立案审查调查。&lt;/p&gt;&lt;p&gt;　　经查，王晓东丧失理想信念，背弃初心使命，对组织不忠诚、不老实，对抗组织审查；无视中央八项规定精神，违规接受宴请和旅游活动安排；违反组织原则，不按规定报告个人有关事项，在组织函询时不如实说明问题，在干部选拔任用工作中违规为他人谋取利益；廉洁底线失守，违规从事营利活动，违规收受礼品、礼金、消费卡，违规借用管理和服务对象车辆，将应当由本人、子女支付的费用由他人支付；对家人失管失教；私欲膨胀，贪婪腐化，大搞权钱交易，利用职务便利为他人在推进项目开发、承揽工程等方面谋利，并非法收受巨额财物。&lt;/p&gt;&lt;p&gt;　　王晓东严重违反党的政治纪律、组织纪律、廉洁纪律和生活纪律，构成严重职务违法并涉嫌受贿犯罪，且在党的十八大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。依据《中国共产党纪律处分条例》《中华人民共和国监察法》《中华人民共和国公职人员政务处分法》等有关规定，经中央纪委常委会会议研究并报中共中央批准，决定给予王晓东开除党籍处分；由国家监委给予其开除公职处分；收缴其违纪违法所得；将其涉嫌犯罪问题移送检察机关依法审查起诉，所涉财物一并移送。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195985&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195985.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195985.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 十四届全国政协原常委、农业和农村委员会原副主任王晓东严重违纪违法被开除党籍和公职 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195985.html#[05版：要闻] 十四届全国政协原常委、农业和农村委员会原副主任王晓东严重违纪违法被开除党籍和公职</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 新疆维吾尔自治区政府原党组成员、副主席朱昌杰严重违纪违法被开除党籍</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195986.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 新疆维吾尔自治区政府原党组成员、副主席朱昌杰严重违纪违法被开除党籍 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月11日电  （记者史一棋）经中共中央批准，中央纪委国家监委对新疆维吾尔自治区政府原党组成员、副主席朱昌杰严重违纪违法问题进行了立案审查调查。&lt;/p&gt;&lt;p&gt;　　经查，朱昌杰丧失理想信念，背弃初心使命，对抗组织审查；违反中央八项规定精神，违规接受宴请和旅游活动安排；违反组织原则，不按规定报告个人有关事项，在组织函询时不如实说明问题；廉洁底线失守，违规收受礼金，违规赠送礼品、礼金，违规从事营利活动；将党和人民赋予的公权力异化为谋取私利的工具，大肆收钱敛财，利用职务便利为他人在项目用地规划审批、企业经营等方面谋利，并非法收受巨额财物。&lt;/p&gt;&lt;p&gt;　　朱昌杰严重违反党的政治纪律、组织纪律、廉洁纪律和生活纪律，构成严重职务违法并涉嫌受贿犯罪，且在党的十八大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。依据《中国共产党纪律处分条例》《中华人民共和国监察法》《中华人民共和国公职人员政务处分法》等有关规定，经中央纪委常委会会议研究并报中共中央批准，决定给予朱昌杰开除党籍处分；按规定取消其享受的待遇；收缴其违纪违法所得；将其涉嫌犯罪问题移送检察机关依法审查起诉，所涉财物一并移送。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195986&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195986.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195986.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 新疆维吾尔自治区政府原党组成员、副主席朱昌杰严重违纪违法被开除党籍 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195986.html#[05版：要闻] 新疆维吾尔自治区政府原党组成员、副主席朱昌杰严重违纪违法被开除党籍</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 广告</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195988.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 广告 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/09c8e3cd-e16a-488e-893a-4ca87c59a3d9.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195988&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195988.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195988.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 广告 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195988.html#[05版：要闻] 广告</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 本版责编：管璇悦  张伟昊  翟钦奇</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195987.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本版责编：管璇悦  张伟昊  翟钦奇 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195987&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195987.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195987.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本版责编：管璇悦  张伟昊  翟钦奇 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195987.html#[05版：要闻] 本版责编：管璇悦  张伟昊  翟钦奇</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：视觉] 让幸福的佤族村更加幸福（新时代画卷·总书记考察过的乡村）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195989.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 云南腾冲市清水镇三家村中寨司莫拉佤族村大力推进乡村全面振兴—— &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 让幸福的佤族村更加幸福（新时代画卷·总书记考察过的乡村） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　2020年1月19日，习近平总书记来到云南省腾冲市清水乡（现为清水镇）三家村中寨司莫拉佤族村，了解乡村振兴和建设少数民族特色村寨情况。总书记同村民李发顺一家制作当地节日传统食品大米粑粑；在小卖部了解年货供应情况；叮嘱“让幸福的佤族村更加幸福”。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　乡亲们牢记嘱托、感恩奋进，如今，越来越多的村民回到司莫拉佤族村，在家门口就业创业，生活越过越好。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　图为李发顺（左二）和家人一起制作大米粑粑。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/1bb38497-3741-407a-8605-6979b7748bb9.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　旅游旺季时，赵家清（右二）和村民们敲响木鼓，欢迎游客到来。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/40f7cd10-725a-4ebe-8dba-0264baf810b5.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　村民赵家海在自家的小卖部向游客介绍手编包。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/fbf52979-587b-43f4-a788-6ea53b73d22a.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　村民杨聪林（左）、高世艳（中）、赵艳清在司莫拉村子前的食用玫瑰花田里采摘新鲜花朵。这里的玫瑰花花瓣制作成的鲜花饼很受游客欢迎。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/75ec4f15-a8fe-44a2-89f2-8a8e19065dfc.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　李妍溪（左）、李瑞淇姐妹俩敲打着手鼓，充满童真的表演吸引了许多游客驻足观看。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/59ffc5e5-536a-440a-9914-071d5ca95f24.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　果农赵仁红（右）、张玉清夫妻俩在村中的百香果基地采摘。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/4f2fd91e-5cbf-4e1c-b313-888ff0f9d5b3.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　村民张睿三（右）、赵美玲夫妇在自家摊位前销售羊肚菌。菌子、茶叶等农产品是司莫拉佤族村的特产。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/078f3615-97ab-4898-8c11-a4904ef8a117.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　孟家留忙完农活回家，身后背篓里是刚收获的生姜。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/c119ddf6-e75e-48de-80f0-8014879fd050.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　阳光洒在食用玫瑰花田里，姑娘们忙着采摘新鲜花朵，准备制作成鲜花饼出售；停车场里，旅游观光车已整装待发，准备迎接游客……晨曦中，云南腾冲市清水镇三家村中寨司莫拉佤族村迎来美好的一天。&lt;/p&gt;&lt;p&gt;　　司莫拉，佤语意为“幸福的地方”。2020年1月19日，习近平总书记在云南看望慰问各族干部群众时走进腾冲市清水乡（现为清水镇）三家村中寨司莫拉佤族村，了解乡村振兴和建设少数民族特色村寨情况。&lt;/p&gt;&lt;p&gt;　　时光飞逝，如今的司莫拉佤族村产业兴旺，村民安居乐业。清晨，李发顺家的厨房升腾着白茫茫的蒸汽。妻子杨彩芹揭开甑子盖，用来做大米粑粑的米饭已经蒸好，满屋米香。随着司莫拉佤族村发展乡村旅游，李发顺夫妻俩开起了农家乐，一家人经营农家乐，年收入近15万元。“家门口就能赚钱，日子和大米粑粑一样甜。”幸福的笑容洋溢在李发顺脸上。&lt;/p&gt;&lt;p&gt;　　时下正值生姜上市季节，村民孟家留种植了7亩多生姜，采收季能有1万多元的收入。除生姜外，司莫拉佤族村还发展了百香果、茯苓、工业辣椒、茶叶等特色产品。&lt;/p&gt;&lt;p&gt;　　“把分散的农户组织起来、把特色产业做成链条。”清水镇副镇长、原三家村党总支书记赵家清介绍，依托“党支部+公司+合作社+农户”模式，村民在家门口有活干、有分红、享幸福。&lt;/p&gt;&lt;p&gt;　　截至目前，司莫拉佤族村已发展农家乐10户、民宿4家、旅游商铺40户，2025年全村接待游客63.1万人次、旅游综合收入1500余万元，全村人均可支配收入达到27398元。&lt;/p&gt;&lt;p&gt;　　各族群众同心奋斗，努力让幸福的佤族村更加幸福。&lt;/p&gt;&lt;p&gt;　　本报记者  李  舸  张武军  叶传增摄影报道&lt;/p&gt;&lt;p&gt;　　（屈晓丽参与采写）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 云南腾冲市清水镇三家村中寨司莫拉佤族村大力推进乡村全面振兴—— &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195989&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195989.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195989.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 让幸福的佤族村更加幸福（新时代画卷·总书记考察过的乡村） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195989.html#[06版：视觉] 让幸福的佤族村更加幸福（新时代画卷·总书记考察过的乡村）</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：视觉] 本版责编：陈  斌  蒋雨师</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195990.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本版责编：陈  斌  蒋雨师 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　版式设计：汪哲平 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195990&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195990.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195990.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本版责编：陈  斌  蒋雨师 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195990.html#[06版：视觉] 本版责编：陈  斌  蒋雨师</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[07版：假日生活] 让房车“停得下”“用得好”（视线）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195991.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 让房车“停得下”“用得好”（视线） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  王  珂  黄  娴  王  者  刘新吾&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 07 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　山东荣成经济开发区一家新能源房车制造企业的生产车间，工人们加紧赶制房车订单。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　李信君摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/c4688185-7129-4876-93f2-7ff059fda098.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　安徽芜湖市繁昌区孙村镇中分村，游客在房车露营地乐享美好时光。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　鲁君元摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/07f9b0e4-c895-48af-a920-b49ad5c328f7.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　贵州毕节市百里杜鹃房车露营基地，房车游客在制作晚餐。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　新华社记者  陶  亮摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/9d533ef9-eace-42eb-b3c8-5b73c85d9fea.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　湖北襄阳市保康县九路寨新建的房车自驾露营基地。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　史家民摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/aff1d54f-70b9-4d4b-9a38-15bad3c91f58.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　2026年9月，国务院办公厅转发文化和旅游部、国家发展改革委、工业和信息化部等10部门《关于促进房车消费的若干措施》，着力打通房车（旅居车、旅居挂车、宿营车）消费堵点，释放房车消费潜力，更好满足人民日益增长的美好生活需要。&lt;/p&gt;&lt;p&gt;　　如今，我国房车消费保持较快增长，但限高杆、停车位、C6驾照等门槛仍让不少消费者望而却步。从“买得起”到“用得好”，各地有哪些实践？本报记者走进贵州、山东、重庆多地进行采访。&lt;/p&gt;&lt;p&gt;　　——编  者  &lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　房车旅行——&lt;/p&gt;&lt;p&gt;　　消费需求升温&lt;/p&gt;&lt;p&gt;　　清晨，贵州毕节市百里杜鹃房车露营基地，早市上的吆喝声此起彼伏。天麻、辣椒等当地特产一字排开，房车车主们拎着口袋，挨个摊位“扫货”。四川车友黎群已是第五年来到这里，眼看着它从简陋的停车场变成拥有700多个营位的露营基地。&lt;/p&gt;&lt;p&gt;　　贵州被称为“山地公园省”，喀斯特地貌发育典型，峰林、天坑、溶洞、峡谷星罗棋布，是许多房车爱好者的热门目的地。截至2025年，全省旅居车上险车辆约1.2万辆，已建成汽车露营基地超百个，其中59家自驾车旅居车营地投入运营。&lt;/p&gt;&lt;p&gt;　　热的不只是营地。千里之外，山东威海荣成市康派斯新能源车辆股份有限公司的展厅里，各类房车琳琅满目，60多岁的王建国老两口专程从济南赶来。&lt;/p&gt;&lt;p&gt;　　老两口的房车念想，起于一段旅程。2021年，威海打造总长1001公里的千里山海自驾旅游公路，串联全市90%以上重要旅游资源。2025年，老两口跟着旅游团走了一趟，途中第一次住进房车，“回来就惦记上了，自己买一台，沿着千里山海线慢慢走。”&lt;/p&gt;&lt;p&gt;　　挑了一上午，两人看中一款专为银发自驾群体打造的轻量化自行式房车：车身不到6米，蓝牌C照就能开；后置纵床不大，两人用正合适，日常代步也不觉笨重。&lt;/p&gt;&lt;p&gt;　　老两口挑的这类车，厂里正造得越来越快。“我们的房车产品涵盖自行式、拖挂式、营地式、帐篷式等各大类，今年以来又推出了十几款。”康派斯销售负责人郑永利说，企业引入工业互联网平台，打通原材料入库、零部件加工、整车总装等各环节数据通道，拖挂房车交付周期从35天压缩到9至10天。&lt;/p&gt;&lt;p&gt;　　优势还来自本地配套。荣成全市已集聚8家规上房车生产企业、50余家零部件配套企业，房车产业本地配套率约40%。2025年，威海市房车产量约占全国30%、出口额约占全国60%；2026年1至6月，全市规上房车企业实现营业收入12.3亿元，同比增长20.2%。&lt;/p&gt;&lt;p&gt;　　两地的热度，是全国市场的缩影。海南大学国际旅游与公共管理学院副教授谢祥项说，近年来，主打短途露营的宿营车销量大幅增长，新能源旅居车增速迅猛，轻量化车身、大容量储能、智能化车机系统持续迭代。公路网络也在拓宽房车出行场景——山西黄河、长城、太行3个“一号旅游公路”全线贯通，海南环岛、环热带雨林“双环”旅游公路山海相连，传统交通廊道正向文旅融合廊道演进，过境车流变成了驻留消费。&lt;/p&gt;&lt;p&gt;　　房车的模样也在变。谢祥项说，一辆房车就是一个流动的生活空间。一家人同吃同住同行，旅途成了“移动的客厅”；星空下的亲子夜话、慢节奏的孝心陪伴，装着一家人的代际情感。“房车消费需求持续释放，折射的是美好生活的新向往。”谢祥项说。&lt;/p&gt;&lt;p&gt;　　顺畅行驶——&lt;/p&gt;&lt;p&gt;　　“门槛”亟待打通&lt;/p&gt;&lt;p&gt;　　热度之下也需冷思考。第一道坎，就在路上。&lt;/p&gt;&lt;p&gt;　　深圳游客陈宝林常年驾驶拖挂房车环球旅居，这次到贵州已经半个月。刚开出黔西南布依族苗族自治州峰下悦栖营地没多久，一根2.8米限高杆把他拦住了，“车高3米，过不去了。”陈宝林无奈笑道，只能倒车绕行：“开房车出游，导航能到的地方，限高杆未必能过。”&lt;/p&gt;&lt;p&gt;　　城市里的停靠又是一道“坎”。“城市标准停车位最长6米，数量也少，我的车长6米，停靠常常‘捉襟见肘’。”陈宝林绕了两圈，最后把车停进景区大巴车位。&lt;/p&gt;&lt;p&gt;　　硬件之外还有软门槛。快乐星球旅行社贵州业务负责人刘子敏说，开拖挂房车需单独考取C6驾照，全国持证人占比很低，“这道门槛直接限制了客群扩大。”&lt;/p&gt;&lt;p&gt;　　让更多游客进得来、留得下，解决房车停靠问题是关键。在贵州，盘活“存量”是第一步。毕节市百里杜鹃景区将花季游客停车场按“一场两用”模式进行改造，重新布设排污和供水管，营位从两个车位扩成两个半车位并留出安全通道。如今百里杜鹃全域已建成4个标准化房车露营基地，房车营位2395个。&lt;/p&gt;&lt;p&gt;　　同时，贵州依托高速路网完善补给点，持续做大“增量”。贵州省交通运输厅印发《贵州省2026年高速公路服务区提质升级行动方案》，并出台拓展服务区功能的指导意见，推动“开放式服务区”建设，西江、小七孔等服务区引入房车露营业态。&lt;/p&gt;&lt;p&gt;　　威海的做法是从规范停车入手，出台《威海市房车营地管理暂行办法》，鼓励公园、海岸线沿线规划建设营地。乳山银滩月亮湾休闲公园等点位提供水电补给，成了房车游客的落脚点。截至目前，威海建成可容纳房车停靠的停车点位（营地）17处，设置停车位1000余个，其中水电排污设备完备的7处。&lt;/p&gt;&lt;p&gt;　　更根本的变化在管理思路。谢祥项介绍，2026年9月出台的《关于促进房车消费的若干措施》实现了多个重要转变：从购买管理转向使用管理，优化调整房车报废年限，增加C6驾驶证考点，降低使用门槛……“产业发展的堵点难点正逐一疏通。”&lt;/p&gt;&lt;p&gt;　　舒心续航——&lt;/p&gt;&lt;p&gt;　　营地建设要接得上&lt;/p&gt;&lt;p&gt;　　房车发展面临的另一个堵点是营地建设。谢祥项认为，从配套设施看，目前标准化运营营地数量有限，正规营位供需矛盾突出。&lt;/p&gt;&lt;p&gt;　　贵州的情况，刘子敏说得更具体。他说，贵州景区之间车程短，房车的交通属性被削弱，更多价值得落在营地体验上；目前贵州高质量房车营地较少，合格营地供给不足，制约了房车旅游发展。&lt;/p&gt;&lt;p&gt;　　营位少，一到旺季问题就特别明显。2025年夏天，毕节市百里杜鹃房车露营基地一下涌进上千辆房车。黎群回忆：“充电桩不够，水龙头告急，网络时断时续，排污也成了大问题。”&lt;/p&gt;&lt;p&gt;　　很快，当地管委会把黎群和其他车友请来开座谈会，水、电、信、排污等28个大项问题列成清单，一项一项销号。离开前，她把亲手栽的辣椒、多肉植物送给营地负责人：“帮我把位置留好，明年我早早就来。”&lt;/p&gt;&lt;p&gt;　　营位有了，服务未必跟得上。沿盘山公路驶入重庆梁平区百里竹海，星空露营基地就藏在竹林间。营地依山布局拖挂房车、露营点位和50多个房车驻车泊位，水电补给等配套齐全。重庆中心城区游客陈磊常和车友结伴进山，“停在竹林边，晚上吹着山风唱歌，很放松”。&lt;/p&gt;&lt;p&gt;　　但房车旅游“随走随停”，对基础设施、公共服务的要求更高。“营地环境没的说，但购物不太方便，周边没有大型超市，想买日用品只能在35公里外的城区采购带过来。”游客李晓莉说，营地周边只有乡镇卫生院，遇到突发健康问题，就医距离较远。&lt;/p&gt;&lt;p&gt;　　梁平区文旅委相关负责人介绍，接下来将统筹景区沿线营地布点，补齐购物、医疗、应急等公共服务短板，同时规范营地运营管理，丰富营地休闲项目。&lt;/p&gt;&lt;p&gt;　　贵州六盘水市钟山区持续更新并公布旅居车停放点明细，逐一列明位置、距城区车程、是否提供水电、收费参考和咨询电话；贵旅出行推出宿营房车产品，联合专业机构搭建24小时车辆救援网络，提供门票代买、快速入园等服务……贵州多地正构建起从通行、停靠到服务的完整链条，让更多房车从“停得下”到“用得好”。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  王  珂  黄  娴  王  者  刘新吾&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195991&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195991.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195991.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 让房车“停得下”“用得好”（视线） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195991.html#[07版：假日生活] 让房车“停得下”“用得好”（视线）</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[07版：假日生活] 名扬世界的文化符号（馆徽上的镇馆之宝）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195992.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 甘肃省博物馆藏铜奔马 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 名扬世界的文化符号（馆徽上的镇馆之宝） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 07 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　甘肃省博物馆馆徽。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/292ddd33-b9a1-4284-9f5a-b8c8d8b64203.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　甘肃省博物馆藏铜奔马。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　以上图片均为甘肃省博物馆提供&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/22e98d64-298c-43a0-94e5-1892c0ae3726.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　天马飞奔，雄风贯河西。作为甘肃省博物馆“镇馆之宝”，这匹凌空奔腾的铜奔马昂首嘶鸣，三足腾空、一足踏鸟，定格了丝路古道的“速度与激情”。这件惊艳世界的汉代青铜艺术经典之作，既是中国旅游标志的原型，也象征着中华民族开放进取、蓬勃向上的精神。&lt;/p&gt;&lt;p&gt;　　铜奔马造型灵动、工艺精湛，尽显汉代天马神韵与丝路气象，凭代表性成为甘肃省博物馆馆徽的原型。&lt;/p&gt;&lt;p&gt;　　记者：1983年国家旅游局选定中国旅游标志，为什么是铜奔马脱颖而出？&lt;/p&gt;&lt;p&gt;　　班睿：当时，我国旅游业需要一个简洁、辨识度高，能够承载中华文化、适合国际传播的统一图形标志。&lt;/p&gt;&lt;p&gt;　　铜奔马能够脱颖而出，很大程度上得益于它在20世纪70年代入选“中华人民共和国出土文物展览”，远赴多国巡展，并作为“海报文物”名扬世界。其三足凌空、一足踏在鸟背的飞奔形态，集历史底蕴、视觉冲击和创新精神于一体，具有很高的艺术价值。&lt;/p&gt;&lt;p&gt;　　作为中国旅游标志，铜奔马的身影出现在各类旅游宣传册、纪念品、国际展会上，以其为主体图案的邮票屡次发行，将中国文化的魅力传递到世界各地。&lt;/p&gt;&lt;p&gt;　　记者：铜奔马在器物造型和铸造工艺上有哪些独特之处？&lt;/p&gt;&lt;p&gt;　　班睿：从造型看，铜奔马三足腾空，一足踏在一只展翅疾飞的鸟背上，飞鸟回首惊顾间，骏马身影已一闪而过，通过二者的对比展现出奔马的神速。工匠撷取了奔马飞驰、马蹄轻掠飞鸟背部的瞬间，将速度转化为超越飞鸟这一具体可感的视觉奇观。&lt;/p&gt;&lt;p&gt;　　从铸造与力学设计看，铜奔马全身着力点集中在右后蹄所踏的飞鸟上，飞鸟展开的双翅，恰好起到平衡支撑作用。研究人员通过金属X射线探伤技术，发现马右后腿踝关节内有一道深色阴影，这表明，在铸造马腿时，先在陶范内放入铁构件，再浇注铜液铸成马腿，就好像给铜奔马安上了“铁骨头”，可以有效强化铜奔马腿部的支撑力。此外，还在腿根、踝关节、蹄足等受力处加入铁芯，使铜奔马得到最佳支撑效果。&lt;/p&gt;&lt;p&gt;　　记者：“马踏飞燕”“马超龙雀”“铜奔马”……同一件文物有多个名字，学术界争论的焦点在哪里？甘肃省博物馆为何坚持使用“铜奔马”这一定名？&lt;/p&gt;&lt;p&gt;　　班睿：50多年来，学术界关于铜奔马的研究从未中断，主要问题集中在马及其所踩飞鸟的种类、铜奔马的命名及功用等。&lt;/p&gt;&lt;p&gt;　　一是从历史文献角度进行分析。有学者认为铜奔马完全符合相马术所说的良马特征，应是依照实用马式而制作的明器，文物应命名为“马踏飞鸟”。依据不同文献，也有学者认为文物当命名为“马超龙雀”“马神—天驷”“东汉铜铸武威天马”“天马逮乌”“骕骦马”“天马伴金乌”等。&lt;/p&gt;&lt;p&gt;　　二是从动物学角度进行分析。有学者提出马的原型是汉武帝从西域费尔干纳一带引进的优良大宛马种，脚下飞鸟的原型是隼；有学者认为马的原型源于汉代形成的河西地区特有马种，脚下飞鸟是飞鹰，文物名称应为“蹄蹭飞鹰奔马”。&lt;/p&gt;&lt;p&gt;　　对于命名争议，甘肃省博物馆原馆长初世宾提出，铜奔马是文物标本学的定名，即简明地按其质地（铜）、形态（奔）、性质用途（马）等要素予以概括。&lt;/p&gt;&lt;p&gt;　　文物的真正名称，除非记载有原名，否则皆为后人研究、推测或命名，可以作为学术问题商榷，现有命名不影响社会各界对文物的研究探讨。文物名称除非存在明显错误，一般不作改动。铜奔马的命名是符合考古学命名规范的，已被国际国内认可和接受。&lt;/p&gt;&lt;p&gt;　　记者：此前，一只“绿马”毛绒玩偶意外走红，甘肃省博物馆是如何从铜奔马身上提炼出这个形象的？围绕这一IP（知识产权），博物馆还做了哪些探索？&lt;/p&gt;&lt;p&gt;　　班睿：围绕铜奔马这一IP，甘肃省博物馆走出了独具特色的文创开发之路，其中最具代表性的就是2022年推出的“绿马”毛绒玩偶。目前，“绿马”IP已从现象级文创产品成长为拥有完整生态的文化IP。&lt;/p&gt;&lt;p&gt;　　设计团队发现，这件馆藏文物的正面有一副咧嘴歪笑的呆萌神情，于是将这种反差感提炼出来，创作了单腿站立的“绿马跳跳”和奔跑姿态的“绿马奔奔”两个形象，并增加了“绿马”和小鸟的互动。2025年，甘博打造了“绿马和朋友们”沉浸式主题空间，成为兰州文旅新名片。&lt;/p&gt;&lt;p&gt;　　（班睿为甘肃省博物馆馆长，本报记者宋朝军采访整理）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 甘肃省博物馆藏铜奔马 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195992&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195992.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195992.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 名扬世界的文化符号（馆徽上的镇馆之宝） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195992.html#[07版：假日生活] 名扬世界的文化符号（馆徽上的镇馆之宝）</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[07版：假日生活] 仙霞古道：霞峰重叠面前迎（古道春秋）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195993.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 仙霞古道：霞峰重叠面前迎（古道春秋） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  窦瀚洋&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 07 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202612/12/11031d1f-6edd-4520-b737-74be0d407586.jpg" class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　挑夫经过仙霞古道。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　衢州市委宣传部供图&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/11031d1f-6edd-4520-b737-74be0d407586.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt; 　　北起浙江衢州江山市、南至福建南平浦城县，全长约120公里的仙霞古道，沟通着钱塘江与闽江两大水系，历史上曾是京（城）福（州）驿道的关键一段。&lt;/p&gt;&lt;p&gt;　　站在山脚下仰望，层峦叠嶂、峰峰相连，竹林与松海织成一张巨大的绿幕，将天地间其余的杂色都挡在了外面。一条青石古道，就将这绿幕劈开一道缝隙，盘旋着伸向云雾深处。&lt;/p&gt;&lt;p&gt;　　踏上仙霞古道，犹如步入时光隧道。古道两侧，古木参天，修竹如海，泉水潺潺，鸟鸣山幽，古道宽处可达4米，窄处则不到1米，最陡峭处坡度约70度，沿途林木森森、幽篁叠翠，让人感受到悠悠古意与浓浓苍凉。&lt;/p&gt;&lt;p&gt;　　现存最精华的仙霞关段由麻石铺砌，历经千年磨砺，石阶光滑如镜，青苔斑驳。仙霞关曾与剑门关、函谷关、雁门关齐名。仙霞关设有四道关门，关墙高4至5米，以毛石干砌而成，射击孔、天窗等军事遗迹依然可辨。&lt;/p&gt;&lt;p&gt;　　仙霞古道相传为唐末黄巢率军在绝壁间凿出。此后千余年，它既是兵家必争的“东南锁钥”，也是商旅不绝的“陆上商路”。&lt;/p&gt;&lt;p&gt;　　千百年来，仙霞古道上留下了无数文人墨客的足迹与诗篇。南宋陆游途经此地写下“吾生真是一枯蓬”的沉郁之叹，朱熹留下“霞峰重叠面前迎”的壮丽咏怀，明代徐霞客也在《闽游日记》中记载登仙霞岭的经历。&lt;/p&gt;&lt;p&gt;　　行走在仙霞古道的远不止文人墨客。那些挑着担子、肩扛重负的挑夫们，是这条古道上真正的主角。&lt;/p&gt;&lt;p&gt;　　“过去我们这儿是‘扁担挑天下’。”当地村民周水清指着脚下的石阶说，从江山清湖码头上岸的盐、布、百货，全靠挑夫一担担翻过仙霞岭，挑到福建浦城，再装船出海。鼎盛时期，古道上天天有上千根扁担，夜里打着灯笼赶路，远远看去像一条火龙。&lt;/p&gt;&lt;p&gt;　　近年来，当地启动了“仙霞古道之仙霞关修缮工程”，投入专项资金，对古道本体、关隘、桥梁等进行修缮加固；2025年，当地推动古道保护与景区提质升级再上新台阶，重点对一至四关古城墙进行全面修复，并对沿线碑廊、关帝庙等建筑进行修缮维护。&lt;/p&gt;&lt;p&gt;　　截至目前，江山市境内仙霞古道沿途现存文物点52处，古道被认定为浙江省文物保护单位、省一级古道，已从交通遗迹转型为集文化体验、户外运动、乡村振兴于一体的复合型文化空间。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  窦瀚洋&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195993&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195993.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195993.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 仙霞古道：霞峰重叠面前迎（古道春秋） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195993.html#[07版：假日生活] 仙霞古道：霞峰重叠面前迎（古道春秋）</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[07版：假日生活] 本版责编：孟  扬  唐中科  徐  阳</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195994.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本版责编：孟  扬  唐中科  徐  阳 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 07 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　版式设计：张芳曼 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195994&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195994.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195994.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本版责编：孟  扬  唐中科  徐  阳 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195994.html#[07版：假日生活] 本版责编：孟  扬  唐中科  徐  阳</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：文化遗产] 赶考之路  “廉”字当先（上新了）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195995.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 赶考之路  “廉”字当先（上新了） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——“永葆清正廉洁”专题展览策展札记 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							陈梦雅  桂星星&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　图片从左至右分别为毛泽东在井冈山八角楼使用过的油灯、1949年8月新潮出版社印行的《严整纪律》。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　以上图片均为香山革命纪念馆提供&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/5288e32c-94d3-4eed-905e-d0c06cb71154.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　在香山革命纪念馆的“永葆清正廉洁——新中国成立前后中国共产党廉洁文化建设专题展览”中，220余件（套）珍贵文物文献、160余张历史照片与观众见面。&lt;/p&gt;&lt;p&gt;　　展览以中国共产党廉洁文化建设实践历程为主线，由序篇和5个部分组成。序篇以建党立纲、苏区反腐、延安整风、整党整军四组内容，勾勒廉洁文化在新民主主义革命时期的制度雏形。第一至第四部分依次为“信仰铸廉：坚定赶考信念”“建政守廉：践行为民理念”“执纪护廉：筑牢纪法意识”“作风育廉：涵养自律修为”，从理想信念、政权建设、纪律规矩、作风修为四个维度，阐释新中国成立前后，我们党廉洁文化建设的发展历程与宝贵经验；第五部分“加强新时代廉洁文化建设”则聚焦党的十八大以来廉洁文化建设的创新实践。&lt;/p&gt;&lt;p&gt;　　香山是中共中央进京“赶考”的首个驻地。在新民主主义革命即将取得全国胜利、团结带领各族人民建立新中国的历史关头，以毛泽东同志为主要代表的中国共产党人以“决不当李自成”的深刻警醒、“考个好成绩”的坚定信念，践行“两个务必”，书写了党的廉洁文化建设史上承前启后的辉煌篇章。展览把进京“赶考”严守清风的厚重历史与鲜活史实事例有机融合，讲清为何守廉、何为清廉。&lt;/p&gt;&lt;p&gt;　　为何廉？历史上治乱循环的困局，考验着历代执政者的治理智慧与自我约束能力。1944年，郭沫若写下《甲申三百年祭》，剖析李自成农民军攻入北京后骄奢懈怠、迅速败亡的历史教训。这篇文章随即被列为延安整风的重要学习材料，供全党对照反思、引以为戒。文中蕴含的深刻警示与延安“窑洞对”一脉贯通，共同回应“如何跳出治乱兴衰历史周期率”这一根本性课题。将这件文献置于展览序篇，正是为回答“为何廉”这一根本命题：坚守清廉底线，方能为新生人民政权夯基固本。&lt;/p&gt;&lt;p&gt;　　经过百年奋斗，我们党找到了“让人民来监督政府”和“自我革命”两个跳出治乱兴衰历史周期率的答案。持之以恒推进全面从严治党，正是将这份深沉的历史自觉，转化为长期执政实践的必然要求。&lt;/p&gt;&lt;p&gt;　　何为廉？展览构建“以物证史、图文叙事、景观复原、视听传情”四维表达体系，依托一件件革命文物、一张张历史照片、一处处历史场景、一封封红色家书，将宏大的历史叙事落脚于具体人物、史实与真情实感，把廉洁理念转化为有温度、有故事、可共情的历史记忆。&lt;/p&gt;&lt;p&gt;　　展柜中那盏毛泽东在井冈山八角楼使用过的油灯，见证革命领导人以身作则、勤俭自持的自觉坚守：当年按照规定，夜间办公可点三根灯芯，他却带头厉行节约，伏案工作只用一根灯芯。进京“赶考”途中，周恩来遵照毛泽东同志指示致电华北局，明确提出北平不举行庆祝大会、不要鸣炮，以免惊扰群众，彰显革命即将迎来全国胜利之际，中国共产党人坚守初心、崇俭尚廉的自觉。中国人民政治协商会议第一届全体会议通过具有临时宪法性质的《中国人民政治协商会议共同纲领》，明文规定：“中华人民共和国的一切国家机关，必须厉行廉洁的、朴素的、为人民服务的革命工作作风”。这从国家制度层面确立廉洁政治的基本准则，成为廉洁文化建设的重要遵循。&lt;/p&gt;&lt;p&gt;　　图文叙事上，文物语言与图文阐释相辅相成，共同烘托展览主题。如“艰苦奋斗  勤俭节约”板块，《中共中央关于九月会议的通知》等档案文献，与“在给养供应困难的情况下，战士们挖野菜充饥”“剿匪部队在荒山里露营”等珍贵历史照片共同展示，辅以微缩景观，娓娓讲述两则经典史实：毛泽东在党的八届二中全会上以“酸菜里面出政治”作喻，反对攀比待遇、倡导艰苦奋斗；辽西战役中，面对满园果实，人民子弟兵严守群众纪律，一个都不去拿。多元叙事载体有机融合，立体呈现出中国共产党人艰苦奋斗、纪律严明、心系人民的鲜明形象。&lt;/p&gt;&lt;p&gt;　　景观复原上，展览深度挖掘红色资源，提炼融合延安宝塔、西柏坡革命旧址、香山双清别墅等标志性红色符号，生动再现延安整风、党的七届二中全会、进驻香山等重大历史节点中党的廉政建设实践场景。在“加强新时代廉洁文化建设”板块，除集中展陈一批党的廉洁文化建设相关法规条例外，以红旗曲面展墙阐释“三个务必”的深刻内涵，集中展现新时代廉洁文化建设丰硕成果，引导广大党员干部不断增强廉洁自觉，清清白白做人、干干净净做事。&lt;/p&gt;&lt;p&gt;　　视听呈现上，数字化手段的运用力求简约克制，充分守护展览庄重肃穆的基调。在“率先垂范  优良家风”单元，设置红色家书听音点位，搭配老一辈革命家家庭合影、书桌复原场景与家书影像。观众驻足书桌前，聆听革命先辈对家人的谆谆叮嘱与教诲，在共情之中感悟廉洁家风的深厚内涵。&lt;/p&gt;&lt;p&gt;　　鉴往知来，“赶考”永无止境，全面从严治党永远在路上。让我们都能从这段廉洁文化建设史中汲取智慧与力量，读懂全面从严治党、恪守廉洁自律的时代深意，坚守初心、心存敬畏、筑牢底线。&lt;/p&gt;&lt;p&gt;　　（作者单位：香山革命纪念馆）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;陈梦雅  桂星星&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——“永葆清正廉洁”专题展览策展札记 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195995&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195995.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195995.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 赶考之路  “廉”字当先（上新了） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195995.html#[08版：文化遗产] 赶考之路  “廉”字当先（上新了）</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：文化遗产] 木棉树下的生态智慧</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195996.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 木棉树下的生态智慧 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							任明迅&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202612/12/a55f2871-fdf3-417a-b626-a3376d7df0cb.jpg" class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　木棉稻田复合系统。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　任明迅供图&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/a55f2871-fdf3-417a-b626-a3376d7df0cb.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt; 　　在海南省昌江黎族自治县，每当木棉开花，热闹的春耕便开始了。满树红花与树下绿油油的稻苗相映，构成了我国独具热带特色的农林立体种植模式——木棉稻田复合系统。2026年9月，该系统正式入选第八批中国重要农业文化遗产。&lt;/p&gt;&lt;p&gt;　　在同一片土地上，既收获稻米，又收获用于纺线织布的木棉棉絮，体现了当地人高效利用土地、同时解决“温”“饱”问题的传统智慧。其历史至少可追溯至南宋时期。南宋诗人赵希逢曾写下诗句：“闲田不种木棉树，卒岁可怜无褐衣。岭南弥望无处着，堪与梨云同寞寞。”&lt;/p&gt;&lt;p&gt;　　我迄今仍记得10年前初次深入木棉稻田时的情景。那是春天的一个清晨，走在木棉树下，满眼是希望的田野和灿烂的红花。近百株百年古木棉与稻田、热带雨林共同形成生机盎然的独特景观。木棉根系深扎在田坎、蜿蜒于阡陌；树上栖息着鸟类，附生着兰花和蕨类，俨然一座农业生物多样性“博物馆”。正是这次身临其境，让我深深感受到木棉稻田复合系统之美，也让我下定决心去发掘和传扬其中的传统智慧。&lt;/p&gt;&lt;p&gt;　　由于海南地处热带，无法简单依靠“二十四节气”指导农业生产，当地人便以木棉开花作为春耕栽秧的信号，形成了“木棉花开春耕动”的独特农耕节律。满树盛放的木棉花吸引了大量的鸟类，在一定程度上控制了田间害虫种群；鸟粪与凋落的木棉花瓣又可为稻田补充养分。木棉花还可以食用，缓解春季少粮的困境。“先花后叶”的特点，使得木棉树不会在春耕时遮挡秧苗的阳光；在稻苗抽穗和灌浆的酷热时期，木棉又已长出繁茂的枝叶，能够降低烈日对秧苗的暴晒。当木棉结果的时候，正是4月初稻谷尚未收获的农忙间隙。这个时候，满树的果絮可以采集来用于纺织制作丝线、布匹，也可以作为衣被、枕头的填充物。黎锦的主要原材料就是木棉果絮。“木棉果落织锦忙”，木棉稻田复合系统也保存了黎锦技艺及相关文化。&lt;/p&gt;&lt;p&gt;　　在跟当地村民交流时，一位返乡创业的大学生告诉我，木棉树常被成排种在田间地头，作为划分地块的标志。木棉粗大的根系能巩固田坎、减少水土流失；成排的木棉树还能降低田间风速，提高局域小气候的稳定性。田间的木棉树通常10多米高，但枝条细脆，不易攀爬。当地农人发明了一种用结实竹竿或树枝制成的长钩，用它钩取木棉花或果絮。&lt;/p&gt;&lt;p&gt;　　木棉稻田复合系统还保存了黎族传统民居“船型屋”。船型屋以竹木结构为主，形式较简陋，牢固性与居住舒适性并不高，随着人们生活水平的提高，船型屋在很多地方已经绝迹。但在木棉稻田中，船型屋作为存放农具和田间休憩的场所依然可见。&lt;/p&gt;&lt;p&gt;　　我国热带面积较小，多数农林系统位于亚热带和温带，木棉稻田复合系统独具风情，是我国热带传统农业文化的一个突出代表。在这片土地上，“男耕女织”被具象化了。昌江人为中国奉献的不只是热带地区独特的农林复合系统，更是自强不息的创造精神，以及顺应天时、因地制宜、可持续利用农业生物多样性的生态智慧。&lt;/p&gt;&lt;p&gt;　　（作者为海南大学生态学院教授） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;任明迅&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195996&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195996.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195996.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 木棉树下的生态智慧 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195996.html#[08版：文化遗产] 木棉树下的生态智慧</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：文化遗产] 基因研究为屯堡文化人群交融提供新佐证</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195997.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 基因研究为屯堡文化人群交融提供新佐证 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							万  雯&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　明洪武年间，朝廷在滇黔古驿道两侧广设屯堡，推行“留军屯守、建立城堡、保卫边陲、闲时耕种、战时出征”的屯田戍边政策。大量军民进入黔中，带来中原和江淮地区的农耕技术、文化习俗和建筑营造方式。安顺一带由此发展出数百座屯堡村落，也形成了独特的屯堡文化。&lt;/p&gt;&lt;p&gt;　　屯堡文化事象丰富，既有儒家价值理念的日常践行，也有承载族群文化记忆的民居建筑；既有被誉为“中国戏剧活化石”的国家级非物质文化遗产地戏，也有欢快诙谐的花灯、机巧意深的山歌。这些多样性的背后是屯堡文化的“海纳百川”，一方面承继中原和江淮文化传统，同时在黔中特殊的自然、文化生态环境中吸收借鉴了当地多民族文化因素，在多群体长期共处、交流交融中不断成长壮大。&lt;/p&gt;&lt;p&gt;　　古基因组学与分子人类学研究为理解屯堡文化背后的人群交融提供了新的科学参照。贵州贵安新区大松山墓群是一处从两晋延续到宋元明时期的公共墓地。将大松山古人与天龙屯堡当代人群开展基因组比较分析，为认识各民族持续交融、共生一体的历史提供了证据。&lt;/p&gt;&lt;p&gt;　　比对数据显示，当代屯堡人群与大松山明代古人在遗传结构上相近，表现出稳定而显著的遗传连续性。遗传数据与民俗实物、文字史料相互印证：600余年来，外来移民群体与黔中本土人群持续开展深度互动，逐步形成在人群上深度交融、在文化上兼容并蓄的地域共同体。&lt;/p&gt;&lt;p&gt;　　屯堡人群遗传结构汇聚中原北方、江淮、西南本土多类人群遗传特征，是不同地域、不同族群长期通婚往来、深度融合的科学证据。相关建模研究显示，基于特定参考人群的祖源成分分析，屯堡人群可视为约七成南方相关成分与三成黄河流域相关成分的混合（统计模型估计，非个体血统的精确构成）。明代卫所屯田制度虽以聚居屯堡、划分生活片区等方式组织生产生活，但600余年的毗邻而居、生产互助、生活互通打破空间壁垒，中原屯军移民、西南本土各族群持续开展血脉交融，多元人群特征逐步整合汇聚于屯堡群体之中。&lt;/p&gt;&lt;p&gt;　　以往屯堡历史研究较少获得同期本地古人的遗传参照，难以完整还原明代以前至明代延续的人群发展脉络。大松山宋元明时期古人的遗传结构表明，大松山主体人群在约700年时间跨度内保持较高遗传同质性。这说明，屯堡文化赖以生长的黔中区域，在屯堡人群大规模迁入之前，就已经是一个多向人群交流长期存在的空间，其所依托的“本地”并不是单一来源的封闭人群。&lt;/p&gt;&lt;p&gt;　　屯堡文化见证了国家治理和开发西南边疆、维护国家统一的历史进程，见证了中原文化、江淮文化与黔中多民族文化相互借鉴、交融发展的过程，也见证了黔中大地不同来源人群在长期共同生活中形成你中有我、我中有你的共同体联系。通过推动古基因组学、分子人类学与历史学、民族学、考古学、语言学交叉融合，将能够更加清楚地阐释屯堡文化承载的中华文明多元一体的历史内涵。&lt;/p&gt;&lt;p&gt;　　（作者单位：贵州医科大学） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;万  雯&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195997&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195997.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195997.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 基因研究为屯堡文化人群交融提供新佐证 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195997.html#[08版：文化遗产] 基因研究为屯堡文化人群交融提供新佐证</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：文化遗产] 殷墟和三星堆青铜器为何连接技术不一样</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195998.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 殷墟和三星堆青铜器为何连接技术不一样 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							刘  煜  喻明玥&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202612/12/a2f155fd-9881-4ae3-a774-f0cc3ccfe545.jpg" class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　三星堆出土的虎头龙身像。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　刘  煜供图&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/a2f155fd-9881-4ae3-a774-f0cc3ccfe545.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt; 　　晚商时期，以殷墟为代表，青铜礼器的铸造技术达到顶峰。三星堆遗址则展现了长江流域独特的青铜文化面貌和技术风格，显示了晚商时期地方青铜文化的强势崛起。&lt;/p&gt;&lt;p&gt;　　三星堆青铜器主体使用陶范铸造技术制作，并未脱离中国青铜时代的主流，但其奇特的造型、技术上的创新、别样的内涵均显示出独特的文化面貌，它与殷墟青铜器在连接技术上也存在明显区别。&lt;/p&gt;&lt;p&gt;　　殷墟青铜器的连接技术以铸接为主，按照附件和器身成型的先后顺序可分为先铸法、后铸法及多次铸接等，其中又以榫卯式后铸法和先铸法最为常见。榫卯式后铸法是指在铸造器体时，于预定部位铸出凸榫，然后在器体上安放外范浇注附件，形成连接的方式，殷墟妇好方尊肩部的兽头便采用了这种铸接方法。榫卯式先铸法则是预先铸好附件，放置在铸型中，浇注器身时完成附件与器身的连接，以斝的柱帽和斝柱的连接为代表，不同器物可能灵活安排铸接的具体位置。&lt;/p&gt;&lt;p&gt;　　与殷墟相对规范化的铸接工艺不同，三星堆青铜器的连接技术呈现出更为丰富的面貌。究其本质，多数可以归入焊接的范畴。&lt;/p&gt;&lt;p&gt;　　中国古代的焊接技术不同于现代的焊接技术。在现代工业中，焊接是指通过一定手段，使两个分离的金属物体产生原子（或分子）间结合而连成一体的连接方法，可分为熔焊、压焊、钎焊等方式。中国商周青铜器的焊接技术一般都是利用熔融的充填金属把固态金属连接在一起，类似于现代工艺中的钎焊，这种方法主体金属并不熔化，仅依靠被焊件与焊料的黏附及相互扩散而结合。&lt;/p&gt;&lt;p&gt;　　商周青铜器焊接技术可按照焊料的不同分为镴焊和铜焊，前者使用纯铅、纯锡、铅锡合金等低熔点焊料，后者使用青铜作为焊料。&lt;/p&gt;&lt;p&gt;　　三星堆青铜神树的构件便大量使用了铜焊技术，树枝与鸟等饰件先分别铸成，再施加外范浇注铜液，形成既有精美外形、又能牢固连接的结构。太阳形器的圆环分段铸成，每段均设孔洞并拼接在一起，浇注铜液形成铆钉状的冶金连接结构。铜顶尊跪坐人像是另一典型案例，这件器物由几部分连接、改制而成。上方的尊原本肩部有铸接的兽头和立鸟，改制时将预先铸好的龙、牛饰件分别焊接于尊口部和肩部作为替换。尊圈足和下方的人像冠饰、人像的手臂和肩部连接处均可观察到明显的铜液连接痕迹，同样是部件分别成型后焊接而成。以上器物的连接部位造型多样，但连接的本质均为各部件先分别铸造成型，再于连接处施加外范浇注铜液完成连接。&lt;/p&gt;&lt;p&gt;　　铸接与焊接各有优势。铸接的优势在于其连接的稳固性和一体性，便于铸造复杂、立体的附件。铸接形成的榫卯结构能确保附件与器体之间连接牢固，且连接处常与器表浑然一体，较少影响纹饰的完整性。焊接的优势在于其灵活性，通过分段铸造再连接的方式，有效降低了铸造和连接的难度，使得神树、大型立人像等体量高大的器物得以成功制作。&lt;/p&gt;&lt;p&gt;　　为何殷墟和三星堆采用了不同的连接技术？这可能与两地青铜器的不同功能有关。殷墟青铜器带有礼器性质，通常从近距离观看，纹饰的完整性和器表的精致度因而成为工艺设计的重要考量。三星堆青铜器体量高大、造型复杂，可能更多满足远距离瞻仰的视觉要求，分铸和多次焊接有效降低了铸造高大器形的技术难度。因此，殷墟与三星堆青铜器在连接技术上的差异，本质上是不同器物功能塑造出的不同技术路径。&lt;/p&gt;&lt;p&gt;　　（作者单位分别为中国社会科学院考古研究所、中国社会科学院大学） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;刘  煜  喻明玥&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195998&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195998.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195998.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 殷墟和三星堆青铜器为何连接技术不一样 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195998.html#[08版：文化遗产] 殷墟和三星堆青铜器为何连接技术不一样</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：文化遗产] 宁夏：好风土酿出葡萄美酒</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195999.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 宁夏：好风土酿出葡萄美酒 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							郝林海&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　宁夏贺兰山东麓产区葡萄园。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　郝林海供图&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/12/44b099d1-1432-4c0b-83b2-432ae6fa62e6.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　2026年10月在宁夏银川召开了第四十七届世界葡萄酒大会暨OIV（国际葡萄与葡萄酒组织）成员国代表大会，这是OIV大会百余年来首次落地亚洲，一时间，中国葡萄酒风土特色成为葡萄酒界热议的话题。&lt;/p&gt;&lt;p&gt;　　众多考古探索与历史文献记载表明，从先秦至民国时期，我国从西到东、由北至南广泛生长葡萄藤并酿制葡萄酒，其间宁夏尤盛。唐代诗人韦蟾的《送卢潘尚书之灵武》有“贺兰山下果园成，塞北江南旧有名”的诗句，记载了宁夏所处的河套平原一带果园美景堪与“江南”媲美。两宋时期，西夏境内呈现出“丛林果木皆增盛”的繁荣景象。西夏使者在出使宋朝时“兼赍葡萄遗州郡”，将所产葡萄作为礼品赠送沿路州郡。&lt;/p&gt;&lt;p&gt;　　元朝建立后，果酒需求量大，促进了葡萄种植与葡萄酒酿造工艺的发展。延及宁夏地区，葡萄酒亦见丰盛，元代诗人马祖常《石田文集》卷二《灵州》有“葡萄怜美酒，苜蓿趁田居”的描写。灵州为今宁夏灵武一带，说明在元代的灵州，不仅有了葡萄栽培技术，而且能够用葡萄加工酿酒。明清时期西北地区种植的葡萄品种有绿色、紫色两种，“大如白枣，皮薄多汁，食味甜爽鲜美，南方所无着。球旁或生细蔓，上结小葡萄如豆大，味更绝佳”。民国时期，当地又培育出新品种，其中“梭梭葡萄，大如纽扣，皮薄无籽，食之蜜甜，堪制葡萄干，尤称特产”。&lt;/p&gt;&lt;p&gt;　　上世纪50—80年代，宁夏先后引进几十种欧亚种酿酒葡萄品种在农垦种植，经多年实践，克服了葡萄藤越冬和晚霜冻芽等一系列种酿问题，于1984年用蛇龙珠葡萄酿出宁夏第一瓶干型葡萄酒。至今，宁夏贺兰山东麓葡萄酒产区种植的欧亚种酿酒葡萄已有40多个品种，近60万亩，面积约占我国酿酒葡萄种植面积的1/3；酒庄100多家，国产酒庄葡萄酒中每两瓶中就有一瓶来自贺兰山下。2021年，宁夏贺兰山东麓葡萄酒产区被列为首个国家级葡萄及葡萄酒产业开放发展综合实验区。&lt;/p&gt;&lt;p&gt;　　葡萄酒生物学特征使其具有多样性、变化性、复杂性和自然性。业内普遍认为葡萄酒这些特性的形成是基于葡萄藤与果实所在地的“风土”。&lt;/p&gt;&lt;p&gt;　　风土有3个基础要素，即“天”“地”“人”。天包括风霜雪雨、昼夜温差、相对湿度……气候环境是植物生存的前提。酿酒葡萄若要结出好的果实，须种植在与之相适应的气候环境区。地包括地理位置、地势朝向、土壤结构、河流湖泊、生物链条……人们从中世纪起就发现不同地块土壤、坡度、朝向、透水透气以及微气候的差异，会影响葡萄果实的品质。人包括人对葡萄种植与葡萄酒的理解、品种的选择及种植模式、酿造工艺设备的选择，以及饮酒的文化习俗……&lt;/p&gt;&lt;p&gt;　　风土有籍贯。世界上一些知名的葡萄酒产区之所以知名，主要是这些产区的葡萄酒充分体现了自己产区的风土要素，尊重产区的自然生态环境，顺势而为。我国幅员广阔，气候环境复杂，山川地貌多样，风土要素差异性大，具有塑造不同葡萄酒品质特色的巨大潜力优势。我国的主要葡萄酒产区有新疆产区、甘肃产区、东北产区、西南产区、北京周边地区、山东产区和宁夏贺兰山东麓产区，其中贺兰山东麓种植面积最大。&lt;/p&gt;&lt;p&gt;　　贺兰山东麓葡萄酒产区西靠贺兰山阻挡西北寒流与风沙，东依黄河有可控水灌溉，山河之外再由腾格里沙漠、毛乌素沙地、乌兰布和沙漠三大屏障隔离病虫害。这种闭合生态，与葡萄酒产区形成了双向自然友好互补的生态地理形制，实乃葡萄酒产区的天选之地。在中温带大陆性干旱/半干旱气候环境下，这里形成了独特的自然风土特征：年日照2851—3106小时，利于酚类、色素和香气物质积累；年降水200毫米以内，利于降低病虫害；葡萄成熟期昼夜温差可达12—15摄氏度，有利于糖酸平衡；相对湿度小，果实成熟浓郁、颜色深，发酵空间霉菌少，酒体纯净饱满；土壤偏碱，以砾砂质灰钙土和灌淤土为主，矿物质丰富，有机质低，排水透气性强，有利于根系深伸与酒体风味浓缩。&lt;/p&gt;&lt;p&gt;　　最值得一提的是埋土与冬眠，这也是我国葡萄酒产区最典型的风土特征。从西北到东北，90%的葡萄藤需冬季埋土。葡萄藤修剪后在土砂冰雪或其他覆盖物下休眠4—5个月，待来年春展藤抽芽。世界上传统的产区，绝大多数葡萄藤从生至死一直站立在田里不停生长结果，而人们也早已熟悉了这一切和这样的葡萄酒，然而埋土与冬眠产区葡萄藤与果实及其所酿葡萄酒口味的变化令人充满期待。有学者研究表明，埋藤过冬休眠改变了葡萄藤的生物学特征，会反映在葡萄醪上，进而增加了酒体的复杂性、多样性、变化性，最终体现在葡萄酒的品质上。这也从一个角度解释了为什么中国葡萄酒总是在国际葡萄酒大赛上获奖。&lt;/p&gt;&lt;p&gt;　　酒体饱满、香气馥郁，糖酸适度、甘润平衡，宁夏的葡萄酒，已经有了辨识度极高的风格印记。这印记中还有宁夏的历史人文所赋予的丰富内涵。宁夏自古系中原农耕文化与北方游牧文化交汇叠合的典型区域，作为古代丝绸之路东段北道上的必经之地，这里留存有大量文化交流的遗迹遗物。宁夏北部自秦汉屯田开渠发展灌溉农业，中部荒漠草原带适合放牧，南部连接丝路北道通商物流，历史上长期农牧拉锯、工商交错，是多民族多文化往来融合的枢纽。与葡萄藤、葡萄酒相关的绘画、雕塑、音乐、诗文等多种文化内容在这里汇集、沟通、碰撞、融合，形成了崇尚自然、精耕细作、顺天应时的天地观以及粗犷、豪放、包容、浓烈、深沉的葡萄酒人文习俗。这些习俗酿造出风味独特的葡萄美酒，也酿造出独属于中国的风格气派。&lt;/p&gt;&lt;p&gt;　　（作者为宁夏贺兰山东麓葡萄与葡萄酒联合会创会主席）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;郝林海&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30195999&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195999.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30195999.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 宁夏：好风土酿出葡萄美酒 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30195999.html#[08版：文化遗产] 宁夏：好风土酿出葡萄美酒</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：文化遗产] 本版责编：阮可欣</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196000.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本版责编：阮可欣 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月12日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本版邮箱  ysbjs@peopledaily.cn&lt;/p&gt;&lt;p&gt;　　版式设计：汪哲平 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-12 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30196000&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196000.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/12/content_30196000.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本版责编：阮可欣 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/12/content_30196000.html#[08版：文化遗产] 本版责编：阮可欣</guid>
+      <pubDate>Sat, 12 Dec 2026 19:53:56 +0800</pubDate>
+    </item>
+  </channel>
+</rss>
