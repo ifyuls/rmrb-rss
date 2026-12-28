@@ -1,0 +1,898 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>人民日报 - 每日全文订阅</title>
+    <link>https://paper.people.com.cn/</link>
+    <description>基于 Python 自动化高并发抓取的人民日报全版面全正文 RSS</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 27 Dec 2026 01:43:08 +0000</lastBuildDate>
+    <item>
+      <title>[01版：要闻] 四川加力夯实农业农村现代化基础</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200043.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 四川加力夯实农业农村现代化基础 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  王明峰  宋豪新&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　整机宽仅1.2米，搭个梯子，就能下田。“眼下，我们利用耕田机翻耕冬闲田，提前做好春耕准备。”四川达州市达川区桥湾镇永睦村党总支书记李映喜说，“现在，‘巴掌地’也能种出‘吨粮田’。”&lt;/p&gt;&lt;p&gt;　　曾经，这里长期“无机可用、有机难用”。“四川七成多耕地位于丘陵山区，农机化水平低于平原地区。”四川省农业农村厅农机化处处长周杉介绍，四川全力实施“天府良机”三年行动，安排2.25亿元开展38项装备技术创新攻关，从无到有打造达州丘陵山区现代农机装备产业园及中试熟化基地。&lt;/p&gt;&lt;p&gt;　　2023年7月，习近平总书记在四川考察时指出：“要在产业发展、乡村建设、乡村治理等方面，聚焦群众反映强烈、能抓得住、抓几年就能见到成效的几件事，集中资源，加快突破，形成标志性成果。”&lt;/p&gt;&lt;p&gt;　　牢记习近平总书记殷殷嘱托，四川深入学习运用“千万工程”经验，在推进乡村全面振兴上持续发力、补齐短板，办成一批顺民意、惠民生的好事实事，加力夯实农业农村现代化基础。&lt;/p&gt;&lt;p&gt;　　补齐农产品加工短板，农业基础更加稳固——&lt;/p&gt;&lt;p&gt;　　切片、制浆、精炼、成型……在眉山市青神县斑布健康竹产业园，依托生物质精炼技术，原竹实现“全竹利用”。&lt;/p&gt;&lt;p&gt;　　“一根竹，卖全球。随着产业链向高端延伸，我们的本色竹浆纸、可降解餐盒等产品，销往50多个国家和地区。”青神县林业和园林局党组书记、局长葛亚飞介绍，全县竹产业综合产值超100亿元，带动2万人稳定就业。&lt;/p&gt;&lt;p&gt;　　四川是农业大省，但因加工环节薄弱，产品附加值不高，全省农产品加工业产值与农业总产值比低于全国平均水平。&lt;/p&gt;&lt;p&gt;　　“四川农业由‘大’变‘强’，必须补齐精深加工短板，促进农业增效、农民增收。”四川省农业农村厅厅长罗振华介绍，近年来，四川大力发展现代农业，提高农业综合生产能力和质量效益，将农产品精深加工纳入17条重点产业链。&lt;/p&gt;&lt;p&gt;　　建设宜居宜业和美乡村，农村地区更加繁荣——&lt;/p&gt;&lt;p&gt;　　成都市郫都区唐昌镇战旗村，灰瓦白墙的民居清新雅致。研学孩童穿行坊巷、体验非遗，感受乡土之美。&lt;/p&gt;&lt;p&gt;　　一手抓特色产业发展，一手抓村容村貌整治，战旗村成长为远近闻名的乡村振兴样板村。&lt;/p&gt;&lt;p&gt;　　看产业。酿酒坊、醪糟坊、酱油坊、豆瓣坊……冬日，漫步乡村十八坊，空气里弥漫着浓郁的香味。以传统工坊为基础，汇聚全省非遗技艺，战旗村打造的这一沉浸式乡村消费新场景，已成为城郊热门旅游目的地。&lt;/p&gt;&lt;p&gt;　　“聚焦现代农业、农副产品加工、休闲旅游和研学培训等领域，推动农商文旅融合，促进乡村发展，带动村民就业。”村党委书记易奉阳介绍，截至2025年，村集体资产达1.2亿元。&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　看村容。产业强，人气旺，村容村貌如何维护？战旗村依托新时代文明实践站，打造文明实践积分超市，“村民参与公共环境整治、自家庭院美化，都能攒积分，积极性被充分激发出来。”易奉阳说。&lt;/p&gt;&lt;p&gt;　　透过战旗村，瞥见四川和美乡村新图景。深入实施农村现代生活条件补短板工程，四川着眼城乡融合发展扎实推进乡村建设，力争用5年时间把70%以上的行政村建成宜居宜业和美乡村。&lt;/p&gt;&lt;p&gt;　　不断拓展增收渠道，农民生活更加红火——&lt;/p&gt;&lt;p&gt;　　绵阳市安州区花荄镇九合村，果香四溢。趁着厂里休息，村民何怀德和妻子李兴碧正麻利地采摘自家果园的果冻橙。“现在能挣两份钱，日子越过越有盼头！”何怀德笑意盈盈。&lt;/p&gt;&lt;p&gt;　　2018年，村里发展柑橘产业，何怀德不仅进了柑橘加工厂务工，自家还种植了25亩果树。&lt;/p&gt;&lt;p&gt;　　“月月有工资，自家果园还能带来不少收入。”算起“增收账”，何怀德喜上眉梢，“钱袋子实打实鼓了！”&lt;/p&gt;&lt;p&gt;　　如今，九合村农民人均可支配收入达3.3万元。像何怀德一样的普通农户，正奔向更加红火的生活。&lt;/p&gt;&lt;p&gt;　　四川把增加农民收入作为“三农”工作的中心任务，挖掘农业全产业链增收潜力，建立健全联农带农机制。据统计，2025年全省农村居民人均可支配收入22494元，比上年增长5.6%；农村居民人均消费支出19818元，增长5.0%。&lt;/p&gt;&lt;p&gt;　　奋进“十五五”，四川正以更大力度、更实举措持续筑牢农业农村发展基础，扎实推进乡村全面振兴，为谱写中国式现代化四川新篇章提供坚实支撑。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  王明峰  宋豪新&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200043&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200043.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200043.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 四川加力夯实农业农村现代化基础 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200043.html#[01版：要闻] 四川加力夯实农业农村现代化基础</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 甘肃筑牢国家西部生态安全屏障</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200044.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 甘肃筑牢国家西部生态安全屏障 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  徐红梅  王锦涛  曾亦辰&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　巍巍祁连，雪豹正在“回归”。&lt;/p&gt;&lt;p&gt;　　“这样的画面过去罕见，如今越来越多。”12月上旬，甘肃祁连山国家级自然保护区管护中心寺大隆自然保护站工作人员何长明，在回收野外监测红外相机时收获一段“惊喜”：雪后碎石坡上，一只成年雪豹在坡顶缓步踱行，其身前两只幼豹追逐扑闹，灵动天真。&lt;/p&gt;&lt;p&gt;　　从难觅踪迹到频频入镜，雪豹归来，映照生态之变、发展之变。&lt;/p&gt;&lt;p&gt;　　2024年9月，习近平总书记在甘肃考察时强调：“统筹推进山水林田湖草沙一体化保护和系统治理，筑牢国家西部生态安全屏障。”&lt;/p&gt;&lt;p&gt;　　深入贯彻落实习近平总书记重要指示精神，甘肃扎实推动黄河流域生态保护和高质量发展，促进祁连山生态环境保护从“由乱到治”向“由治及美”跃升，坚定不移走生态优先、绿色发展之路。&lt;/p&gt;&lt;p&gt;　　筑牢屏障，织密系统管护网络。&lt;/p&gt;&lt;p&gt;　　祁连山北麓，九个泉生态治理区，护林员对准云杉病害部位拍照上传，“智慧祁连山平台”汇总分析，管护中心及时掌握林区动态。&lt;/p&gt;&lt;p&gt;　　遥感卫星天上看、无人机群空中拍、管护人员地上查、智慧平台网上管，立体化管护助力祁连山生态环境持续向好。对比2017年，2025年祁连山国家级自然保护区植被显著改善区域占总面积41.05%，植被指数、植被覆盖度增幅分别达11.67%、10.24%。&lt;/p&gt;&lt;p&gt;　　山林有立体管护，河湖有协同守护。“兰州现有各级河长1388名，巡河护河员和河湖管护志愿者1548名。”兰州市水务局局长王斌说，依托“智慧黄河平台”，26座水质自动监测站、397套视频监控，全天候盯守150多公里的黄河兰州段。&lt;/p&gt;&lt;p&gt;　　从设立祁连山林区法院、林区检察院，到出台《甘肃省筑牢国家西部生态安全屏障行动方案》；从河西走廊边缘筑起1482公里“绿色长城”，到黄河甘肃段干流出境断面水质连续10年稳定保持Ⅱ类，甘肃全面守护陇原青绿底色。&lt;/p&gt;&lt;p&gt;　　统筹兼顾，走好协同共生之路。&lt;/p&gt;&lt;p&gt;　　全长约105.5公里的合赛高速公路，整体施工进度已逾90%，是西部陆海新通道中连接甘青川三省的骨干路段。尕海则岔国家级自然保护区，是这条公路的必经之处。&lt;/p&gt;&lt;p&gt;　　“为保全山体草甸，为牧民转场、野生动物迁徙留出通道，全线桥隧比达35%，是同地形高速公路平均水平的2倍多。”中交公路规划设计院有限公司副总工程师柳俊杰说。&lt;/p&gt;&lt;p&gt;　　以生态“含绿量”，提升发展“含金量”。地处张掖市的山丹马场，全域52.56%的面积划入祁连山国家公园。“2019年以来，累计投入2.75亿元实施生态保护修复工程，不少珍稀动物重现踪迹。”中农发山丹马场有限责任公司总经理钱述华介绍，今年前三季度马场游客量达12.5万。&lt;/p&gt;&lt;p&gt;　　统筹发展与保护，“十四五”时期，甘肃划定生态保护红线面积1254.51万公顷，占国土面积的29.46%；深入开展“三线一单”符合性查询分析，提前指导企业优化选址、规避问题，实现从“被动应对”到“主动管控”。&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　因地制宜，激活生态富民动能。&lt;/p&gt;&lt;p&gt;　　横亘在巴丹吉林沙漠和腾格里沙漠之间的青土湖，曾干涸半个多世纪，如今碧波荡漾。&lt;/p&gt;&lt;p&gt;　　“生态好才有产业旺，梭梭缚住黄沙，肉苁蓉寄生梭梭，治沙、致富两不误。”在民勤县青土湖肉苁蓉种植基地，负责人何德荣说，“今年基地产量200吨，产值超300万元。”&lt;/p&gt;&lt;p&gt;　　沙海“添绿”又“生金”。武威市建成民勤苏武沙漠大景区等一批旅游景点，实现沙漠旅游综合收入17亿元；张掖市发展优质梨、杏、葡萄、红枣等特色经济林44万亩，2025年实现年产值9.5亿元……甘肃已发展沙产业企业、基地100多家，涉沙农民合作社2100多家。&lt;/p&gt;&lt;p&gt;　　向“风光”要收益。在敦煌光电博览园，100兆瓦熔盐塔式光热电站年发电量约2.2亿千瓦时，可减少二氧化碳排放约12万吨。不远处的连片光伏方阵通过板上发电、板下种植、治沙改土，让瀚海戈壁变身成为新能源“蓝海”。&lt;/p&gt;&lt;p&gt;　　酒泉市建成全国最大的陆上风电装备制造产业基地，张掖市成为西北地区首个林业和草原碳汇项目均开发成功的市州，金昌市做强新能源及新能源电池等千亿元级产业集群……以产业生态化和生态产业化为主体的生态经济体系，正为甘肃绿色转型、高质量发展注入不竭动力。&lt;/p&gt;&lt;p&gt;　　牢记嘱托，甘肃持续书写统筹推进山水林田湖草沙一体化保护和系统治理的新篇章，不断夯实国家西部生态安全屏障，在绿色转型之路上稳步前行、久久为功，为美丽中国建设贡献力量。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  徐红梅  王锦涛  曾亦辰&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200044&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200044.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200044.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 甘肃筑牢国家西部生态安全屏障 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200044.html#[01版：要闻] 甘肃筑牢国家西部生态安全屏障</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200045.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  王  珂  齐志明  王云杉&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　习近平总书记强调：“构建新发展格局，必须坚持以国内大循环为主体，让内需成为我国经济发展的主动力。”&lt;/p&gt;&lt;p&gt;　　日前召开的中央经济工作会议指出，“把实施扩大内需战略和就业优先战略摆在突出位置”。&lt;/p&gt;&lt;p&gt;　　大国经济的优势是内需为主导、内部可循环。回望“十五五”开局之年，内需对我国经济增长的主动力作用持续巩固，但供强需弱制约经济循环顺畅运行的问题仍比较突出。&lt;/p&gt;&lt;p&gt;　　展望2027年，要继续立足扩大内需这个战略基点，统筹扩大内需和深化供给侧结构性改革，打通生产、分配、流通、消费各环节的卡点堵点，推动内需潜力持续释放，为高质量发展注入源源不断的强劲动能。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　超大规模市场蕴含巨大内需潜力&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　新雪季启幕，雪场人气更旺。&lt;/p&gt;&lt;p&gt;　　在新疆阿勒泰将军山国际滑雪度假区，沿雪道规划的酒店、雪具租赁店等串珠成链，雪友踩着雪板就能从雪道直达住宿区和装备点，住宿、租板、滑雪，顺畅体验让“来回折腾”变成“一气呵成”。&lt;/p&gt;&lt;p&gt;　　一川月白酒店紧邻雪道，雪友滑到酒店门口，卸下雪板即可办理入住，休整无需扛着装备辗转。“9点半起床，10点已经站在雪道上；下午滑累了，几分钟就能回房间休息。”山东雪友江旭东说。&lt;/p&gt;&lt;p&gt;　　雪道旁的小含家雪具租赁店，同样主打“零距离服务”，选装备、换装备、调固定器都能在雪道边完成。“节省了很多时间，滑雪的节奏也更顺畅”，福建雪友肖墨的评价，道出了体验升级后的便利。&lt;/p&gt;&lt;p&gt;　　新供给带动冰雪消费升温，是我国市场扩容升级的一个缩影。今年前11月，服务零售持续较快增长，市场销售规模继续扩大。文商旅体展深度融合，旅游咨询租赁服务类、文体休闲服务类、交通出行服务类零售额增速明显快于整体服务零售额增速。&lt;/p&gt;&lt;p&gt;　　中央经济工作会议围绕六个重大问题作出系统部署，排在首位的是“培育和激发内需潜力”。&lt;/p&gt;&lt;p&gt;　　当前，我国内需市场规模不断扩张、结构调整加快，居民消费正向发展型、改善型升级，投资正向投资于物和投资于人相结合转变，在这个过程中供给体系和需求结构存在一些错配。但又要看到，我国内需潜力仍然巨大，培育和激发内需潜力大有可为。&lt;/p&gt;&lt;p&gt;　　消费升级催生新增长点——&lt;/p&gt;&lt;p&gt;　　人工智能手机装进口袋、智能网联汽车跑在路上、智能家居走进千家万户……当前，越来越多的“智能好物”从实验室走上货架、从概念产品变成生活标配，持续为消费市场注入新活力。商务部商务大数据显示，今年前10月，重点平台智能眼镜销售额增长1倍，外骨骼助力器销售额增长44.4%，具身智能机器人销售额增长25.2%。&lt;/p&gt;&lt;p&gt;　　商务部国际贸易经济合作研究院副研究员姜照说，我国仍然是发展中国家，14亿多人口的内需市场极具成长性。我国拥有全球最大规模中等收入群体，居民消费从满足基本刚需向发展型、享受型拓展，数字技术、人工智能持续催生新业态新模式，沉浸式、体验式消费场景不断涌现，电子商务、直播经济、在线文娱蓬勃发展，巨大消费潜力将在较长时期内持续释放。&lt;/p&gt;&lt;p&gt;　　新的投资增长空间不断打开——&lt;/p&gt;&lt;p&gt;　　生物医药企业诺诚健华，研发投入占比持续超过40%；智慧农业服务商托普云农，投资聚焦大模型研发……随着企业逐新向高，无形资产投资规模快速扩大。新兴产业加快成长，传统产业转型升级深入推进，新质生产力等重点领域投资较快增长，投资结构不断优化。今年前11月，全国知识产权产品投资同比增长9.4%，占全部投资的比重为16.9%，拉动全部投资增长1.3个百分点。&lt;/p&gt;&lt;p&gt;　　姜照说，我国经济处在转型发展的关键时期，增长模式、发展动能、产业结构等正面临深刻调整。面向未来，从科技创新、产业升级，到城市更新、乡村全面振兴，再到民生保障、绿色低碳，无论是投资于物还是投资于人，都在不断打开新的投资增长空间。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;关键要破除卡点堵点&lt;/strong&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　“家人们请看，这是淮河边的‘淮河翠’！”近日，在河南信阳市平桥区甘岸街道王庄村，农户鲁兵榜把直播间架到了田埂上。他种了50多亩青皮萝卜，一半多通过直播卖到了外省，“好萝卜卖出了好价钱”。&lt;/p&gt;&lt;p&gt;　　好萝卜，曾卖不上好价——技术跟不上、销路打不开，优质难优价。破题从两头下手：合作社统一种植标准，街道注册“淮河翠”商标，直播直连消费端。卡点一通，“菜篮子”变成“钱袋子”，街道22个种植合作社年经济效益突破1000万元。&lt;/p&gt;&lt;p&gt;　　田埂上的变化，映照着中国经济的一个深刻命题：破除卡点堵点，畅通经济循环，内需潜力才能充分激发出来。&lt;/p&gt;&lt;p&gt;　　中央经济工作会议提出，“我国内需潜力巨大，关键要破除卡点堵点，把潜力变为势能。”&lt;/p&gt;&lt;p&gt;　　堵点在哪里？&lt;/p&gt;&lt;p&gt;　　看消费，2025年服务性消费占居民人均消费支出46.1%，提升空间不小；收入预期偏弱，消费意愿难提振；供给跟不上需求升级、流通不够顺畅，让潜在需求“看得见、摸不着”。&lt;/p&gt;&lt;p&gt;　　看投资，一些领域准入有隐性门槛，适配中小民企的优质项目偏少，拖欠账款仍在一环一环传导压力。&lt;/p&gt;&lt;p&gt;　　“卡点堵点，说到底是供需不适配、循环难畅通。”国家发展改革委宏观经济研究院研究员刘志成认为，在部分领域和部分行业，供给体系和需求结构存在错配，经济循环出现梗阻，有的好货找不到市场，有的需求得不到满足。破题之道，在于让供给和需求在更高水平上实现动态平衡。&lt;/p&gt;&lt;p&gt;　　破除供需错配的堵点，要靠优质供给创造需求。&lt;/p&gt;&lt;p&gt;　　冬日暖阳，江西共青城市服装小镇，羽绒服装嘉年华正在举行。品牌秀、音乐秀、非遗巡游轮番上演，消费券串起“买衣服—品美食—住下来”的链条。“一家人买了十几件，花了3000多元。”南昌游客龚女士拎着大包小包。奥博特工厂店负责人郑分分介绍，嘉年华启动首周周末，门店单日销售额突破20万元。这座汇聚600余家纺织服装企业的“羽绒服装名城”，曾苦于“产品强、场景弱”，如今把制造优势转化为体验消费优势。&lt;/p&gt;&lt;p&gt;　　消费热，又反向牵引产业升级。人工智能辅助设计让新款设计周期从一周缩至两天，57家规上纺织服装企业中45家参与数字化改造，更好满足个性化、多样化、品质化需求。消费拉动产业、产业支撑消费，正向循环转了起来。&lt;/p&gt;&lt;p&gt;　　破除流通不畅的堵点，要让人流货流畅起来。&lt;/p&gt;&lt;p&gt;　　“以前客人上山要绕近两小时，到了也多是吃顿饭就走。”重庆石柱土家族自治县黄水镇民宿经营者谭静感慨。随着黄水站开通投用，动车直达叠加接驳配套完善，大黄水片区旅居接待床位增至1.6万张，客人住得更久，周边餐饮、市集也跟着旺起来。&lt;/p&gt;&lt;p&gt;　　路畅还要货通。石柱县推进“邮运通”和客货邮融合，建成县级共配中心2个、乡镇共配中心5个、村级综合便民服务站134个，年支撑农产品交易额953万元。从“进得慢、留不住”到“来得顺、住得下”，山区资源正加快转化为发展增量。&lt;/p&gt;&lt;p&gt;　　破除卡点堵点，既要靠经营主体闯，也得靠体制机制给力。&lt;/p&gt;&lt;p&gt;　　“卡点堵点在哪里，改革就跟进到哪里。既要发挥支持政策的短期带动作用，更要重视长期制度构建和体制机制完善。”刘志成认为，消费是收入的函数，要找准病灶、对症下药。既稳定就业与收入预期，让老百姓能消费、敢消费，又以高质量供给匹配、引领并创造新需求。&lt;/p&gt;&lt;p&gt;　　“消费扩容提质和投资止跌回稳，指向内需扩张中的两个不同约束。”清华大学中国发展规划研究院常务副院长董煜认为，促消费，关键是增加收入、扩大优质供给；扩投资，不是回到铺摊子上项目的老路，而要找准投资于物和投资于人的结合点，实现“消费牵引投资，投资创造岗位、改善供给”。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;要整体优化扩大内需政策&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　四川省内江市市中区牌楼片区环城路，工人们手持工具，抓紧镶贴立面砖，一个集休闲广场、绿地于一体的口袋公园初具雏形。&lt;/p&gt;&lt;p&gt;　　两个街区外，与口袋公园一同开发的市中区半坡井片区老旧小区改造一期的施工现场，老旧楼栋的外立面瓷砖拆除和喷漆作业也在加紧进行。&lt;/p&gt;&lt;p&gt;　　近年来，内江打破单个小区边界限制，创新“连片打包、捆绑开发”模式，将拆墙并院、老旧街区活化、闲置厂区焕新一体纳入全域更新框架。&lt;/p&gt;&lt;p&gt;　　“过去城市更新大多以单个老旧小区为单元实施，空间碎片化、项目体量小，投资回报低、碎片化改造成本高。”内江市市中区副区长张明利说，“连片打包、捆绑开发”模式把没有经营性收益的老旧小区民生改造项目和片区内闲置地块盘活、沿街业态提升、配套商业开发等具备收益空间的项目捆绑打包，构建了资金自平衡链条，既盘活了老城存量资源，又拓展了投资空间。&lt;/p&gt;&lt;p&gt;　　目前，内江市市中区已有54个城市更新项目落地见效，完成投资超23亿元。&lt;/p&gt;&lt;p&gt;　　中央经济工作会议明确，要整体优化扩大内需政策，推动消费扩容提质，促进投资止跌回稳。&lt;/p&gt;&lt;p&gt;　　持续优化支持政策，推动消费扩容提质——&lt;/p&gt;&lt;p&gt;　　当前，居民消费需求加快向服务化、品质化、体验化方向拓展，服务消费有望成为消费增长的重要支撑。今年前11月，社会消费商品和服务零售总额同比增长2.5%，其中服务零售额增长4.9%，增速高于同期商品零售额4.1个百分点。&lt;/p&gt;&lt;p&gt;　　粤开证券首席经济学家罗志恒认为，相比商品消费，服务消费潜力的释放更加依赖优质供给增加、市场准入放宽和消费场景创新。未来在优化商品消费支持政策的同时，应更加注重通过改善消费供给、创新消费业态和优化消费环境激发潜在需求。&lt;/p&gt;&lt;p&gt;　　中央财办有关负责同志表示，要以更大力度发展服务消费，在银发经济、体验消费、文旅康养、家政服务等方面，培育壮大更多消费增长点。&lt;/p&gt;&lt;p&gt;　　充分调动各方力量，促进投资止跌回稳——&lt;/p&gt;&lt;p&gt;　　湖北鄂州，花湖国际机场空港型国家物流枢纽多式联运集散中心施工提速，建成后将有效补齐花湖机场航空货运基础设施短板；山东济宁，当地电力部门建成国内首个百万千瓦级分布式光伏广域协同优化运行示范工程，让新能源“发得好、接得住、用得稳”；四川绵阳，引通济安工程启动试运行，为沿线生态保护和城乡供水提供坚实支撑……国家发展改革委宏观经济研究院院长黄汉权表示，系统推进“六张网”建设，能够形成大规模实物工作量，为经济运行和发展提供稳定的需求支撑。&lt;/p&gt;&lt;p&gt;　　一批“六张网”相关项目加快建设，相关领域投资保持良好增势。今年前11月，互联网和相关服务业投资同比增长49.7%，增速比前10月加快1.3个百分点；航空运输业投资增长11.2%；水上运输业投资增长9.3%；电力供应业投资增长9.0%。&lt;/p&gt;&lt;p&gt;　　“要完善项目储备和生成机制，推进‘十五五’规划109项重大工程实施，完善‘六张网’项目库并分类优化投融资机制，加快推进重大项目落地。”中央财办有关负责同志表示。&lt;/p&gt;&lt;p&gt;　　（本报记者王永战参与采写）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  王  珂  齐志明  王云杉&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200045&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200045.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200045.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200045.html#[01版：要闻] 破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 为健康中国建设贡献中医力量</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200046.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 为健康中国建设贡献中医力量 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  武少民  白剑峰&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　中医药学是中华民族的伟大创造，是中国古代科学的瑰宝，也是打开中华文明宝库的钥匙。&lt;/p&gt;&lt;p&gt;　　今年10月，习近平总书记在全国卫生与健康大会上指出：“健全中医药传承创新发展机制，强化中西医协同融合。”殷殷嘱托，饱含厚望。&lt;/p&gt;&lt;p&gt;　　党的十八大以来，以习近平同志为核心的党中央高度重视中医药发展，把中医药工作摆在更加突出的位置。2019年10月，《中共中央国务院关于促进中医药传承创新发展的意见》印发，对中医药传承创新发展作出系统部署。&lt;/p&gt;&lt;p&gt;　　目前，我国建成世界上规模最大的传统医药体系，融预防、治疗、康复于一体的中医药服务体系不断完善，中医药的独特优势进一步彰显。截至2025年底，全国中医类医疗卫生机构达到11.2万余个，中医类总诊疗人次达到18.5亿；全国中医药卫生人员达到123.6万人，优质高效的中医药服务体系持续完善，更加贴近群众。古老的中医药焕发勃勃生机，绽放璀璨光芒。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　健全中医药传承创新发展机制&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　在健康中国建设的全局中，中医药的分量举足轻重。新时代卫生与健康工作方针明确“中西医并重”，“十五五”规划纲要提出“推进中医药传承创新”。&lt;/p&gt;&lt;p&gt;　　以法治固根本，千年瑰宝的保护传承有了更坚实的依托——&lt;/p&gt;&lt;p&gt;　　2017年7月1日，我国第一部关于中医药的综合性、全局性、基础性法律——《中华人民共和国中医药法》正式施行。从中医诊所备案管理，到中医医术确有专长人员医师资格考核；从中医药传统知识保护，到中医药人才培养，一系列制度安排回应发展所需。目前，30个省份出台中医药条例，70余部地方中医药法规有效实施。&lt;/p&gt;&lt;p&gt;　　以政策强支撑，中医药振兴发展的蓝图转化为系统推进的行动——&lt;/p&gt;&lt;p&gt;　　国务院办公厅相继印发《关于加快中医药特色发展的若干政策措施》《“十四五”中医药发展规划》《中医药振兴发展重大工程实施方案》等重要文件。今年7月，经国务院批复同意，国家中医药局、国家发展改革委联合印发《中医药振兴发展“十五五”规划》。&lt;/p&gt;&lt;p&gt;　　一纸经方传千年，一脉药香越古今。&lt;/p&gt;&lt;p&gt;　　2021年5月，习近平总书记来到河南省南阳市医圣祠，了解张仲景生平和对中医药发展的贡献。&lt;/p&gt;&lt;p&gt;　　如今，医圣祠已融入医圣文化园，吸引着中医药爱好者参访。医圣祠旁的仲景书院，是南阳传承仲景学术思想的人才培养高地。更加现代、多元的方式，书写着新时代的“杏林春暖”。&lt;/p&gt;&lt;p&gt;　　中医药的深厚积淀，既珍藏于历代典籍中，也凝结在代代相传的诊疗经验与技术方法里。守护这份宝贵遗产，不仅要保存文献、留住技艺，更要读懂其中的医学智慧，让传承有根基、创新有源泉。&lt;/p&gt;&lt;p&gt;　　《中华医藏》整理编纂持续推进，已成书344册；《天回医简》等重要文献整理出版；28个单位建设中医药古籍数据库，“国家中医药古籍数字图书馆”体验版上线开放，让古老智慧在数字时代焕发新生。311个全国老药工传承工作室，为中药知识和技艺的传承搭建平台。&lt;/p&gt;&lt;p&gt;　　既坚守中医药的“根”和“魂”，又运用现代科技推进中医药创造性转化、创新性应用。当传统医药搭上数字快车，古老的岐黄之术迎来哪些“蝶变”？&lt;/p&gt;&lt;p&gt;　　——广东省中医院不仅把名老中医经验、中医药特色疗法和中医适宜技术传承好，还通过人工智能深度学习名老中医真实病历、专著、文献等海量数据，构建起覆盖多学科的名老中医辅助诊疗大模型矩阵，让名老中医的经验“活起来”。&lt;/p&gt;&lt;p&gt;　　——中国中医科学院广安门医院研发“广医·岐智”中医大模型，基于数百万份病例训练，辅助医生规范书写中医医案，准确率超90%，节省约70%文书书写时间。&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　据不完全统计，我国目前开发的中医大模型已经超过100个，涵盖针灸、本草、临床诊疗、培训教育、科学研究、标准制定等多个细分领域。&lt;/p&gt;&lt;p&gt;　　建设粤港澳大湾区“中医药高地”，是推动中医药“出海”的重大制度创新。澳门澳邦药厂有限公司于2017年入驻粤澳合作中医药科技产业园，“马交牌千里追风油”成为“澳门注册+横琴生产”模式首个成功落地项目。截至今年8月，已有9家企业共81款产品成功获得“澳门监造”“澳门监制”“澳门设计”相关标志。&lt;/p&gt;&lt;p&gt;　　实施“新时代神农尝百草”行动，加强全球药用植物资源的发掘利用，加快推进中医药“走出去”步伐，服务全球，造福人类。&lt;/p&gt;&lt;p&gt;　　传承不泥古，创新不离宗。传承精华，中医药发展源远流长；守正创新，中医药发展清流激荡。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　强化中西医协同融合&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　中医和西医，各有所长、各具特色。拆除中西医之间的藩篱，促进传统医学和现代医学更好协同融合，是满足人民群众多元健康需求、应对复杂健康挑战的应有之义。&lt;/p&gt;&lt;p&gt;　　在北京协和医院，中西医协同联合门诊、多学科协作会诊、中西医联合查房正是破壁之道。近日，中医科医生与风湿免疫科医生出现在同一个诊室。经过一番问诊，两名医生共同为一名患者制定中药、针灸、西药联合的治疗方案。目前，该院开设风湿免疫病、睡眠障碍、糖尿病“三师共管”、老年病、健康体重管理等13个中西医协同联合门诊，全年服务患者1万余人次，显著提升了患者就医体验。&lt;/p&gt;&lt;p&gt;　　四川大学华西医院主动拥抱中医药，针对急性胰腺炎这个困扰全球医学界的危重症，推出中西医协同治疗方案，使重症急性胰腺炎的病死率大幅下降。2022年，华西医院中医科牵头整合消化内科、胰腺外科、重症监护室等科室，成立实体化、独立建制的胰腺炎中心，从组织构架层面为学科的融合发展奠定坚实基础。&lt;/p&gt;&lt;p&gt;　　中西医优势互补、协同融合，为维护人民健康增添有力保障。截至2025年底，全国96.26%的二级以上公立综合医院设置中医类临床科室；重大疑难疾病中西医临床协作持续开展；62家中西医协同旗舰医院和559个中西医协同旗舰科室遴选出炉，共同打造中西医协同示范标杆。&lt;/p&gt;&lt;p&gt;　　事业兴衰，关键在人。“西学中”即西医学习中医，是我国独具特色的医学人才培养模式，培养出一批学贯中西的名医大家，产出了中西医结合治疗急腹症、急性早幼粒白血病等一大批重要临床成果。今年，我国重点培养3200名“西学中”骨干人才，力争突破更多临床难题。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　让群众在家门口看中医&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　2015年2月15日，习近平总书记在调研陕西西安市雁塔区电子城街道二〇五所社区一家中医馆时指出：“很多患者喜欢看中医，因为副作用小，疗效好，中草药价格相对便宜。像我自己也喜欢看中医。”&lt;/p&gt;&lt;p&gt;　　如今，这里已有20余项中医药适宜技术服务，大医院专家轮流坐诊，居民在家门口就能得到更周全的照护。86岁的李奶奶是这里的常客。她来馆里做推拿，跟着医生学经络、认穴位，再把养生知识分享给邻居。中医药服务，已融入她的日常生活。&lt;/p&gt;&lt;p&gt;　　小小中医馆，连着大民生。2015年，全国基层医疗卫生机构中医馆只有3000余个。如今，这一数字增加到4.2万个，在社区卫生服务中心、乡镇卫生院基本实现全覆盖。&lt;/p&gt;&lt;p&gt;　　一张融预防、治疗和康复于一体的中医药服务网络覆盖城乡，夯实了健康中国的根基。群众看中医，不必都往大医院跑；适宜的中医药服务，在家门口触手可及。&lt;/p&gt;&lt;p&gt;　　上午9点，四川遂宁市蓬溪县普安村，55岁的村医张太国拎起医疗箱，跨上电动车，拐进村道尽头的小巷。几名村民迎上前去，排队等着拔罐、量血压。张家三代行医，都是中医。张太国干了37年，村里每个老患者的病史和用药，他都记得清清楚楚。&lt;/p&gt;&lt;p&gt;　　在遂宁市，像张太国这样的基层中医药服务者正是覆盖市县乡村四级中医药服务网的一个个“神经末梢”。从村卫生室的针灸拔罐，到乡镇中医馆的康复理疗，再到市治未病中心的体质辨识与健康干预，这张网越织越密，把“简、便、验、廉”的中医药服务送到了群众家门口。&lt;/p&gt;&lt;p&gt;　　步履不停，前景可期。《中医药振兴发展“十五五”规划》提出，到2030年，覆盖全民和全生命周期的中医药服务体系更加健全，中医药防治重大疾病取得新突破，基层服务提质升级，基础研究能力大幅提升，中药产业创新创造力大幅增强，中医药文化与国际影响力进一步提升，中医药振兴发展迈上新台阶，实现人人享有中医药服务。&lt;/p&gt;&lt;p&gt;　　…………&lt;/p&gt;&lt;p&gt;　　树高千尺，根植沃土。中医药是5000多年中华文明的结晶。传承创新发展中医药，关乎中华文明的薪火相传，关乎亿万人民的健康福祉。把老祖宗留给我们的中医药宝库保护好、传承好、发展好，是历史的选择，更是时代的要求。&lt;/p&gt;&lt;p&gt;　　奋楫扬帆风正劲，乘势而上谱新篇。古今传承、历久弥新的中医药，必将为健康中国建设取得决定性进展贡献更大力量。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  武少民  白剑峰&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200046&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200046.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200046.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 为健康中国建设贡献中医力量 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200046.html#[01版：要闻] 为健康中国建设贡献中医力量</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 化解“登记难”  安居又安心（贯彻五中全会精神一线见闻）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200047.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 山西浑源县累计解决1.6万余宗历史遗留不动产登记问题 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 化解“登记难”  安居又安心（贯彻五中全会精神一线见闻） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  刘鑫焱  郑洋洋&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　前不久，山西省大同市浑源县永安镇桑园小区居民刘萍拿到了不动产权证书。这本证，她等了十几年。&lt;/p&gt;&lt;p&gt;　　“不动产登记中心大厅跑了好多趟。人家说没有开发商，办不了首次登记，流程走不了。”刘萍说，房子买了十几年，开发商资金链断了，后来公司也注销了，证书一直办不下来。&lt;/p&gt;&lt;p&gt;　　在浑源县12345热线、群众信访中，同类反映不少。&lt;/p&gt;&lt;p&gt;　　党的二十届五中全会《决定》提出，“深入整治新官不理旧账、急功近利、弄虚作假、盲目蛮干、违背群众意愿不切实际决策、搞‘形象工程’和‘政绩工程’、政策规划‘翻烧饼’、违规新增地方政府隐性债务、只讲发展不讲安全等问题”“认真解决急难愁盼问题”。&lt;/p&gt;&lt;p&gt;　　浑源县委和县政府专题研究，县纪委监委牵头，把化解不动产“登记难”列入民生领域监督重点，集中攻坚。通过对接12345热线、开展专项督查走访，县纪委监委梳理出全县涉及相关问题的小区71个、涉2.1万户群众。&lt;/p&gt;&lt;p&gt;　　调查发现，“登记难”原因主要集中在权属资料缺失、开发主体灭失、竣工验收不合格等情况，加上部门衔接不畅，导致群众来回跑。浑源县纪委监委靠前监督、跟踪问效，压实责任。自然资源、住建、税务、法院等单位多次一起开专题协调会，逐个小区列出问题清单，建台账、挂牌督办、销号管理。&lt;/p&gt;&lt;p&gt;　　“我们对照整改，成立多部门专项工作组，定期召开联席会议，把历史登记资料重新翻出来核实、归类。”浑源县不动产登记中心主任尚书健说。&lt;/p&gt;&lt;p&gt;　　桑园小区情况复杂。县里指定所属步云社区代为办理首次登记，业主凭购房合同、缴款票据缴税后即可办理转移登记，目前160户中已有119户拿到证书。&lt;/p&gt;&lt;p&gt;　　土地出让金拖欠的，政府依法起诉追缴，同时为群众提前办证，实行“证缴分离”；竣工验收不合格的，行政审批、住建等部门召开协调会，一事一议。对行动不便的群众，登记中心开辟绿色通道。&lt;/p&gt;&lt;p&gt;　　旧账要清，新账也要管住。浑源县纪委监委督促行业主管部门严把建设、验收、交付、登记关口，持续推行“交房即交证”，从源头防范新增办证遗留问题。&lt;/p&gt;&lt;p&gt;　　截至目前，浑源县具备转移登记条件的历史遗留小区累计办理转移登记1.6万余宗；县纪委监委给予党纪政务处分1人、组织处理4人，推动追缴归集住宅专项维修资金421万元；制发纪检监察建议书3份，推动完善制度24项。&lt;/p&gt;&lt;p&gt;　　深入学习贯彻党的二十届五中全会精神，浑源县纪委常委薄海龙表示，将推进常态化排查和整改“回头看”，对敷衍整改、落实不力的严肃追责问责，推动“登记难”化解由集中攻坚转向常态规范。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  刘鑫焱  郑洋洋&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 山西浑源县累计解决1.6万余宗历史遗留不动产登记问题 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200047&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200047.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200047.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 化解“登记难”  安居又安心（贯彻五中全会精神一线见闻） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200047.html#[01版：要闻] 化解“登记难”  安居又安心（贯彻五中全会精神一线见闻）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 京冀首条跨省域地铁开通试运营</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200048.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; “轨道上的京津冀”标志性工程—— &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 京冀首条跨省域地铁开通试运营 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　12月26日，乘客在燕郊站等待乘车。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　本报记者  王昊男摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/94519471-65e1-4447-a0e4-564d7b634aad.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　本报北京12月26日电  （记者胡健、王昊男）京冀首条跨省域城市轨道交通线路——北京地铁22号线（红庙—平谷）26日开通试运营。开通后，从河北燕郊至北京城市副中心约11分钟，至北京CBD（中央商务区）核心区红庙站约37分钟，河北省三河市与北京城市轨道交通线网实现“无缝衔接”。&lt;/p&gt;&lt;p&gt;　　作为“轨道上的京津冀”标志性工程，北京地铁22号线（红庙—平谷）西起朝阳区红庙，东至平谷新城，线路全长约78公里，设车站20座。线路横贯北京市朝阳区、通州区，河北省三河市以及北京市平谷区。（相关报道见第二版）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; “轨道上的京津冀”标志性工程—— &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200048&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200048.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200048.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 京冀首条跨省域地铁开通试运营 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200048.html#[01版：要闻] 京冀首条跨省域地铁开通试运营</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 以身作则  真抓实干（今日谈）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200049.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 以身作则  真抓实干（今日谈） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							成  森&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　日前，中共中央政治局召开民主生活会，习近平总书记强调：“要带头真抓实干。”&lt;/p&gt;&lt;p&gt;　　真抓才能攻坚克难，实干才能梦想成真。中央八项规定从中央政治局抓起，久久为功，成为新时代管党治党的标志性措施；“五级书记抓扶贫”的制胜经验，转化为“五级书记抓乡村振兴”的生动实践……事实证明，身体力行是最有效的示范，以上率下是最有力的引导。&lt;/p&gt;&lt;p&gt;　　发展新质生产力，激活内需潜力，统筹发展和安全……任务越是艰巨繁重，越需要“领头羊”“排头兵”发挥作用。一级做给一级看、一级带着一级干，全党干事创业的凝聚力、战斗力就会更加充沛。&lt;/p&gt;&lt;p&gt;　　带头要有定力、讲方法。树立和践行正确政绩观，增强战略思维，贯彻执行民主集中制，及时补充新知识、掌握新技能，做到察实情、出实招、求实效，如此才能交出高质量答卷。&lt;/p&gt;&lt;p&gt;　　新征程上，以“关键少数”示范带动“绝大多数”，让真抓实干蔚然成风，我们定能不断取得新的更大成绩。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;成  森&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200049&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200049.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200049.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 以身作则  真抓实干（今日谈） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200049.html#[01版：要闻] 以身作则  真抓实干（今日谈）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 我国日均词元调用量超1200万亿</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200050.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 我国日均词元调用量超1200万亿 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月26日电  （记者王云杉）记者从国家数据局获悉：截至今年11月底，我国日均词元调用量已超过1200万亿。这一数据从2024年初的1000亿增至今年6月的500万亿，近半年时间又增长了一倍多。&lt;/p&gt;&lt;p&gt;　　2027年，国家数据局将进一步开辟词元作为数据要素价值释放的新路径。推进词元高质量数据供给、高价值场景培育，加快构建词元计量计费、质量评测等标准体系。在国家发展改革委指导下，研究出台相关政策，促进词元生产供给，拓展词元服务消费，繁荣词元流通服务市场，守牢安全合规底线。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200050&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200050.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200050.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 我国日均词元调用量超1200万亿 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200050.html#[01版：要闻] 我国日均词元调用量超1200万亿</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 一条地铁连京冀，通勤线也是发展线</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200051.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 一条地铁连京冀，通勤线也是发展线 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  胡  健  王昊男  潘俊强&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　北京市交通委供图&amp;lt;br&amp;gt;&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/a2a99c8d-b287-4385-a010-6d889e632abf.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　这是一条备受关注的地铁：线路，因协同发展，而跨省延伸；车辆，由北京研发，在河北制造；票价，虽横跨两地，却同网同价。&lt;/p&gt;&lt;p&gt;　　12月26日，作为“轨道上的京津冀”标志性工程，京冀首条跨省域城市轨道交通线路——北京地铁22号线（红庙—平谷）正式开通试运营。&lt;/p&gt;&lt;p&gt;　　一条地铁连京冀，映照国家战略，关乎百姓日常。试运营当天，记者从北京红庙站乘车，穿朝阳、过通州、入河北三河、抵北京平谷新城，感受京津冀协同发展的崭新气象。&lt;/p&gt;&lt;p&gt;　&lt;strong&gt;　一条线重塑空间格局&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　推动首都“1小时交通圈”向东延展&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　天还没亮，红庙站外已排起长队。人们有的拎着通勤包，有的举着手机、相机，还有家长带着孩子专程来“尝鲜”。5时30分，首班车准点驶出。&lt;/p&gt;&lt;p&gt;　　“线路全长约78公里，共20座车站。地面及高架段最高时速160公里，地下段可达120公里。”北京市交通委员会轨道交通运营管理处副处长张伟介绍，22号线创造了两个“最”，“北京运营地铁线路中，里程最长、速度最快。”&lt;/p&gt;&lt;p&gt;　　在三河市燕郊站，44岁的乘客张洋正准备去往北京主城区。“以前去三里屯上班，坐定制快巴到国贸要50多分钟，加上倒车和步行，到单位要1个半小时。”如今，燕郊到北京城市副中心只要约11分钟，到北京CBD（中央商务区）核心区的红庙站约37分钟。“不仅快，而且风雨无阻。”张洋说。&lt;/p&gt;&lt;p&gt;　　十几年前的方案里，22号线并非如今这般模样。彼时，它只是一条从北京主城区通往平谷的市域线，是京津冀协同发展，让它从市域通道变跨省通衢。&lt;/p&gt;&lt;p&gt;　　“河北段全长31公里，设有5座车站，八成乘客是通勤人群。”三河市轨道交通服务中心副主任高志伟介绍，三河市规划了28条公交接驳线路，“原来进京的公交线路，现阶段照常运营，日后将根据实际情况进行调整。”&lt;/p&gt;&lt;p&gt;　　住在通州的王羽，公婆家在平谷，开通当天特意来熟悉线路。在她看来，22号线不只是一条通勤轨道，更是一条亲情线、休闲线，“打通了北京主城区到平谷的便捷通道，回家不再折腾，度假游玩也多了新去处。”&lt;/p&gt;&lt;p&gt;　　“融合”是22号线的关键词。线路开通的同时，实现多点接入北京轨道交通网：14号线红庙站同步开通、实现换乘，管庄站可换乘1号线，运河商务区站可换乘6号线，北运河东站换乘6号线及京唐城际铁路。&lt;/p&gt;&lt;p&gt;　　一条线重塑空间格局，推动首都“1小时交通圈”向东延展。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;一张票折射协同成色&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　从“各管一段”到“同题共答”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　跨省坐车，票价怎么算？答案很干脆：同网同价、连续计价。&lt;/p&gt;&lt;p&gt;　　一张车票折射协同成色。“河北段与北京段票价一致，实行一条线路、一个标准。”北京市发展改革委价格处副处长陈永申介绍，平谷站至红庙站单程票价9元。京冀跨区域出行按实际里程连续计价，不重复收取起步价，每自然月合并计算月度满额累计优惠。&lt;/p&gt;&lt;p&gt;　　标准统一，背后是两地间壁垒的破除。一条地铁串联京冀，工作贯穿规划、建设、运营、管理全链条，光跨省手续就有43项。怎么办？&lt;/p&gt;&lt;p&gt;　　京冀携手摸索出一套办法：“省级统筹、属地负责、合资共建、分级审批、协同衔接”。北京市重大项目建设指挥部办公室轨道一处副处长杨承杉介绍，京冀两地共同组建了北京京冀轨道交通平谷线投资有限责任公司，“统筹组织建设，确保北京段与河北段无缝衔接、标准统一。”&lt;/p&gt;&lt;p&gt;　　跨省域外电源供电，是22号线建设的一大难题。“没有先例可循，两地联合攻坚，啃下23项手续。”京投轨道快轨公司副总经理张春旺介绍，河北段与冀北电力签订代建协议、朝阳通州段会同国网北京电力共建220千伏变电站、平谷段采用架空与隧道结合方式降成本、抢时序，“三种模式，因地制宜，协同推进。”&lt;/p&gt;&lt;p&gt;　　跨大秦铁路，穿南水北调东干渠，越京哈铁路、京唐城际铁路及京秦高速公路……两地同心，难点被逐一攻克。&lt;/p&gt;&lt;p&gt;　　在运营环节，两地还创新委托运营模式，由北京市轨道交通运营管理有限公司承担委托运营服务，统筹行车组织、客运服务、设备设施维护和安全应急。&lt;/p&gt;&lt;p&gt;　　车停神威大街站。进站口的工作人员正帮助乘客李女士绑定身份信息。根据相关要求，河北段燕郊、神威大街、潮白大街、高楼、齐心庄等5站，实行“人票合一”实名核验。“工作人员很耐心，绑定一次，以后就方便了。”李女士说。&lt;/p&gt;&lt;p&gt;　　从“各管一段”到“同题共答”，“轨道上的京津冀”正从线路相连迈向规则相通、服务相融。&lt;/p&gt;&lt;p&gt;　&lt;strong&gt;　一列车看见“繁花与共”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　瓣瓣不同，却瓣瓣同心&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　“2+2”的座椅布局，更加宽大的车厢。与北京常见的地铁列车不同，22号线的列车更像“小高铁”。&lt;/p&gt;&lt;p&gt;　　“设计上充分考虑了速度、舒适与载客能力等各方面因素。”京投装备技术研究院22号线总体设计师闫宏芳介绍，22号线列车采用8辆编组、宽约3.3米的市域D型列车，“北京研发，河北制造，车辆也是协同发展的成果。”&lt;/p&gt;&lt;p&gt;　　“生产上遇到问题，京冀两地实时共享，协同攻关。”京投装备河北京车副总经理张晓杰介绍，车辆的零部件供应商，京津冀地区就占了40余家。&lt;/p&gt;&lt;p&gt;　　京津冀如同一朵花的花瓣，瓣瓣不同，却瓣瓣同心。&lt;/p&gt;&lt;p&gt;　　京津冀协同发展12年来，三地坚持强化协同创新和产业协作，同心之花竞相盛开。&lt;/p&gt;&lt;p&gt;　　“全线车站的装修就取自这一寓意。”京投轨道快轨公司总经理李凤豹说。以“繁花与共”为核心概念，22号线各车站甄选不同花卉作为装饰肌理。百合庄重、绣球锦簇、三角梅顽强生长、桃花春意盎然……&lt;/p&gt;&lt;p&gt;　　一线连京冀，同心筑繁花。22号线，不只是通勤线，更是民生线、发展线。&lt;/p&gt;&lt;p&gt;　　马坊物流港站下车，附近便是平谷区即将开业的全国名优农产品进京首发广场。超5.4万平方米的空间里，设有冷库、中央厨房及展销区，主打进京“尝鲜”、展品轮换首发模式。&lt;/p&gt;&lt;p&gt;　　来自河北承德市丰宁满族自治县的顾浩淼正在布置展示产品。“22号线带来了人流，也带来了发展机遇。”来自老家的酸菜、蘑菇、榛子等优质农产品是她推介的主要产品，“未来，要让更多的山货走出山区，走进北京。”&lt;/p&gt;&lt;p&gt;　　“这条线拉近了郊区与城区的距离，为平谷群众带来更多机会。”平谷区委常委、常务副区长赵文侃介绍，紧抓新线开通机遇，“平谷区正围绕农业科技、现代物流、休闲文旅等主导产业，招引一批优质企业，扶持一批村咖、民宿、市集、手作工坊等乡村小微业态，让更多群众在家门口就能挣到钱。”&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　版式设计：汪哲平&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  胡  健  王昊男  潘俊强&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200051&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200051.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200051.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 一条地铁连京冀，通勤线也是发展线 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200051.html#[02版：要闻] 一条地铁连京冀，通勤线也是发展线</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 应用新技术，生产效率提两成（经济新方位·从“0”到“1”，把“1”拉长）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200052.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; “揭榜挂帅”，江苏一企业与科研机构联合攻关 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 应用新技术，生产效率提两成（经济新方位·从“0”到“1”，把“1”拉长） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  姚雪青&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　日前召开的中央经济工作会议指出，“推动科技创新和产业创新深度融合，畅通科技、产业、金融循环。”&lt;/p&gt;&lt;p&gt;　　从“0”到“1”的突破至关重要，把“1”拉长，让科技成果转好更用好，同样关乎创新成色。科技成果如何加速向现实生产力转化？在江苏，一个“产业出题、转化攻关、应用阅卷”的故事，提供了鲜活案例。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　产业出题：自动化产线上的“生命线”难题&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　占地2000多平方米的车间里，16条自动化产线快速运转。一盘盘碳钢线材被自动剪切，两个一组对焊成环，成百上千个环组成链。&lt;/p&gt;&lt;p&gt;　　这里是位于海安市的江苏兴华未来科技股份有限公司电梯补偿链用金属链制链车间，产线中的智能化温控链环精准对焊装置，让补偿链上的各个铁环“环环相扣”、生产有序进行。&lt;/p&gt;&lt;p&gt;　　补偿链是保障电梯平稳运行的重要安全部件，由铁链和弹性保护材料组成。兴华未来生产补偿链30多年，逐渐发展为该领域龙头企业。&lt;/p&gt;&lt;p&gt;　　“特种设备对精度要求极高，10年前我们就建设了自动化产线，但依然存在技术难题。”企业董事长魏昌林坦言，受到电流、电压、空气压缩等因素影响，生产中最关键的焊接环节可能出现细微偏差，导致虚焊、偏焊等缺陷。而补偿链只要一环有瑕疵，就会给电梯使用埋下安全隐患。&lt;/p&gt;&lt;p&gt;　　为防患于未然，兴华未来组织了30多人的团队，目检所有产品、抽检8‰的产品。但焊接点检测是行业难题——目检只能发现外表缺陷，且很大程度上依赖老师傅的经验；抽检则属于有损检测，需对产品“开膛破肚”。&lt;/p&gt;&lt;p&gt;　　难题还存在于长度检测和输送环节：补偿链在连续生产过程中，因过长容易受惯性影响而扭转、打结，导致机器卡壳、生产中断，降低产品质量、影响生产效率。&lt;/p&gt;&lt;p&gt;　　“安全就是生命线。”魏昌林介绍，2024年初，企业在江苏省技术产权交易市场这一平台上，发布了稳定质量、提升效率两项技术“揭榜挂帅”的需求。平台通过资源筛选，链接到了江苏集萃复合材料装备研究所。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　转化攻关：跨出从实验室到车间关键一步&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　集萃复合材料装备研究所项目总监吴美华介绍，研究所专攻材料与智能装备研发设计，掌握的基础研究成果，能够攻克企业提出的技术难题，但成果仍停留在实验室阶段。&lt;/p&gt;&lt;p&gt;　　“此前，我们的技术没有考虑成本和稳定性。”吴美华说，了解企业实际需求后，研究所用半年时间，在材料科学、焊接工艺、伺服控制等方面，对原有研究成果进行了转化。&lt;/p&gt;&lt;p&gt;　　以焊接工艺为例，研究所此前提出的方案是，在物料间放置银质焊片进行加热，以实现快速高效焊接，但这无疑会增加规模化生产中的成本。成果转化时，通过调试参数，研究所开发出高精度焊接处理工艺，不用焊片也能达到同样的焊接效果，大大降低了生产成本。&lt;/p&gt;&lt;p&gt;　　在此基础上，研究所与企业联合调研，为企业量身打造具有“火眼金睛”的焊接机器人，让焊接精准牢靠；应用金属材料自动化防打结技术，研制出防打结感应装置。2024年底，由两项研究成果转化而成的设备正式交付。&lt;/p&gt;&lt;p&gt;　　如今，在兴华未来的产线上，一个2米多高的铁盒子里放置了焊接机器人。企业总经理、技术负责人魏伟告诉记者，这是智能化温控链环精准对焊装置，能“看清”产线上的铁环位置，并伸出“手臂”将两环放在工装平台上；“大脑”发出指令，焊接头自动放电、加热，实现毫米级精准焊接。&lt;/p&gt;&lt;p&gt;　　原本细长的线材经过精准焊接，变成了相扣的“麻花”，经过去毛刺、包胶、打码溯源后，来到特定的狭长通道。魏伟介绍，这个通道就像高分辨率CT机，安装在内部的感应装置一旦察觉到出现“麻花”打结的迹象时，就会发出警报，并将“麻花”回拨平整，让它们顺利前往包装工序。“这项技术响应了产业需求，填补了行业空白。”魏伟说。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　应用阅卷：从一条产线到多点开花&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　根据应用需求转化技术，成果看得见。魏昌林介绍，搭载了新技术、新设备的示范产线投用一年多来，在8‰的抽检中，一次性良品率从97%提升到99%以上，生产效率提升超过20%，帮助企业稳住订单的同时，还拓展了海外市场。&lt;/p&gt;&lt;p&gt;　　今年初，技术转化成果扩展到兴华未来的全部16条产线。“产量预计增加20%，国内外市场份额将进一步扩大。”对未来发展，魏昌林充满信心。&lt;/p&gt;&lt;p&gt;　　而在集萃复合材料装备研究所，168项发明专利已转化约1/5，覆盖电力、航空航天、新能源等近10个领域。目前研究所正通过对接孵化公司和行业龙头企业、参与“揭榜挂帅”等方式，面向实体产业的真实痛点推进科技成果转化。比如，承接惠瑞净化科技（江苏）有限公司提出的攻关任务，研发适配密闭狭小空间的大尺寸彩钢板智能安装机器人，自主攻克小空间大负载高举升多自由度控制、安全避障等技术难题，施工效率提升3倍。&lt;/p&gt;&lt;p&gt;　　记者从江苏省科技厅了解到，为促进科技成果更好转化，江苏修订促进科技成果转化条例，出台加快创新生态建设扶持科创型企业茁壮成长的若干措施、深化职务科技成果赋权改革实施方案等。同时，支持江苏省产业技术研究院深耕科技体制改革“试验田”，成立80余家专业研究所，与细分行业龙头企业共建超500家联合创新中心，转化成果7500余项。&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　本期统筹：郭雪岩&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  姚雪青&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; “揭榜挂帅”，江苏一企业与科研机构联合攻关 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200052&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200052.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200052.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 应用新技术，生产效率提两成（经济新方位·从“0”到“1”，把“1”拉长） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200052.html#[02版：要闻] 应用新技术，生产效率提两成（经济新方位·从“0”到“1”，把“1”拉长）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 精准揭榜  定向牵手（编辑手记）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200053.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 精准揭榜  定向牵手（编辑手记） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							吕  莉&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　从“0”到“1”，把“1”拉长，逻辑上前后衔接，现实中却往往相互交织、循环推动——新技术在应用中迭代，冒出的新问题又倒逼新的原始创新。&lt;/p&gt;&lt;p&gt;　　从“0”到“1”的原始创新往往依托高校院所，把“1”拉长的成果转化则更多需要企业和社会力量参与，两者须协同推进。&lt;/p&gt;&lt;p&gt;　　企业如何融入协同创新链？至少要过好3关：精准揭榜，先给自身痛点画像，需求越清，破题越准；务实牵手，找对人，平台撮合提高匹配效率；落地经得起检验，技术才算完成从样品到产品的惊险一跃。这一跃跨过的往往不是技术鸿沟，而是机制障碍：企业有需求找不到门道，科研院所有能力找不到场景。&lt;/p&gt;&lt;p&gt;　　好技术是能落在车间里的“细准狠”。落得下去，创新才算完成；每次扎实落地，又在为下一轮从“0”到“1”蓄力。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;吕  莉&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200053&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200053.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200053.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 精准揭榜  定向牵手（编辑手记） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200053.html#[02版：要闻] 精准揭榜  定向牵手（编辑手记）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200054.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  王  珂  齐志明  王云杉&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　习近平总书记强调：“构建新发展格局，必须坚持以国内大循环为主体，让内需成为我国经济发展的主动力。”&lt;/p&gt;&lt;p&gt;　　日前召开的中央经济工作会议指出，“把实施扩大内需战略和就业优先战略摆在突出位置”。&lt;/p&gt;&lt;p&gt;　　大国经济的优势是内需为主导、内部可循环。回望“十五五”开局之年，内需对我国经济增长的主动力作用持续巩固，但供强需弱制约经济循环顺畅运行的问题仍比较突出。&lt;/p&gt;&lt;p&gt;　　展望2027年，要继续立足扩大内需这个战略基点，统筹扩大内需和深化供给侧结构性改革，打通生产、分配、流通、消费各环节的卡点堵点，推动内需潜力持续释放，为高质量发展注入源源不断的强劲动能。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　超大规模市场蕴含巨大内需潜力&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　新雪季启幕，雪场人气更旺。&lt;/p&gt;&lt;p&gt;　　在新疆阿勒泰将军山国际滑雪度假区，沿雪道规划的酒店、雪具租赁店等串珠成链，雪友踩着雪板就能从雪道直达住宿区和装备点，住宿、租板、滑雪，顺畅体验让“来回折腾”变成“一气呵成”。&lt;/p&gt;&lt;p&gt;　　一川月白酒店紧邻雪道，雪友滑到酒店门口，卸下雪板即可办理入住，休整无需扛着装备辗转。“9点半起床，10点已经站在雪道上；下午滑累了，几分钟就能回房间休息。”山东雪友江旭东说。&lt;/p&gt;&lt;p&gt;　　雪道旁的小含家雪具租赁店，同样主打“零距离服务”，选装备、换装备、调固定器都能在雪道边完成。“节省了很多时间，滑雪的节奏也更顺畅”，福建雪友肖墨的评价，道出了体验升级后的便利。&lt;/p&gt;&lt;p&gt;　　新供给带动冰雪消费升温，是我国市场扩容升级的一个缩影。今年前11月，服务零售持续较快增长，市场销售规模继续扩大。文商旅体展深度融合，旅游咨询租赁服务类、文体休闲服务类、交通出行服务类零售额增速明显快于整体服务零售额增速。&lt;/p&gt;&lt;p&gt;　　中央经济工作会议围绕六个重大问题作出系统部署，排在首位的是“培育和激发内需潜力”。&lt;/p&gt;&lt;p&gt;　　当前，我国内需市场规模不断扩张、结构调整加快，居民消费正向发展型、改善型升级，投资正向投资于物和投资于人相结合转变，在这个过程中供给体系和需求结构存在一些错配。但又要看到，我国内需潜力仍然巨大，培育和激发内需潜力大有可为。&lt;/p&gt;&lt;p&gt;　　消费升级催生新增长点——&lt;/p&gt;&lt;p&gt;　　人工智能手机装进口袋、智能网联汽车跑在路上、智能家居走进千家万户……当前，越来越多的“智能好物”从实验室走上货架、从概念产品变成生活标配，持续为消费市场注入新活力。商务部商务大数据显示，今年前10月，重点平台智能眼镜销售额增长1倍，外骨骼助力器销售额增长44.4%，具身智能机器人销售额增长25.2%。&lt;/p&gt;&lt;p&gt;　　商务部国际贸易经济合作研究院副研究员姜照说，我国仍然是发展中国家，14亿多人口的内需市场极具成长性。我国拥有全球最大规模中等收入群体，居民消费从满足基本刚需向发展型、享受型拓展，数字技术、人工智能持续催生新业态新模式，沉浸式、体验式消费场景不断涌现，电子商务、直播经济、在线文娱蓬勃发展，巨大消费潜力将在较长时期内持续释放。&lt;/p&gt;&lt;p&gt;　　新的投资增长空间不断打开——&lt;/p&gt;&lt;p&gt;　　生物医药企业诺诚健华，研发投入占比持续超过40%；智慧农业服务商托普云农，投资聚焦大模型研发……随着企业逐新向高，无形资产投资规模快速扩大。新兴产业加快成长，传统产业转型升级深入推进，新质生产力等重点领域投资较快增长，投资结构不断优化。今年前11月，全国知识产权产品投资同比增长9.4%，占全部投资的比重为16.9%，拉动全部投资增长1.3个百分点。&lt;/p&gt;&lt;p&gt;　　姜照说，我国经济处在转型发展的关键时期，增长模式、发展动能、产业结构等正面临深刻调整。面向未来，从科技创新、产业升级，到城市更新、乡村全面振兴，再到民生保障、绿色低碳，无论是投资于物还是投资于人，都在不断打开新的投资增长空间。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;关键要破除卡点堵点&lt;/strong&gt;&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　“家人们请看，这是淮河边的‘淮河翠’！”近日，在河南信阳市平桥区甘岸街道王庄村，农户鲁兵榜把直播间架到了田埂上。他种了50多亩青皮萝卜，一半多通过直播卖到了外省，“好萝卜卖出了好价钱”。&lt;/p&gt;&lt;p&gt;　　好萝卜，曾卖不上好价——技术跟不上、销路打不开，优质难优价。破题从两头下手：合作社统一种植标准，街道注册“淮河翠”商标，直播直连消费端。卡点一通，“菜篮子”变成“钱袋子”，街道22个种植合作社年经济效益突破1000万元。&lt;/p&gt;&lt;p&gt;　　田埂上的变化，映照着中国经济的一个深刻命题：破除卡点堵点，畅通经济循环，内需潜力才能充分激发出来。&lt;/p&gt;&lt;p&gt;　　中央经济工作会议提出，“我国内需潜力巨大，关键要破除卡点堵点，把潜力变为势能。”&lt;/p&gt;&lt;p&gt;　　堵点在哪里？&lt;/p&gt;&lt;p&gt;　　看消费，2025年服务性消费占居民人均消费支出46.1%，提升空间不小；收入预期偏弱，消费意愿难提振；供给跟不上需求升级、流通不够顺畅，让潜在需求“看得见、摸不着”。&lt;/p&gt;&lt;p&gt;　　看投资，一些领域准入有隐性门槛，适配中小民企的优质项目偏少，拖欠账款仍在一环一环传导压力。&lt;/p&gt;&lt;p&gt;　　“卡点堵点，说到底是供需不适配、循环难畅通。”国家发展改革委宏观经济研究院研究员刘志成认为，在部分领域和部分行业，供给体系和需求结构存在错配，经济循环出现梗阻，有的好货找不到市场，有的需求得不到满足。破题之道，在于让供给和需求在更高水平上实现动态平衡。&lt;/p&gt;&lt;p&gt;　　破除供需错配的堵点，要靠优质供给创造需求。&lt;/p&gt;&lt;p&gt;　　冬日暖阳，江西共青城市服装小镇，羽绒服装嘉年华正在举行。品牌秀、音乐秀、非遗巡游轮番上演，消费券串起“买衣服—品美食—住下来”的链条。“一家人买了十几件，花了3000多元。”南昌游客龚女士拎着大包小包。奥博特工厂店负责人郑分分介绍，嘉年华启动首周周末，门店单日销售额突破20万元。这座汇聚600余家纺织服装企业的“羽绒服装名城”，曾苦于“产品强、场景弱”，如今把制造优势转化为体验消费优势。&lt;/p&gt;&lt;p&gt;　　消费热，又反向牵引产业升级。人工智能辅助设计让新款设计周期从一周缩至两天，57家规上纺织服装企业中45家参与数字化改造，更好满足个性化、多样化、品质化需求。消费拉动产业、产业支撑消费，正向循环转了起来。&lt;/p&gt;&lt;p&gt;　　破除流通不畅的堵点，要让人流货流畅起来。&lt;/p&gt;&lt;p&gt;　　“以前客人上山要绕近两小时，到了也多是吃顿饭就走。”重庆石柱土家族自治县黄水镇民宿经营者谭静感慨。随着黄水站开通投用，动车直达叠加接驳配套完善，大黄水片区旅居接待床位增至1.6万张，客人住得更久，周边餐饮、市集也跟着旺起来。&lt;/p&gt;&lt;p&gt;　　路畅还要货通。石柱县推进“邮运通”和客货邮融合，建成县级共配中心2个、乡镇共配中心5个、村级综合便民服务站134个，年支撑农产品交易额953万元。从“进得慢、留不住”到“来得顺、住得下”，山区资源正加快转化为发展增量。&lt;/p&gt;&lt;p&gt;　　破除卡点堵点，既要靠经营主体闯，也得靠体制机制给力。&lt;/p&gt;&lt;p&gt;　　“卡点堵点在哪里，改革就跟进到哪里。既要发挥支持政策的短期带动作用，更要重视长期制度构建和体制机制完善。”刘志成认为，消费是收入的函数，要找准病灶、对症下药。既稳定就业与收入预期，让老百姓能消费、敢消费，又以高质量供给匹配、引领并创造新需求。&lt;/p&gt;&lt;p&gt;　　“消费扩容提质和投资止跌回稳，指向内需扩张中的两个不同约束。”清华大学中国发展规划研究院常务副院长董煜认为，促消费，关键是增加收入、扩大优质供给；扩投资，不是回到铺摊子上项目的老路，而要找准投资于物和投资于人的结合点，实现“消费牵引投资，投资创造岗位、改善供给”。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;要整体优化扩大内需政策&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　四川省内江市市中区牌楼片区环城路，工人们手持工具，抓紧镶贴立面砖，一个集休闲广场、绿地于一体的口袋公园初具雏形。&lt;/p&gt;&lt;p&gt;　　两个街区外，与口袋公园一同开发的市中区半坡井片区老旧小区改造一期的施工现场，老旧楼栋的外立面瓷砖拆除和喷漆作业也在加紧进行。&lt;/p&gt;&lt;p&gt;　　近年来，内江打破单个小区边界限制，创新“连片打包、捆绑开发”模式，将拆墙并院、老旧街区活化、闲置厂区焕新一体纳入全域更新框架。&lt;/p&gt;&lt;p&gt;　　“过去城市更新大多以单个老旧小区为单元实施，空间碎片化、项目体量小，投资回报低、碎片化改造成本高。”内江市市中区副区长张明利说，“连片打包、捆绑开发”模式把没有经营性收益的老旧小区民生改造项目和片区内闲置地块盘活、沿街业态提升、配套商业开发等具备收益空间的项目捆绑打包，构建了资金自平衡链条，既盘活了老城存量资源，又拓展了投资空间。&lt;/p&gt;&lt;p&gt;　　目前，内江市市中区已有54个城市更新项目落地见效，完成投资超23亿元。&lt;/p&gt;&lt;p&gt;　　中央经济工作会议明确，要整体优化扩大内需政策，推动消费扩容提质，促进投资止跌回稳。&lt;/p&gt;&lt;p&gt;　　持续优化支持政策，推动消费扩容提质——&lt;/p&gt;&lt;p&gt;　　当前，居民消费需求加快向服务化、品质化、体验化方向拓展，服务消费有望成为消费增长的重要支撑。今年前11月，社会消费商品和服务零售总额同比增长2.5%，其中服务零售额增长4.9%，增速高于同期商品零售额4.1个百分点。&lt;/p&gt;&lt;p&gt;　　粤开证券首席经济学家罗志恒认为，相比商品消费，服务消费潜力的释放更加依赖优质供给增加、市场准入放宽和消费场景创新。未来在优化商品消费支持政策的同时，应更加注重通过改善消费供给、创新消费业态和优化消费环境激发潜在需求。&lt;/p&gt;&lt;p&gt;　　中央财办有关负责同志表示，要以更大力度发展服务消费，在银发经济、体验消费、文旅康养、家政服务等方面，培育壮大更多消费增长点。&lt;/p&gt;&lt;p&gt;　　充分调动各方力量，促进投资止跌回稳——&lt;/p&gt;&lt;p&gt;　　湖北鄂州，花湖国际机场空港型国家物流枢纽多式联运集散中心施工提速，建成后将有效补齐花湖机场航空货运基础设施短板；山东济宁，当地电力部门建成国内首个百万千瓦级分布式光伏广域协同优化运行示范工程，让新能源“发得好、接得住、用得稳”；四川绵阳，引通济安工程启动试运行，为沿线生态保护和城乡供水提供坚实支撑……国家发展改革委宏观经济研究院院长黄汉权表示，系统推进“六张网”建设，能够形成大规模实物工作量，为经济运行和发展提供稳定的需求支撑。&lt;/p&gt;&lt;p&gt;　　一批“六张网”相关项目加快建设，相关领域投资保持良好增势。今年前11月，互联网和相关服务业投资同比增长49.7%，增速比前10月加快1.3个百分点；航空运输业投资增长11.2%；水上运输业投资增长9.3%；电力供应业投资增长9.0%。&lt;/p&gt;&lt;p&gt;　　“要完善项目储备和生成机制，推进‘十五五’规划109项重大工程实施，完善‘六张网’项目库并分类优化投融资机制，加快推进重大项目落地。”中央财办有关负责同志表示。&lt;/p&gt;&lt;p&gt;　　（本报记者王永战参与采写）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  王  珂  齐志明  王云杉&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200054&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200054.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200054.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200054.html#[02版：要闻] 破除卡点堵点，变潜力为势能（稳中求进，做好2027年经济工作）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 一版责编：胡安琪  张帅祯  赵川博 二版责编：吕  莉  张安宇  陶宇彬 三版责编：韩晓明  韩  硕  姜  波 四版责编：刘  念  韩春瑶  马志远</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200055.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 一版责编：胡安琪  张帅祯  赵川博 二版责编：吕  莉  张安宇  陶宇彬 三版责编：韩晓明  韩  硕  姜  波 四版责编：刘  念  韩春瑶  马志远 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200055&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200055.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200055.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 一版责编：胡安琪  张帅祯  赵川博 二版责编：吕  莉  张安宇  陶宇彬 三版责编：韩晓明  韩  硕  姜  波 四版责编：刘  念  韩春瑶  马志远 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200055.html#[02版：要闻] 一版责编：胡安琪  张帅祯  赵川博 二版责编：吕  莉  张安宇  陶宇彬 三版责编：韩晓明  韩  硕  姜  波 四版责编：刘  念  韩春瑶  马志远</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 中国企业正在更广泛参与全球发展（民营企业“走出去”）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200056.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中国企业正在更广泛参与全球发展（民营企业“走出去”） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  刘  赫&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　三一架桥机在克罗地亚佩列沙茨大桥施工现场进行吊装作业。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　三一欧洲供图&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/3bc75a6f-b4ec-4622-afb7-2be2777f572f.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　在亚得里亚海的巨浪间，以中国装备架起克罗地亚民众期盼20余年的“梦想之桥”；在埃尔夫特河畔的德国小镇投资建厂、联合研发；与欧洲伙伴携手互助、并肩同行，夯实长期合作根基——一个个合作成果，勾勒出中国装备制造企业跨越山海、扎根欧洲的发展轨迹。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“在中国朋友帮助下，梦想终成现实”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　克罗地亚南部的科马尔纳小镇居民伊万娜·德拉戈布拉托维奇告诉记者：“佩列沙茨大桥建成前，这里一到冬天人烟稀少。现在交通便利了，即使在淡季，游客也络绎不绝”。&lt;/p&gt;&lt;p&gt;　　佩列沙茨大桥总长2440米、宽22.5米，由中国企业联合体承建，将克罗地亚大陆与佩列沙茨半岛连接，是中克共建“一带一路”和中国—中东欧国家合作的标志性项目。通车4年多来，有力带动沿线交通、物流和旅游等发展。&lt;/p&gt;&lt;p&gt;　　佩列沙茨大桥的桥身钢结构总重量约3.5万吨，加上水下结构，整座桥的总重量约25万吨。参与项目建设的克方工程师伊戈尔·比利奇说，项目建设时间紧、体量大、工艺复杂，中国装备、中国技术派上大用场。为保证质量，项目采用超强度、高标号的海工混凝土。“这种材料对装备和工艺要求极高，需要能够在海上完成100多米高的垂直泵送，同时确保对海水零污染。”时任三一欧洲有限公司（以下简称“三一欧洲”）总经理邓海君表示。&lt;/p&gt;&lt;p&gt;　　三一欧洲团队进行多轮数字化模拟与推演，派出专业技术团队驻守施工现场，提供从管道布设到泵送工艺全程支持。在近2.5公里长的桥段下，铺设约7万吨钢材和7万立方米混凝土。“这是一次中国技术的集中展示。”比利奇感慨，“在满是泥沙、极为复杂的海底环境中完成如此规模作业，难度之大难以想象。”&lt;/p&gt;&lt;p&gt;　　合龙仪式现场，克罗地亚总理普连科维奇表示：“我们对这座大桥期待了20多年，在中国朋友帮助下，梦想终成现实。”&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“成功‘出海’并非简单地销售产品，更重要的是适配市场，遵循当地标准”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　不只佩列沙茨大桥，从匈塞铁路到黑山南北高速公路，再到塞尔维亚会展中心、巴黎圣母院修复……在欧洲多个重大工程施工现场，功能强大的中国装备已是“熟面孔”。这些装备大多来自三一集团在欧洲的自建工厂。&lt;/p&gt;&lt;p&gt;　　贝德堡市位于德国北莱茵—威斯特法伦州，三一欧洲产业园坐落于此。自2011年建成投产以来，这座产业园已发展成为集研发、制造、仓储于一体的欧洲运营枢纽。&lt;/p&gt;&lt;p&gt;　　步入园区，白色的标准化厂房有序分布。厂房外，各类起重机、港机设备等待被运往欧洲和世界其他地区。三一欧洲制造及售后主管阿尔瓦罗·利萨拉加带着记者走进加工车间，十几名德国工人正在对零部件进行喷漆前打磨。据介绍，三一欧洲产业园的员工本地化率接近80%。德国员工米哈尔·法尔廷负责港机设备在欧洲的市场开拓与服务。在他看来，这家企业最大的吸引力在于开放性与提供的成长空间。“它更具活力、市场反应速度更快，兼具制造与技术双重优势。我对它在欧洲长期发展充满信心。”法尔廷说。&lt;/p&gt;&lt;p&gt;　　三一欧洲总经理郭晓晨表示：“成功‘出海’并非简单地销售产品，更重要的是适配市场，遵循当地标准。”为了“入乡随俗”，三一集团早在2009年就在德国筹备研发中心，投入大量精力对产品进行反复改进与创新。经过几年努力，由中德工程师联合研发的电动混凝土运输搅拌车在欧洲率先推出，获得2024年法国巴黎国际工程机械与建材机械博览会创新奖特别奖。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“中国企业带来可靠性与可持续性，为我们长期发展提供坚实支撑”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　5256平方米科技展台、七大品类66台创新设备……在2025年德国慕尼黑国际工程机械博览会上，三一集团与其全资并购的德国企业普茨迈斯特携手亮相，提供高效能解决方案体验。&lt;/p&gt;&lt;p&gt;　　三一集团与普茨迈斯特并购融合10多年来，优势互补成效显著：三一集团不断打出新的产品“组合拳”，在中欧班列重要节点之一的杜伊斯堡港、比利时最大港口安特卫普港等欧洲航运枢纽为国际物流大动脉建设提供助力；普茨迈斯特在保持品牌独立性与技术领先的同时，获得了持续发展新动能。“中国企业带来可靠性与可持续性，为我们长期发展提供坚实支撑。”普茨迈斯特高管克里斯托弗说。&lt;/p&gt;&lt;p&gt;　　中国企业正在更广泛参与全球发展。郭晓晨说，中国在电动化、智能化领域具备产业优势，欧洲的绿色转型目标释放出巨大需求，这将碰撞出新的火花。未来，三一欧洲将在巩固传统优势的基础上，加快风电、光伏、源网荷储等新能源产品布局，与欧洲伙伴继续共享机遇，共谋发展。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  刘  赫&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200056&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200056.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200056.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中国企业正在更广泛参与全球发展（民营企业“走出去”） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200056.html#[03版：要闻] 中国企业正在更广泛参与全球发展（民营企业“走出去”）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 护佑安宁，做世界和平的建设者（和音）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200057.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 护佑安宁，做世界和平的建设者（和音） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ​——读懂中国的“稳实力”④ &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　中国始终坚定不移走和平发展道路，以自身发展的稳定性应对国际局势的不确定性，已成为维护世界和平稳定的中坚力量&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　近日，中国第二十五批赴黎巴嫩维和部队官兵出征，奔赴黎巴嫩南部边境任务区执行联合国维和任务。逆行于战火之间，中国“蓝盔”用坚守护佑世界安宁、用行动诠释维和担当，向世界传递中国捍卫和平的坚定决心。“中国是世界和平的‘发动机’。”英国皇家东西方战略研究所主席易思的这一判断，道出国际社会的普遍观察：国际安全形势动荡，中国始终坚定不移走和平发展道路，以自身发展的稳定性应对国际局势的不确定性，已成为维护世界和平稳定的中坚力量。&lt;/p&gt;&lt;p&gt;　　看世界，地区冲突延宕不止，和平赤字持续扩大。澳大利亚经济与和平研究所发布的2026年《全球和平指数》报告显示，全球平均和平水平较上一年下降0.7%，已连续12年出现恶化。安全问题早已超越国界，人类是不可分割的安全共同体，没有哪个国家能够独善其身。面对日益凸显的安全困境，“世界怎么了、我们怎么办”的时代之问，亟待国际社会共寻破解之道。&lt;/p&gt;&lt;p&gt;　　践行全球安全倡议，为弥补和平赤字贡献中国方案。全球安全倡议提出4年来，已明确写入180多份中外双多边文件，得到130多个国家和国际地区组织支持。倡议坚持共同、综合、合作、可持续的安全观，坚持走对话而不对抗、结伴而不结盟、共赢而非零和的新型安全之路，推动构建均衡、有效、可持续的安全架构，正汇聚起越来越广泛的国际共识。以全球安全倡议为指引，中方先后提出维护和促进中东和平稳定的4点主张、推动解决巴勒斯坦问题应坚持的4点原则、促进中东地区共同安全的4点倡议，并就各方建设性参与非洲热点问题解决提出4条原则，为推动国际热点问题降温纾困、重回政治解决轨道发挥了建设性作用。巴西《论坛》杂志评论指出，中国平等对待所有国家，呼吁通过外交对话而非暴力手段解决争端，这份真诚追求让中国成为动荡世界中可信赖的和平力量。&lt;/p&gt;&lt;p&gt;　　坚持发展和安全并重，为世界和平夯实长远根基。和平与发展犹如车之两轮、鸟之两翼，承载着人类社会的永恒期盼。中国始终坚持以发展眼光破解安全难题，着力从根源上消弭冲突滋生的土壤。在黎巴嫩，中国维和官兵为当地村镇架设太阳能路灯、开展医疗义诊，在战火边缘传递民生温度、播撒和平希望。进博会上，阿富汗手工地毯、苏丹芝麻、伊朗玫瑰精油等受到欢迎，中国超大规模市场助力当地民众改善生活。中国始终致力于做大合作蛋糕、拓展发展机遇，推动安全逻辑从零和对抗转向互利共赢，为筑牢地区和平屏障注入持久内生动力。&lt;/p&gt;&lt;p&gt;　　推动大国良性互动，为维护全球战略稳定筑牢压舱之石。大国和则世界安，大国肩负着特殊责任，应当为应对全球性挑战、维护世界和平稳定发挥更大作用。个别国家抱持冷战思维看待大国关系，刻意制造阵营对立，人为渲染冲突风险，给世界和平带来严峻挑战。面对国际社会推动大国关系重回正轨的普遍期待，中国始终秉持相互尊重、和平共处、合作共赢的原则，推动大国协调、良性互动。今年中美元首4次会晤，中俄元首4次会晤，中俄美还首次举行具有历史意义的三国元首会晤，大国关系成为世界热议话题。中国对大国和平共处之道的主动探索，让世界看到一个负责任大国矢志维护世界和平的格局和担当。马来西亚总理安瓦尔指出，中国的努力将保障并开辟有意义的对话与相互理解的空间，推动实现持久的和平与和谐。&lt;/p&gt;&lt;p&gt;　　以和为贵、和合共生，是中华文明传承千年的内在基因，也是中国始终不渝走和平发展道路的深层逻辑。无论国际风云如何变幻，中国将始终做世界和平的建设者、全球发展的贡献者、国际秩序的维护者，以自身的稳定发展助力世界和平安宁，同各国一道携手守护人类共同的地球家园。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ​——读懂中国的“稳实力”④ &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200057&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200057.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200057.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 护佑安宁，做世界和平的建设者（和音） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200057.html#[03版：要闻] 护佑安宁，做世界和平的建设者（和音）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 秉持开放精神，凝聚世界经济增长合力（国际论坛）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200058.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 秉持开放精神，凝聚世界经济增长合力（国际论坛） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							雷纳托·巴尔德拉马&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/270d4583-83e5-461c-b1e2-93a8ecaf7b7e.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p&gt; 　　唯有秉持开放合作精神，将市场互补性转化为持久伙伴关系，G20才能引领世界经济迈向更加稳定繁荣的未来&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　二十国集团（G20）迈阿密峰会日前闭幕。G20成员国内生产总值约占全球近90%、贸易额约占全球80%，人口约占全球80%，其在开放与封闭间的价值取向，直接关系世界经济走向。&lt;/p&gt;&lt;p&gt;　　2008年国际金融危机最严峻时刻，G20领导人在美国华盛顿举行首次领导人峰会，就加强合作、反对贸易保护主义、支持经济增长达成共识。越是危机时刻越不能“筑墙设垒”，G20合作应坚持这一朴素而深刻的道理。&lt;/p&gt;&lt;p&gt;　　在维护开放型世界经济、稳定全球产业链供应链方面，中国发挥着关键作用。这不仅源于中国庞大的经济体量，更依托其雄厚的产业与技术实力。改革开放以来，中国稳步扩大开放，为各国企业提供了清晰可预期的市场机遇。高质量共建“一带一路”则有力促进互联互通与产能合作。中国自身的产业与技术转型，也为新兴经济体拓宽了技术与融资渠道，为世界经济注入宝贵确定性。&lt;/p&gt;&lt;p&gt;　　开放的落脚点，是让发展成果为更多国家共享。当前联合国2030年可持续发展议程推进滞后，发展鸿沟持续扩大将动摇世界经济稳定根基。改革开放40多年来，中国实现8亿多人口脱贫，社会政策与产业政策相融合的减贫经验，对发展中国家具有借鉴意义。中国始终致力于将全球南方发展议题纳入G20合作框架：2016年杭州峰会首次把发展问题置于全球宏观政策框架突出位置；2023年在中国等各方支持下，非洲联盟正式成为G20成员；2024年里约热内卢峰会上，中国宣布支持全球发展的八项行动。在G20迈阿密峰会上，中国围绕世界经济增长、能源和创新等议题提出重要主张。这些进展增强了全球南方在全球经济治理中的代表性，为推动全球经济治理体系改革发挥了积极作用。&lt;/p&gt;&lt;p&gt;　　中国是助力墨西哥实现经济多元化的关键伙伴。进博会等中国开放平台助力墨西哥牛油果、龙舌兰酒、咖啡拓宽对华出口；中国新能源汽车品牌进入墨西哥市场，既丰富了当地消费者选择，也为绿色交通发展带来新的投资与就业机会。墨西哥企业诺玛科抓住中国长期对外开放机遇，依托中国汽车产业集群实现市场多元化、深度嵌入中国车企供应链，推动产线向自动化、高技术方向升级。这一合作表明，中国对外开放为发展中国家企业提升技术实力、融入全球价值链创造了广阔空间。&lt;/p&gt;&lt;p&gt;　　当今世界经济面临严峻挑战。世界贸易组织数据显示，2026年上半年，G20经济体实施的贸易限制及其他非便利化贸易措施已超过2025年全年总和。人为割裂产业链没有赢家。墨西哥制造业与北美市场深度融合，同时依赖中国及其他亚洲国家的机械设备和零部件。一旦“筑墙设垒”，成本将沿产业链层层传导，损害企业和消费者利益。G20成员应加强政策协调，避免经济措施变为无差别的保护主义工具。&lt;/p&gt;&lt;p&gt;　　唯有秉持开放合作精神，将市场互补性转化为持久伙伴关系，G20才能引领世界经济迈向更加稳定繁荣的未来。&lt;/p&gt;&lt;p&gt;　　（作者为墨西哥经济教学研究中心研究员） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;雷纳托·巴尔德拉马&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200058&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200058.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200058.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 秉持开放精神，凝聚世界经济增长合力（国际论坛） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200058.html#[03版：要闻] 秉持开放精神，凝聚世界经济增长合力（国际论坛）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] “推动多边合作更好回应现实需求”</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200059.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; “推动多边合作更好回应现实需求” &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——访巴西伯南布哥州媒体协会主席阿吉亚尔 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  陈一鸣&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/845cd441-4466-4b58-92b3-2f6133e90587.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p&gt; 　　“世界经济高度相互依存，任何国家都难以在封闭和保护主义下实现长期发展。”巴西伯南布哥州媒体协会主席穆西奥·阿吉亚尔在接受本报记者采访时表示，二十国集团领导人第二十一次峰会再次把全球经济治理和国际合作置于世界聚光灯下。中国倡导包容发展，积极推动全球南方国家加强合作，为完善全球治理、促进世界经济增长注入了重要动力。&lt;/p&gt;&lt;p&gt;　　近年来，中国在二十国集团平台上持续推动全球发展议程。从2016年杭州峰会首次将发展议题置于全球宏观政策框架突出位置，到2022年巴厘岛峰会上阐释全球发展方向，再到里约热内卢峰会上分享中国打赢脱贫攻坚战的宝贵经验，在迈阿密峰会上深刻回答了“世界需要怎样的增长、怎样实现全球增长”这一关键问题……“这一延续性体现了中国对全球发展问题的长期关注，也推动二十国集团更加重视发展成果如何惠及更广泛民众。”阿吉亚尔表示，发展不能只是经济增长数字的变化，更应体现在人们生活条件的改善上。&lt;/p&gt;&lt;p&gt;　　两年前的里约热内卢峰会期间，习近平主席指出，中国可以成功，其他发展中国家同样可以成功。在阿吉亚尔看来，这一表述传递出重要信息：通往现代化的道路不止一条，发展中国家应立足自身国情，探索适合自己的现代化道路。&lt;/p&gt;&lt;p&gt;　　在阿吉亚尔看来，中国的发展成就，既得益于长期规划与基础设施建设的有力支撑，也离不开对教育、科技和人才培养的持续投入。“中国通过数字技术拓展农产品销售渠道、推动农村与广阔市场连接的实践，值得认真研究。”阿吉亚尔说，借鉴中国经验，关键不在于照搬具体做法，而在于结合本国实际，形成持续稳定的发展政策，把改善民生落实到具体项目和实际成效中。&lt;/p&gt;&lt;p&gt;　　“二十国集团应超越分歧、扩大共识，推动多边合作更好回应现实需求。”阿吉亚尔表示，巴西和中国同为发展中大国、二十国集团和金砖国家成员，期待两国继续加强沟通协调，在促进全球发展、维护多边主义方面发挥积极作用，让发展中国家能够更加平等地参与全球经济治理。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  陈一鸣&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——访巴西伯南布哥州媒体协会主席阿吉亚尔 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200059&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200059.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200059.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; “推动多边合作更好回应现实需求” &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200059.html#[03版：要闻] “推动多边合作更好回应现实需求”</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] “最可靠的白衣卫士”</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200060.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 第八批中国援巴巴多斯医疗队收获当地广泛赞誉—— &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; “最可靠的白衣卫士” &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  程是颉  陈一鸣&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　在第八批中国援巴巴多斯医疗队位于首都布里奇敦的驻地——伊丽莎白女王医院，“周五中医日”公益诊疗正在进行。当地居民杰内斯按照预约时间准时赶来。见到熟悉的中国医生，她笑着打起招呼：“我不只来看病，也是与老朋友相聚。”&lt;/p&gt;&lt;p&gt;　　2025年底来到巴巴多斯后，第八批中国援巴巴多斯医疗队立足当地疾病特点和医疗条件，与当地同行携手诊疗、分享技术，走进社区服务居民。&lt;/p&gt;&lt;p&gt;　　伊丽莎白女王医院是巴巴多斯最大的公立医院，在这里，中国医生与当地同事一起坐诊、查房、讨论病例，探索出多项填补当地空白的新诊疗方案。医疗队队长、心内科医生崔坤带领中巴团队开展了当地首例复杂心血管介入手术，核医学科医生李欢欢与巴方医生顺利完成医院首例唾液腺功能检查，超声科医生肖洋协助医院开展当地首例慢性肝病无创检查……&lt;/p&gt;&lt;p&gt;　　一项项“第一次”，赢得当地医院和同行的认可。伊丽莎白女王医院医疗部主任卡洛斯·蔡斯说，中国医疗队的开创性工作填补了医院多项诊疗空白，为患者提供了更多选择。&lt;/p&gt;&lt;p&gt;　　巴巴多斯一名14岁的国家级体操运动员在备战国际比赛时不慎拉伤腿部肌肉，在当地接受多种治疗后恢复仍不理想。经过中国医疗队几次针灸治疗，该运动员腿部疼痛明显减轻，很快恢复训练，重新走上国际赛场。她的故事经当地媒体报道后引发广泛关注，更多居民开始关注中医。&lt;/p&gt;&lt;p&gt;　　78岁的老人林肯·卡伦德被颈部疼痛困扰了5年，严重时难以转头，左臂抬举受限，夜间无法安睡。中医师牟秋杰为他定制了为期4周的阶梯式康复方案，教他做颈部舒缓操，还细心传授养护要点。4周后，老人疼痛明显减轻。他专门写来感谢信：“中国医疗队是守护我们海岛民众健康的最可靠的白衣卫士。”&lt;/p&gt;&lt;p&gt;　　随着口碑传开，“周五中医日”每期预约爆满。医疗队通过门诊示范和实操教学，帮助当地医护人员学习针灸、拔罐等，已有5名当地医护人员能够辅助医疗队开展相关服务。此外，医疗队还定期进驻两家社区综合诊所，把健康服务送到居民身边。&lt;/p&gt;&lt;p&gt;　　巴巴多斯首席医疗官肯尼斯·乔治说，中国医疗队开创的“周五中医日”和社区义诊，既为常规治疗效果有限的患者提供了新的诊疗选择，又方便偏远社区居民就近就医、获得专业健康指导，切实惠及普通民众。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  程是颉  陈一鸣&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 第八批中国援巴巴多斯医疗队收获当地广泛赞誉—— &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200060&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200060.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200060.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; “最可靠的白衣卫士” &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200060.html#[03版：要闻] “最可靠的白衣卫士”</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 光影为桥，中国故事打动波兰观众</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200061.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 2026波兰“中国电影节”举行—— &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 光影为桥，中国故事打动波兰观众 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  禹丽敏&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　一封跨越山海的家书，牵动着异国观众的心；一段快意恩仇的江湖传奇，点燃银幕前的热情……当中国故事在波兰首都华沙的银幕上徐徐展开，语言和地域的距离悄然拉近，不同文化背景的人们在光影交错间读懂了那份人类共通的情感与温度。&lt;/p&gt;&lt;p&gt;　　2026年是中波建立全面战略伙伴关系10周年。电影作为文化交流的重要载体，不仅为波兰民众了解中国提供了生动窗口，也为两国人民跨越文化差异、增进情感共鸣搭建了桥梁。近日，由中国驻波兰大使馆、中国国家电影局主办，中国电影资料馆和波兰“第九计划”电影发行公司承办的2026波兰“中国电影节”在华沙科学文化宫电影院拉开帷幕。开幕式后，影片《给阿嬷的情书》与观众见面。“这是一部非常感人的电影，有好几次我都忍不住落泪。”波兰观众玛格达莱娜眼眶湿润。在她看来，影片画面优美，情感表达细腻含蓄，因真实自然而格外打动人心，“这部影片印证了人类的情感是共通的”。&lt;/p&gt;&lt;p&gt;　　本届电影节在华沙、克拉科夫和瓦尔卡三地举行，还展映了《镖人：风起大漠》《飞驰人生3》《窗外是蓝星》等中国优秀影片，影片数量和题材品类数均创历届新高。波兰“第九计划”电影发行公司负责人米哈乌·皮瓦特表示，今年电影节注重展现中国电影的多样性，希望让波兰观众看到更多不同类型的中国作品，“既有在中国市场收获高票房的热门影片，也有展现中国航天科技成就的纪录片，还有观众喜爱的武侠题材作品等。”他表示，中国电影工业日趋成熟，整体呈现出丰富多彩的创作面貌。&lt;/p&gt;&lt;p&gt;　　《窗外是蓝星》将镜头对准中国空间站与中国航天员的太空生活，让当地观众有机会透过银幕直观感受中国航天事业的发展，领略中国人探索宇宙、逐梦星辰的精神风貌。“我非常喜爱这部纪录电影！中国在航天科技和新兴产业领域处于世界领先地位，这部电影让我进一步了解到中国神舟飞船从发射到返航的全过程。”观众马特乌什·科瓦尔奇克说，“太空探索是属于全人类的科技探索。”&lt;/p&gt;&lt;p&gt;　　波兰观众伊戈尔·克维亚特科夫斯基对中国文化、历史和武术兴趣浓厚，曾习练武术，这是他第一次观看中国电影。“我很想了解中国电影是如何呈现故事的。”他说，此次观影让他萌生了继续探索中国电影的愿望，如果时间允许，他还将参加电影节期间的其他展映活动。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  禹丽敏&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 2026波兰“中国电影节”举行—— &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200061&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200061.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200061.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 光影为桥，中国故事打动波兰观众 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200061.html#[03版：要闻] 光影为桥，中国故事打动波兰观众</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 做好2027年元旦春节期间正风肃纪工作</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200062.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 中纪委印发通知要求 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 做好2027年元旦春节期间正风肃纪工作 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月26日电  （记者史一棋）日前，中共中央纪委印发《关于做好2027年元旦春节期间正风肃纪工作的通知》，要求各级纪检监察机关做好2027年元旦春节期间正风肃纪工作，强化正风肃纪，营造风清气正节日氛围。&lt;/p&gt;&lt;p&gt;　　通知要求，各级纪检监察机关要把握岁末年初工作特点，坚决整治抓工作敷衍应付、搞总结弄虚作假、新官不理旧账、搞“政绩工程”等问题，坚决防范年底以总结和谋划工作为名随意向基层派任务、要材料，严肃纠治督查检查考核和调研过多过频等现象，督促规范创建示范、达标和评比表彰活动，保障广大干部有更多时间精力抓落实。要聚焦安全生产责任和措施落实，督促各级领导干部强化底线思维，及时纠治执行制度不严格、安全检查搞形式、问题整改走过场等问题，坚决防范重特大事故发生。&lt;/p&gt;&lt;p&gt;　　节日期间“四风”问题易发多发。通知要求，各级纪检监察机关要从严查处违规违纪问题，对违规吃喝、违规收送礼品礼金、违规发放津贴补贴、违规操办宴席借机敛财、公车私用等问题零容忍，着力纠治由商人老板、管理对象和下属安排所谓“家宴”、“家庭式”出游等行为，严查以拜年、走访、聚餐等名义搞串联、跑官要官，深挖党员干部赌博、酒驾醉驾背后的不正之风，深化风腐同查同治。从严落实厉行节约规定，推动各级党政机关坚持过紧日子，进一步规范公务接待、会议培训等活动，严防年底突击花钱。&lt;/p&gt;&lt;p&gt;　　此外，各级纪检监察机关要把群众利益放在第一位，强力整治群众身边不正之风和腐败问题。落实好惠民政策，监督推动养老金、低保金、失业保险金等按时足额发放，加强对特殊困难老年人、残疾人、困境儿童等弱势群体救助帮扶，严查贪污侵占、截留挪用、虚报冒领、吃拿卡要等问题。解决好民众诉求，持续抓好民生领域信访问题化解，督促深化治理农民工欠薪问题，坚决纠治就业、养老、社保、住房、教育、医疗、“三农”等领域漠视侵害群众利益问题，让群众有更多获得感。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 中纪委印发通知要求 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200062&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200062.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200062.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 做好2027年元旦春节期间正风肃纪工作 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200062.html#[04版：要闻] 做好2027年元旦春节期间正风肃纪工作</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 管理更规范  小区添活力（深阅读）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200063.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 多地开展物业服务质量提升行动 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 管理更规范  小区添活力（深阅读） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  史自强  窦  皓  刘洪超&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　物业服务连着万家灯火，是基层社会治理的重要一环。“十五五”规划纲要提出，实施房屋品质提升工程和物业服务质量提升行动。&lt;/p&gt;&lt;p&gt;　　小区公共收益怎样管好用好？老旧小区改造怎么提升物业服务效能？物业企业信用评价体系如何构建？近日，记者在河北、浙江、辽宁进行了探访，看各地如何通过共建共治共享，推动物业服务进一步规范化、精细化，赋能小区治理、增进民生福祉。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;河北衡水&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　公共收益存进专门账户&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　河北衡水市桃城区金域蓝湾小区的公告栏前，一张公示表不时吸引路过的居民驻足。&lt;/p&gt;&lt;p&gt;　　公示表上显示：2025年小区业主共有部位经营收入9.5万余元，经营支出3.6万余元，加上2024年结余的近8000元，到2025年底小区账上共结余6.7万余元。此外，各类大小项收入明细也条理清晰。站在公告栏前，业主李娟说：“公共收益的‘家底儿’晒得一清二楚！”&lt;/p&gt;&lt;p&gt;　　根据民法典规定，建设单位、物业服务企业或者其他管理人等利用业主的共有部分产生的收入，在扣除合理成本之后属于业主共有。然而，这笔钱到底有多少、花到了哪里，在一些小区却不甚明了。&lt;/p&gt;&lt;p&gt;　　衡水市住房和城乡建设局物业管理中心监督科科长王扬介绍，为了让社区治理更透明、更和谐，2025年衡水市出台了试行的住宅小区公共收益管理规定。&lt;/p&gt;&lt;p&gt;　　“按照规定，公共收益可以由物业企业或业委会管理，但必须定期公开、专户存储、独立核算，绝不能和物业费等其他收入混在一起。”金域蓝湾小区物业经理吕帅说。&lt;/p&gt;&lt;p&gt;　　这阵子，吕帅正忙着协调16号楼电梯钢丝绳更换事宜。“小区是十几年前交付的，年头一长，电梯零部件老化问题越来越突出。”吕帅说，这次维修的费用就与小区公共收益紧密相关。&lt;/p&gt;&lt;p&gt;　　衡水市规定，公共收益在扣除合理成本后，结余部分要存入住宅专项维修资金专户，使用时须经业主表决同意。扣除共有部位经营支出后，金域蓝湾小区结余的6.7万余元全部汇入了专户。&lt;/p&gt;&lt;p&gt;　　王扬介绍，为确保这笔钱规范使用，市、县两级物业管理主管部门指导街道办事处（乡镇人民政府）和居（村）民委员会，对公共收益政策执行情况进行日常监管和专项检查，“对未按规定开设专户、未公示、侵占或挪用公共收益的行为，将责令限期整改。逾期不改的，依法依规处罚并公开曝光。”&lt;/p&gt;&lt;p&gt;　　这套规范化的管理制度，也获得了居民的认可。“把‘钱袋子’看紧管好，花在该花的地方，我们业主才放心。”李娟说。&lt;/p&gt;&lt;p&gt;　　截至目前，衡水市主城区已规范物业住宅小区公共收益1086.81万多元，共涉及355个小区。经核查公示扣除合理成本后，其中760.77万元已归集至市住宅专项维修资金专户，用于补充住宅小区业主的维修资金。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;浙江杭州&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　老旧小区迎来智慧物业&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　中午时分，在浙江杭州市西湖区翠苑一区老年食堂，王大爷刚端起餐盘，智能摄像头便认出了他。结合存入后台的老人健康档案和当日菜单，大屏幕随即发出图文并茂的提示：不宜食用海产品，建议食用米饭、番茄炒蛋、芹菜炒肉。&lt;/p&gt;&lt;p&gt;　　点餐窗口上方的屏幕滚动显示着每道菜的营养成分。老人取餐后，收银台自动识别菜品、刷脸扣费，操作十分便捷。&lt;/p&gt;&lt;p&gt;　　翠苑一区始建于1984年，曾存在物业服务偏弱等问题。2022年，小区所在的翠苑街道以老旧小区改造为抓手，全面推进物业改革，引入绿城服务集团统管：一方面，将52个老旧小区优化调整为23个物业管理区域，实现物业全覆盖；另一方面，将老旧小区物业基础运营、民生综合体空间运营、数字化生态运营融为一体，形成智慧化服务阵地。&lt;/p&gt;&lt;p&gt;　　这天，物业管家朱爱英在巡查小区后回到办公室。一块智慧大屏突然弹出预警信息：“独居老人孙阿姨家，马桶水位超24小时未变化。”朱爱英赶紧联系孙阿姨，得知她住到了亲戚家，才长舒一口气。&lt;/p&gt;&lt;p&gt;　　智慧化系统，显著提升了物业服务的覆盖面和效能。朱爱英介绍：“我们开发了‘AI智护’‘孝心车位’等与居民生活息息相关的数字化应用，以科技赋能物业管理。”跟在朱爱英身边学习的新入职物业管家张文鑫表示：“我要尽快成长为熟悉数字系统的复合型管家。”&lt;/p&gt;&lt;p&gt;　　采用智慧化系统，增加的开销如何覆盖？“通过控制管理成本、规范物业收费、提高增值收入，物业运营基本实现收支平衡。”绿城物业翠苑街道项目经理刘士锦表示。&lt;/p&gt;&lt;p&gt;　　近年来，杭州市持续推广老旧小区物业服务模式改革，目前已覆盖25个社区约353万平方米的住宅面积，服务人口约18万人。&lt;/p&gt;&lt;p&gt;　　&lt;strong&gt;辽宁大连&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　物业信用有了评价体系&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　“打开手机，就能查询物业信用评价，靠不靠谱一看就知道。”在辽宁大连市马栏街道幸福社区，居民小王拿出手机，演示“大连物业信用查询”应用程序的操作方法。&lt;/p&gt;&lt;p&gt;　　手机屏幕上，物业企业的信用等级、服务评分、过往奖惩等信息清晰明了，居民还能随时对物业日常服务打分评价。&lt;/p&gt;&lt;p&gt;　　近年来，大连市出台相关办法管理物业企业、项目经理的信用信息，并明确不良行为记分规则，构建起评价体系，建立信息化档案，定期开展信用等级评定、公示，为建设单位、业委会选聘物业提供可靠参考。&lt;/p&gt;&lt;p&gt;　　此外，大连市建立执法下沉联动机制，在各住宅小区公示物业服务事项清单和相关部门电话，将行政处罚及企业不良信息纳入物业诚信体系，形成监管合力。&lt;/p&gt;&lt;p&gt;　　“信用档案是企业的‘生命线’。”大连铁龙物业管理有限公司相关负责人表示，规范化的评价体系让企业更加重视口碑与服务。&lt;/p&gt;&lt;p&gt;　　除了以信用评价为“标尺”规范物业服务，大连市还以协商平台为“圆桌”凝聚共治力量。&lt;/p&gt;&lt;p&gt;　　“小区的事，得一起商量着办。”在甘井子区南关岭街道姚宏社区“邻里议事会”现场，居民代表李阿姨开门见山。议事厅里，居民代表、物业负责人、网格员围坐一圈，就小区环境卫生、设施维护等事宜畅所欲言。&lt;/p&gt;&lt;p&gt;　　大连市健全“双向进入、交叉任职”机制，推动符合条件的社区“两委”成员兼任业主委员会成员，居委会、业委会成员兼任物业服务项目质量总监，鼓励业委会和物业企业党组织负责人参与社区治理，形成社区、物业、业委会协同共治格局。&lt;/p&gt;&lt;p&gt;　　物业连着社区，服务惠及民生。如今，大连市2600多个新旧住宅小区实现有序治理，为城市基层治理现代化持续注入动力。&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　本期统筹：韩春瑶&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  史自强  窦  皓  刘洪超&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 多地开展物业服务质量提升行动 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200063&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200063.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200063.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 管理更规范  小区添活力（深阅读） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200063.html#[04版：要闻] 管理更规范  小区添活力（深阅读）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 暖“心”角，服务实实在在（新就业群体的巾帼风采）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200064.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 深圳为女性新就业群体开辟休息空间 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 暖“心”角，服务实实在在（新就业群体的巾帼风采） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  洪秋婷&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　冬日午后，广东深圳市福田区货拉拉物流有限公司门口，50岁的货运女司机杨海莲卸完货后，走进了屋里的暖“心”角。&lt;/p&gt;&lt;p&gt;　　这个暖“心”角，是深圳面向女性新就业群体设立的。它以粉色的墙面、家具为基调，布置活泼又温馨。&lt;/p&gt;&lt;p&gt;　　杨海莲为自己泡上一杯玫瑰花茶，落座休息。“平时想歇口气的话，只能在车里将就。现在有了这块休息空间，就像有了一片小家园。”&lt;/p&gt;&lt;p&gt;　　5年前，杨海莲和丈夫从黑龙江来到深圳打工。起初丈夫在外跑货运，杨海莲操持家务，遇上订单忙的时候也搭把手。为了多一份收入，杨海莲在3年前考了驾照，也成为一名货车司机。&lt;/p&gt;&lt;p&gt;　　杨海莲说，和她一样跑货运的女司机不少，她所在的微信群里就有200多人，大家经常在暖“心”角碰面，自己也认识了不少朋友。&lt;/p&gt;&lt;p&gt;　　“工作中，我们希望能有个地方歇歇脚、放松一下。”杨海莲道出自己和许多女同事的心声。&lt;/p&gt;&lt;p&gt;　　在广东，深圳等城市里集聚了大量的女性新就业形态劳动者。针对她们的现实需求，《广东省妇联娘家人暖“新”三年行动实施方案（2025—2027年）》于2025年7月发布，暖“心”角建设随之铺开。&lt;/p&gt;&lt;p&gt;　　今年，杨海莲和姐妹们期盼的休息空间如愿落地，把贴心服务送到了身边。在暖“心”角，扫码便可查询服务清单。“柜子里常备卫生巾、医疗包、消毒纸巾等物品。”福田区梅林街道妇联主席张雪芸介绍，如果人在外面跑货运，还可通过“她阵地”小程序搜索附近的暖“心”角。&lt;/p&gt;&lt;p&gt;　　福田区妇联累计建成暖“心”角109个，将范围拓展至重点商圈、产业园区、城市综合体等场所，实现对10个街道、92个社区的全覆盖。&lt;/p&gt;&lt;p&gt;　　除了基础的便民服务，暖“心”角还为女性新就业群体打造特色服务，切实化解她们在工作和生活中遇到的难题。聚焦货运女司机的岗位需求，暖“心”角组织开展技能培训，“教练围绕交通规范、货物搬运等内容进行讲解，指出平时操作中容易出现的问题，还会分享很多实用技巧。”杨海莲说，“持续学习之后，我的业务能力有了明显提升，接单、送货也更熟练了。”&lt;/p&gt;&lt;p&gt;　　穿梭在深圳的大街小巷，杨海莲也亲眼见证了暖“心”角的不断升级，“有的配套了创客咖啡厅、多功能活动厅，有的开设了丰富多样的特色课程。大家顺路碰到，就能参与各种活动，收获很多。”&lt;/p&gt;&lt;p&gt;　　截至目前，深圳依托社区党群服务中心、妇女之家等场所建成暖“心”角730个。一项项暖心举措，让方寸空间成为女性新就业群体的温暖“娘家”。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  洪秋婷&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 深圳为女性新就业群体开辟休息空间 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200064&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200064.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200064.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 暖“心”角，服务实实在在（新就业群体的巾帼风采） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200064.html#[04版：要闻] 暖“心”角，服务实实在在（新就业群体的巾帼风采）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 四川加力夯实农业农村现代化基础</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200065.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 四川加力夯实农业农村现代化基础 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  王明峰  宋豪新&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　整机宽仅1.2米，搭个梯子，就能下田。“眼下，我们利用耕田机翻耕冬闲田，提前做好春耕准备。”四川达州市达川区桥湾镇永睦村党总支书记李映喜说，“现在，‘巴掌地’也能种出‘吨粮田’。”&lt;/p&gt;&lt;p&gt;　　曾经，这里长期“无机可用、有机难用”。“四川七成多耕地位于丘陵山区，农机化水平低于平原地区。”四川省农业农村厅农机化处处长周杉介绍，四川全力实施“天府良机”三年行动，安排2.25亿元开展38项装备技术创新攻关，从无到有打造达州丘陵山区现代农机装备产业园及中试熟化基地。&lt;/p&gt;&lt;p&gt;　　2023年7月，习近平总书记在四川考察时指出：“要在产业发展、乡村建设、乡村治理等方面，聚焦群众反映强烈、能抓得住、抓几年就能见到成效的几件事，集中资源，加快突破，形成标志性成果。”&lt;/p&gt;&lt;p&gt;　　牢记习近平总书记殷殷嘱托，四川深入学习运用“千万工程”经验，在推进乡村全面振兴上持续发力、补齐短板，办成一批顺民意、惠民生的好事实事，加力夯实农业农村现代化基础。&lt;/p&gt;&lt;p&gt;　　补齐农产品加工短板，农业基础更加稳固——&lt;/p&gt;&lt;p&gt;　　切片、制浆、精炼、成型……在眉山市青神县斑布健康竹产业园，依托生物质精炼技术，原竹实现“全竹利用”。&lt;/p&gt;&lt;p&gt;　　“一根竹，卖全球。随着产业链向高端延伸，我们的本色竹浆纸、可降解餐盒等产品，销往50多个国家和地区。”青神县林业和园林局党组书记、局长葛亚飞介绍，全县竹产业综合产值超100亿元，带动2万人稳定就业。&lt;/p&gt;&lt;p&gt;　　四川是农业大省，但因加工环节薄弱，产品附加值不高，全省农产品加工业产值与农业总产值比低于全国平均水平。&lt;/p&gt;&lt;p&gt;　　“四川农业由‘大’变‘强’，必须补齐精深加工短板，促进农业增效、农民增收。”四川省农业农村厅厅长罗振华介绍，近年来，四川大力发展现代农业，提高农业综合生产能力和质量效益，将农产品精深加工纳入17条重点产业链。&lt;/p&gt;&lt;p&gt;　　建设宜居宜业和美乡村，农村地区更加繁荣——&lt;/p&gt;&lt;p&gt;　　成都市郫都区唐昌镇战旗村，灰瓦白墙的民居清新雅致。研学孩童穿行坊巷、体验非遗，感受乡土之美。&lt;/p&gt;&lt;p&gt;　　一手抓特色产业发展，一手抓村容村貌整治，战旗村成长为远近闻名的乡村振兴样板村。&lt;/p&gt;&lt;p&gt;　　看产业。酿酒坊、醪糟坊、酱油坊、豆瓣坊……冬日，漫步乡村十八坊，空气里弥漫着浓郁的香味。以传统工坊为基础，汇聚全省非遗技艺，战旗村打造的这一沉浸式乡村消费新场景，已成为城郊热门旅游目的地。&lt;/p&gt;&lt;p&gt;　　“聚焦现代农业、农副产品加工、休闲旅游和研学培训等领域，推动农商文旅融合，促进乡村发展，带动村民就业。”村党委书记易奉阳介绍，截至2025年，村集体资产达1.2亿元。&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　看村容。产业强，人气旺，村容村貌如何维护？战旗村依托新时代文明实践站，打造文明实践积分超市，“村民参与公共环境整治、自家庭院美化，都能攒积分，积极性被充分激发出来。”易奉阳说。&lt;/p&gt;&lt;p&gt;　　透过战旗村，瞥见四川和美乡村新图景。深入实施农村现代生活条件补短板工程，四川着眼城乡融合发展扎实推进乡村建设，力争用5年时间把70%以上的行政村建成宜居宜业和美乡村。&lt;/p&gt;&lt;p&gt;　　不断拓展增收渠道，农民生活更加红火——&lt;/p&gt;&lt;p&gt;　　绵阳市安州区花荄镇九合村，果香四溢。趁着厂里休息，村民何怀德和妻子李兴碧正麻利地采摘自家果园的果冻橙。“现在能挣两份钱，日子越过越有盼头！”何怀德笑意盈盈。&lt;/p&gt;&lt;p&gt;　　2018年，村里发展柑橘产业，何怀德不仅进了柑橘加工厂务工，自家还种植了25亩果树。&lt;/p&gt;&lt;p&gt;　　“月月有工资，自家果园还能带来不少收入。”算起“增收账”，何怀德喜上眉梢，“钱袋子实打实鼓了！”&lt;/p&gt;&lt;p&gt;　　如今，九合村农民人均可支配收入达3.3万元。像何怀德一样的普通农户，正奔向更加红火的生活。&lt;/p&gt;&lt;p&gt;　　四川把增加农民收入作为“三农”工作的中心任务，挖掘农业全产业链增收潜力，建立健全联农带农机制。据统计，2025年全省农村居民人均可支配收入22494元，比上年增长5.6%；农村居民人均消费支出19818元，增长5.0%。&lt;/p&gt;&lt;p&gt;　　奋进“十五五”，四川正以更大力度、更实举措持续筑牢农业农村发展基础，扎实推进乡村全面振兴，为谱写中国式现代化四川新篇章提供坚实支撑。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  王明峰  宋豪新&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200065&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200065.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200065.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 四川加力夯实农业农村现代化基础 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200065.html#[04版：要闻] 四川加力夯实农业农村现代化基础</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 图片报道</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200066.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 图片报道 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/8663df0e-4e35-4cc1-8c4d-0ee918742350.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p&gt; 　　12月26日，安徽合肥市庐江县万山镇闸山滑雪场开板，吸引游客到此乐享雪趣。&lt;/p&gt;&lt;p&gt;　　巢志斌摄（影像中国） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200066&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200066.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200066.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 图片报道 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200066.html#[04版：要闻] 图片报道</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 甘肃筑牢国家西部生态安全屏障</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200067.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 甘肃筑牢国家西部生态安全屏障 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  徐红梅  王锦涛  曾亦辰&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　巍巍祁连，雪豹正在“回归”。&lt;/p&gt;&lt;p&gt;　　“这样的画面过去罕见，如今越来越多。”12月上旬，甘肃祁连山国家级自然保护区管护中心寺大隆自然保护站工作人员何长明，在回收野外监测红外相机时收获一段“惊喜”：雪后碎石坡上，一只成年雪豹在坡顶缓步踱行，其身前两只幼豹追逐扑闹，灵动天真。&lt;/p&gt;&lt;p&gt;　　从难觅踪迹到频频入镜，雪豹归来，映照生态之变、发展之变。&lt;/p&gt;&lt;p&gt;　　2024年9月，习近平总书记在甘肃考察时强调：“统筹推进山水林田湖草沙一体化保护和系统治理，筑牢国家西部生态安全屏障。”&lt;/p&gt;&lt;p&gt;　　深入贯彻落实习近平总书记重要指示精神，甘肃扎实推动黄河流域生态保护和高质量发展，促进祁连山生态环境保护从“由乱到治”向“由治及美”跃升，坚定不移走生态优先、绿色发展之路。&lt;/p&gt;&lt;p&gt;　　筑牢屏障，织密系统管护网络。&lt;/p&gt;&lt;p&gt;　　祁连山北麓，九个泉生态治理区，护林员对准云杉病害部位拍照上传，“智慧祁连山平台”汇总分析，管护中心及时掌握林区动态。&lt;/p&gt;&lt;p&gt;　　遥感卫星天上看、无人机群空中拍、管护人员地上查、智慧平台网上管，立体化管护助力祁连山生态环境持续向好。对比2017年，2025年祁连山国家级自然保护区植被显著改善区域占总面积41.05%，植被指数、植被覆盖度增幅分别达11.67%、10.24%。&lt;/p&gt;&lt;p&gt;　　山林有立体管护，河湖有协同守护。“兰州现有各级河长1388名，巡河护河员和河湖管护志愿者1548名。”兰州市水务局局长王斌说，依托“智慧黄河平台”，26座水质自动监测站、397套视频监控，全天候盯守150多公里的黄河兰州段。&lt;/p&gt;&lt;p&gt;　　从设立祁连山林区法院、林区检察院，到出台《甘肃省筑牢国家西部生态安全屏障行动方案》；从河西走廊边缘筑起1482公里“绿色长城”，到黄河甘肃段干流出境断面水质连续10年稳定保持Ⅱ类，甘肃全面守护陇原青绿底色。&lt;/p&gt;&lt;p&gt;　　统筹兼顾，走好协同共生之路。&lt;/p&gt;&lt;p&gt;　　全长约105.5公里的合赛高速公路，整体施工进度已逾90%，是西部陆海新通道中连接甘青川三省的骨干路段。尕海则岔国家级自然保护区，是这条公路的必经之处。&lt;/p&gt;&lt;p&gt;　　“为保全山体草甸，为牧民转场、野生动物迁徙留出通道，全线桥隧比达35%，是同地形高速公路平均水平的2倍多。”中交公路规划设计院有限公司副总工程师柳俊杰说。&lt;/p&gt;&lt;p&gt;　　以生态“含绿量”，提升发展“含金量”。地处张掖市的山丹马场，全域52.56%的面积划入祁连山国家公园。“2019年以来，累计投入2.75亿元实施生态保护修复工程，不少珍稀动物重现踪迹。”中农发山丹马场有限责任公司总经理钱述华介绍，今年前三季度马场游客量达12.5万。&lt;/p&gt;&lt;p&gt;　　统筹发展与保护，“十四五”时期，甘肃划定生态保护红线面积1254.51万公顷，占国土面积的29.46%；深入开展“三线一单”符合性查询分析，提前指导企业优化选址、规避问题，实现从“被动应对”到“主动管控”。&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　因地制宜，激活生态富民动能。&lt;/p&gt;&lt;p&gt;　　横亘在巴丹吉林沙漠和腾格里沙漠之间的青土湖，曾干涸半个多世纪，如今碧波荡漾。&lt;/p&gt;&lt;p&gt;　　“生态好才有产业旺，梭梭缚住黄沙，肉苁蓉寄生梭梭，治沙、致富两不误。”在民勤县青土湖肉苁蓉种植基地，负责人何德荣说，“今年基地产量200吨，产值超300万元。”&lt;/p&gt;&lt;p&gt;　　沙海“添绿”又“生金”。武威市建成民勤苏武沙漠大景区等一批旅游景点，实现沙漠旅游综合收入17亿元；张掖市发展优质梨、杏、葡萄、红枣等特色经济林44万亩，2025年实现年产值9.5亿元……甘肃已发展沙产业企业、基地100多家，涉沙农民合作社2100多家。&lt;/p&gt;&lt;p&gt;　　向“风光”要收益。在敦煌光电博览园，100兆瓦熔盐塔式光热电站年发电量约2.2亿千瓦时，可减少二氧化碳排放约12万吨。不远处的连片光伏方阵通过板上发电、板下种植、治沙改土，让瀚海戈壁变身成为新能源“蓝海”。&lt;/p&gt;&lt;p&gt;　　酒泉市建成全国最大的陆上风电装备制造产业基地，张掖市成为西北地区首个林业和草原碳汇项目均开发成功的市州，金昌市做强新能源及新能源电池等千亿元级产业集群……以产业生态化和生态产业化为主体的生态经济体系，正为甘肃绿色转型、高质量发展注入不竭动力。&lt;/p&gt;&lt;p&gt;　　牢记嘱托，甘肃持续书写统筹推进山水林田湖草沙一体化保护和系统治理的新篇章，不断夯实国家西部生态安全屏障，在绿色转型之路上稳步前行、久久为功，为美丽中国建设贡献力量。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  徐红梅  王锦涛  曾亦辰&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200067&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200067.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200067.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 甘肃筑牢国家西部生态安全屏障 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200067.html#[04版：要闻] 甘肃筑牢国家西部生态安全屏障</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 为健康中国建设贡献中医力量</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200068.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 为健康中国建设贡献中医力量 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  武少民  白剑峰&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　中医药学是中华民族的伟大创造，是中国古代科学的瑰宝，也是打开中华文明宝库的钥匙。&lt;/p&gt;&lt;p&gt;　　今年10月，习近平总书记在全国卫生与健康大会上指出：“健全中医药传承创新发展机制，强化中西医协同融合。”殷殷嘱托，饱含厚望。&lt;/p&gt;&lt;p&gt;　　党的十八大以来，以习近平同志为核心的党中央高度重视中医药发展，把中医药工作摆在更加突出的位置。2019年10月，《中共中央国务院关于促进中医药传承创新发展的意见》印发，对中医药传承创新发展作出系统部署。&lt;/p&gt;&lt;p&gt;　　目前，我国建成世界上规模最大的传统医药体系，融预防、治疗、康复于一体的中医药服务体系不断完善，中医药的独特优势进一步彰显。截至2025年底，全国中医类医疗卫生机构达到11.2万余个，中医类总诊疗人次达到18.5亿；全国中医药卫生人员达到123.6万人，优质高效的中医药服务体系持续完善，更加贴近群众。古老的中医药焕发勃勃生机，绽放璀璨光芒。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　健全中医药传承创新发展机制&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　在健康中国建设的全局中，中医药的分量举足轻重。新时代卫生与健康工作方针明确“中西医并重”，“十五五”规划纲要提出“推进中医药传承创新”。&lt;/p&gt;&lt;p&gt;　　以法治固根本，千年瑰宝的保护传承有了更坚实的依托——&lt;/p&gt;&lt;p&gt;　　2017年7月1日，我国第一部关于中医药的综合性、全局性、基础性法律——《中华人民共和国中医药法》正式施行。从中医诊所备案管理，到中医医术确有专长人员医师资格考核；从中医药传统知识保护，到中医药人才培养，一系列制度安排回应发展所需。目前，30个省份出台中医药条例，70余部地方中医药法规有效实施。&lt;/p&gt;&lt;p&gt;　　以政策强支撑，中医药振兴发展的蓝图转化为系统推进的行动——&lt;/p&gt;&lt;p&gt;　　国务院办公厅相继印发《关于加快中医药特色发展的若干政策措施》《“十四五”中医药发展规划》《中医药振兴发展重大工程实施方案》等重要文件。今年7月，经国务院批复同意，国家中医药局、国家发展改革委联合印发《中医药振兴发展“十五五”规划》。&lt;/p&gt;&lt;p&gt;　　一纸经方传千年，一脉药香越古今。&lt;/p&gt;&lt;p&gt;　　2021年5月，习近平总书记来到河南省南阳市医圣祠，了解张仲景生平和对中医药发展的贡献。&lt;/p&gt;&lt;p&gt;　　如今，医圣祠已融入医圣文化园，吸引着中医药爱好者参访。医圣祠旁的仲景书院，是南阳传承仲景学术思想的人才培养高地。更加现代、多元的方式，书写着新时代的“杏林春暖”。&lt;/p&gt;&lt;p&gt;　　中医药的深厚积淀，既珍藏于历代典籍中，也凝结在代代相传的诊疗经验与技术方法里。守护这份宝贵遗产，不仅要保存文献、留住技艺，更要读懂其中的医学智慧，让传承有根基、创新有源泉。&lt;/p&gt;&lt;p&gt;　　《中华医藏》整理编纂持续推进，已成书344册；《天回医简》等重要文献整理出版；28个单位建设中医药古籍数据库，“国家中医药古籍数字图书馆”体验版上线开放，让古老智慧在数字时代焕发新生。311个全国老药工传承工作室，为中药知识和技艺的传承搭建平台。&lt;/p&gt;&lt;p&gt;　　既坚守中医药的“根”和“魂”，又运用现代科技推进中医药创造性转化、创新性应用。当传统医药搭上数字快车，古老的岐黄之术迎来哪些“蝶变”？&lt;/p&gt;&lt;p&gt;　　——广东省中医院不仅把名老中医经验、中医药特色疗法和中医适宜技术传承好，还通过人工智能深度学习名老中医真实病历、专著、文献等海量数据，构建起覆盖多学科的名老中医辅助诊疗大模型矩阵，让名老中医的经验“活起来”。&lt;/p&gt;&lt;p&gt;　　——中国中医科学院广安门医院研发“广医·岐智”中医大模型，基于数百万份病例训练，辅助医生规范书写中医医案，准确率超90%，节省约70%文书书写时间。&lt;br/&gt;&lt;/p&gt;&lt;p&gt;　　据不完全统计，我国目前开发的中医大模型已经超过100个，涵盖针灸、本草、临床诊疗、培训教育、科学研究、标准制定等多个细分领域。&lt;/p&gt;&lt;p&gt;　　建设粤港澳大湾区“中医药高地”，是推动中医药“出海”的重大制度创新。澳门澳邦药厂有限公司于2017年入驻粤澳合作中医药科技产业园，“马交牌千里追风油”成为“澳门注册+横琴生产”模式首个成功落地项目。截至今年8月，已有9家企业共81款产品成功获得“澳门监造”“澳门监制”“澳门设计”相关标志。&lt;/p&gt;&lt;p&gt;　　实施“新时代神农尝百草”行动，加强全球药用植物资源的发掘利用，加快推进中医药“走出去”步伐，服务全球，造福人类。&lt;/p&gt;&lt;p&gt;　　传承不泥古，创新不离宗。传承精华，中医药发展源远流长；守正创新，中医药发展清流激荡。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　强化中西医协同融合&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　中医和西医，各有所长、各具特色。拆除中西医之间的藩篱，促进传统医学和现代医学更好协同融合，是满足人民群众多元健康需求、应对复杂健康挑战的应有之义。&lt;/p&gt;&lt;p&gt;　　在北京协和医院，中西医协同联合门诊、多学科协作会诊、中西医联合查房正是破壁之道。近日，中医科医生与风湿免疫科医生出现在同一个诊室。经过一番问诊，两名医生共同为一名患者制定中药、针灸、西药联合的治疗方案。目前，该院开设风湿免疫病、睡眠障碍、糖尿病“三师共管”、老年病、健康体重管理等13个中西医协同联合门诊，全年服务患者1万余人次，显著提升了患者就医体验。&lt;/p&gt;&lt;p&gt;　　四川大学华西医院主动拥抱中医药，针对急性胰腺炎这个困扰全球医学界的危重症，推出中西医协同治疗方案，使重症急性胰腺炎的病死率大幅下降。2022年，华西医院中医科牵头整合消化内科、胰腺外科、重症监护室等科室，成立实体化、独立建制的胰腺炎中心，从组织构架层面为学科的融合发展奠定坚实基础。&lt;/p&gt;&lt;p&gt;　　中西医优势互补、协同融合，为维护人民健康增添有力保障。截至2025年底，全国96.26%的二级以上公立综合医院设置中医类临床科室；重大疑难疾病中西医临床协作持续开展；62家中西医协同旗舰医院和559个中西医协同旗舰科室遴选出炉，共同打造中西医协同示范标杆。&lt;/p&gt;&lt;p&gt;　　事业兴衰，关键在人。“西学中”即西医学习中医，是我国独具特色的医学人才培养模式，培养出一批学贯中西的名医大家，产出了中西医结合治疗急腹症、急性早幼粒白血病等一大批重要临床成果。今年，我国重点培养3200名“西学中”骨干人才，力争突破更多临床难题。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　让群众在家门口看中医&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　2015年2月15日，习近平总书记在调研陕西西安市雁塔区电子城街道二〇五所社区一家中医馆时指出：“很多患者喜欢看中医，因为副作用小，疗效好，中草药价格相对便宜。像我自己也喜欢看中医。”&lt;/p&gt;&lt;p&gt;　　如今，这里已有20余项中医药适宜技术服务，大医院专家轮流坐诊，居民在家门口就能得到更周全的照护。86岁的李奶奶是这里的常客。她来馆里做推拿，跟着医生学经络、认穴位，再把养生知识分享给邻居。中医药服务，已融入她的日常生活。&lt;/p&gt;&lt;p&gt;　　小小中医馆，连着大民生。2015年，全国基层医疗卫生机构中医馆只有3000余个。如今，这一数字增加到4.2万个，在社区卫生服务中心、乡镇卫生院基本实现全覆盖。&lt;/p&gt;&lt;p&gt;　　一张融预防、治疗和康复于一体的中医药服务网络覆盖城乡，夯实了健康中国的根基。群众看中医，不必都往大医院跑；适宜的中医药服务，在家门口触手可及。&lt;/p&gt;&lt;p&gt;　　上午9点，四川遂宁市蓬溪县普安村，55岁的村医张太国拎起医疗箱，跨上电动车，拐进村道尽头的小巷。几名村民迎上前去，排队等着拔罐、量血压。张家三代行医，都是中医。张太国干了37年，村里每个老患者的病史和用药，他都记得清清楚楚。&lt;/p&gt;&lt;p&gt;　　在遂宁市，像张太国这样的基层中医药服务者正是覆盖市县乡村四级中医药服务网的一个个“神经末梢”。从村卫生室的针灸拔罐，到乡镇中医馆的康复理疗，再到市治未病中心的体质辨识与健康干预，这张网越织越密，把“简、便、验、廉”的中医药服务送到了群众家门口。&lt;/p&gt;&lt;p&gt;　　步履不停，前景可期。《中医药振兴发展“十五五”规划》提出，到2030年，覆盖全民和全生命周期的中医药服务体系更加健全，中医药防治重大疾病取得新突破，基层服务提质升级，基础研究能力大幅提升，中药产业创新创造力大幅增强，中医药文化与国际影响力进一步提升，中医药振兴发展迈上新台阶，实现人人享有中医药服务。&lt;/p&gt;&lt;p&gt;　　…………&lt;/p&gt;&lt;p&gt;　　树高千尺，根植沃土。中医药是5000多年中华文明的结晶。传承创新发展中医药，关乎中华文明的薪火相传，关乎亿万人民的健康福祉。把老祖宗留给我们的中医药宝库保护好、传承好、发展好，是历史的选择，更是时代的要求。&lt;/p&gt;&lt;p&gt;　　奋楫扬帆风正劲，乘势而上谱新篇。古今传承、历久弥新的中医药，必将为健康中国建设取得决定性进展贡献更大力量。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  武少民  白剑峰&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200068&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200068.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200068.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 为健康中国建设贡献中医力量 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200068.html#[04版：要闻] 为健康中国建设贡献中医力量</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：港澳台侨] 更好融入和服务国家发展大局</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200080.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 更好融入和服务国家发展大局 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　12月21日，习近平主席分别会见来京述职的香港、澳门特别行政区行政长官李家超、岑浩辉。&lt;/p&gt;&lt;p&gt;　　今年是“十五五”开局之年，“十五五”规划纲要明确提出“支持港澳更好融入和服务国家发展大局”。主动对接国家“十五五”规划，香港编制实施首个五年规划、澳门编制实施“三五”规划，一年来，香港由治及兴的良好局面进一步巩固，澳门各项事业持续进步。&lt;/p&gt;&lt;p&gt;　　紫荆绽放，莲花灼灼。本版聚焦香港、澳门2026年锐意进取的坚实步伐，讲述港澳更好融入和服务国家发展大局的万千气象与壮阔图景。&lt;/p&gt;&lt;p&gt;　　——编  者 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200080&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200080.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200080.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 更好融入和服务国家发展大局 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200080.html#[05版：港澳台侨] 更好融入和服务国家发展大局</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：港澳台侨] 香港由治及兴的良好局面进一步巩固（香江在线）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200081.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 编制发布首个五年发展规划、国际竞争力不断增强—— &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 香港由治及兴的良好局面进一步巩固（香江在线） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  王  尧  陈  然&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　香港城市风貌。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　郭  跃摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/9baf9dca-74a9-4cec-ad51-c51ee4f4616f.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　在香港科学园举办的“2027 WAIC HONG KONG全球启新盛会”上，人形机器人在表演书法。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　陈龙熙摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/de863f79-90a1-433f-8baf-19634901ad40.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　香港尖沙咀，海风拂过星光大道。近处旅客的欢笑声，远处港交所的掌声与锣声、北部都会区工地机器的轰鸣声……汇成香港2026年的交响。&lt;/p&gt;&lt;p&gt;　　一年来，香港特区政府全面准确贯彻“一国两制”方针，坚定维护国家主权、安全、发展利益，坚持和完善行政主导，提升依法治理效能，编制发布首个五年发展规划，着力破解经济民生难题，不断增强香港国际竞争力，香港由治及兴的良好局面进一步巩固。&lt;/p&gt;&lt;p&gt;　　香港特区行政长官李家超表示，特区政府将以香港首个五年规划为蓝图，以年度施政报告推动落实，更好对接国家“十五五”规划，充分发挥“一国两制”制度优势，以长远谋全局、以改革促发展，让发展成果更好惠及市民，在服务强国建设、民族复兴伟业中展现担当、作出贡献，不断开创“一国两制”事业高质量发展新局面。&lt;/p&gt;&lt;p&gt;　　擘画蓝图  谋定长远&lt;/p&gt;&lt;p&gt;　　2026年2月4日，立春。&lt;/p&gt;&lt;p&gt;　　香港会展中心，新春团拜会。香港特区行政长官李家超宣布，将领导整个特区政府不同政策局和部门，主动对接“十五五”规划框架，并首次制定香港的五年规划。&lt;/p&gt;&lt;p&gt;　　超百场咨询会、上万份意见建议……行政立法协同，广泛听取社会各界意见。9月16日，约6万字、涵盖105项核心发展指标、覆盖香港经济社会全领域的系统性中长期发展蓝图出炉，与同日发布的2026年施政报告搭建起“长远谋篇、年度落地”的治理新框架。&lt;/p&gt;&lt;p&gt;　　香港的未来，来自更好融入和服务国家发展大局的清醒与坚定。&lt;/p&gt;&lt;p&gt;　　五年蓝图，如何变为现实？&lt;/p&gt;&lt;p&gt;　　向北看，是地理方向，也是发展方向。&lt;/p&gt;&lt;p&gt;　　北部都会区（以下简称“北都”），香港发展新引擎，也是深度参与粤港澳大湾区建设、更好融入和服务国家发展大局的重要平台。&lt;/p&gt;&lt;p&gt;　　11月，香港特区立法会三读通过《北部都会区发展条例草案》，为落实香港首个五年规划中的北都发展开启良好篇章。未来5年，北都目标产出900公顷熟地，其中约400公顷为产业用地；9个新发展区规划工作力争在年底前陆续启动，其中4个已进入建造阶段。&lt;/p&gt;&lt;p&gt;　　元朗公路（蓝地至唐人新村）一带，道路扩阔工程全速建设；新田科技城施工现场，工程人员正在为地下管线铺设忙碌作业。河套做研发，沙岭供算力，大学城育人才……北都这片热土，涌动着无限机遇。&lt;/p&gt;&lt;p&gt;　　聚势赋能  百业争先&lt;/p&gt;&lt;p&gt;　　6月26日，香港金融大会堂，掌声锣声交织。6家企业与1只交易所买卖基金（ETF）同日挂牌。一天内，7家上市主体合计募资超190亿港元。&lt;/p&gt;&lt;p&gt;　　一组组数字，照见香港魅力、创新活力和世界信心。3月，《全球金融中心指数》报告显示，香港继续位居全球第三、亚太区第一；5月，波士顿咨询公司《2026年全球财富报告》显示，香港成为全球最大跨境财富管理中心；6月，瑞士洛桑国际管理发展学院《2026全球竞争力报告》显示，香港全球竞争力排名升至第二；前三季度，香港首次公开招股集资额排名全球第二。&lt;/p&gt;&lt;p&gt;　　12月15日，香港特区政府公布，2026年香港本地初创企业数目增至5654间，母公司设于内地和海外的驻港公司数目增至11810间，数量均创历史新高，反映全球企业对香港营商环境的信心。&lt;/p&gt;&lt;p&gt;　　人气旺，商气聚。巴塞尔艺术展、香港国际七人榄球赛……全港上半年超130项盛事吸引约175万名旅客参与，带来约58亿港元消费额；全年活动预计创造近120亿港元消费额。&lt;/p&gt;&lt;p&gt;　　香港“亚洲盛事之都”名片，一次次被点亮。香港旅游发展局12月14日公布，今年前11个月访港旅客逾5000万人次，同比增长12%，超去年全年。&lt;/p&gt;&lt;p&gt;　　千帆竞发，百业向荣。2026年前三季度，香港实质本地生产总值同比增长5.1%，为5年来同期最快增速。&lt;/p&gt;&lt;p&gt;　　发展成果  惠及民生&lt;/p&gt;&lt;p&gt;　　发展红利看得见、摸得着。元朗攸壆路简约公屋，一家四口曾蜗居于劏房的蒋先生感慨万千：“女儿有了书桌，放学后还能与伙伴一起在楼下骑单车。”&lt;/p&gt;&lt;p&gt;　　从“有瓦遮头”到住得更舒适，是特区政府持续推进住房政策的着力点。全港约2.98万个单位简约公屋已落成，与此同时，加快公营房屋建设，优化公屋编配和轮候安排，截至9月底，公屋综合轮候时间降至4.4年，创10年新低。&lt;/p&gt;&lt;p&gt;　　政策力度，不断化作生活温度——&lt;/p&gt;&lt;p&gt;　　特区政府自2023年推出“新生婴儿奖励金”计划，向符合资格家庭发放每名婴儿2万港元现金奖励；2026年施政报告宣布将计划延长3年，并将今年9月16日起在港出生的第二名或以后子女的奖励金提高至3万港元。截至10月底，已向超过8.1万名申请人发放奖励金，累计约16.22亿港元。&lt;/p&gt;&lt;p&gt;　　今年1月，香港推出公营医疗收费改革，旨在减轻市民医疗负担。截至9月底，获得全额医疗费用减免的人数超25万。&lt;/p&gt;&lt;p&gt;　　明亮的联检大厅里，自助通道快速核验证件，车辆沿专用通道有序通行……新皇岗口岸自10月12日启用以来，日均旅客通关量约9万人次，周末平均每日达到15万人次。&lt;/p&gt;&lt;p&gt;　　广深港高铁香港段持续拓展服务网络，12月28日起新增21个直达内地站点，直达内地站点将增至135个，青岛、济南等地将与香港高铁直达。香港市民出行更便利，往来内地更方便。&lt;/p&gt;&lt;p&gt;　　内联外通  拥抱世界&lt;/p&gt;&lt;p&gt;　　10月，第三十三届亚太经济合作组织（APEC）财长会在香港举行。这场国际会议，成为香港展示自身优势、深化国际交流合作的重要平台。&lt;/p&gt;&lt;p&gt;　　背靠祖国、联通世界，香港发挥“超级联系人”和“超级增值人”作用，在国家与世界之间搭建交流合作的桥梁。&lt;/p&gt;&lt;p&gt;　　9月，第十一届“一带一路”高峰论坛吸引来自70多个国家和地区的6200多名政商界人士参与，促成超过60份合作协议和备忘录，项目及交易总额超过31亿美元。&lt;/p&gt;&lt;p&gt;　　在“出海全球通”专区，内地企业代表与香港专业服务机构交流洽谈。陕西天润科技股份有限公司总经理陈利表示，企业借助香港的国际化平台和专业服务资源，将内地的技术与产品优势转化为拓展全球市场的竞争力。&lt;/p&gt;&lt;p&gt;　　让合作落地，促分歧化解。5月，由国际调解院主办的全球调解峰会在港举行。当月，国际调解院成功调解首宗国际海事争议。&lt;/p&gt;&lt;p&gt;　　11月，香港海运周迎来10周年，全球航运、金融、保险及法律界人士聚首一堂，围绕绿色航运、智慧港口和供应链韧性等议题交换意见。&lt;/p&gt;&lt;p&gt;　　11月30日至12月3日，国际刑警组织第九十四届全体大会在港举行。香港警务处处长周一鸣透露，香港警队与全球多个国家和地区的代表举行了38场双边会议，香港国际警务学院正式加入国际刑警组织全球学院联盟。&lt;/p&gt;&lt;p&gt;　　…………&lt;/p&gt;&lt;p&gt;　　香江潮涌，奋楫争先。明年，香港将迎来回归祖国30周年。而立之年，香港特区将以更加昂扬的姿态，向着更广阔天地进发。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  王  尧  陈  然&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 编制发布首个五年发展规划、国际竞争力不断增强—— &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200081&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200081.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200081.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 香港由治及兴的良好局面进一步巩固（香江在线） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200081.html#[05版：港澳台侨] 香港由治及兴的良好局面进一步巩固（香江在线）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：港澳台侨] 澳门各项事业持续进步（濠江在线）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200082.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 着力促进经济适度多元发展—— &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 澳门各项事业持续进步（濠江在线） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  富子梅&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　澳门旅游塔、横琴一带景色。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　张金加摄（新华社发）&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/78411c07-3aa1-45cc-97af-516c0b18c48e.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　游客在澳门大三巴牌坊前合影。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　张金加摄（新华社发）&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/b05dfdd9-fe52-40f0-8c03-d7e250898a0d.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　主动对接国家“十五五”规划，编制实施“三五”规划；深化公共行政改革，18个政府部门重组；“拼船出海”，助力国家高水平对外开放；政府引导基金、澳门国际科技产业中心、澳琴国际教育（大学）城等多项重点工作取得突破性进展……&lt;/p&gt;&lt;p&gt;　　2026年，澳门特区政府全面准确贯彻“一国两制”方针，坚定维护国家主权、安全、发展利益，坚持和完善行政主导，稳步推进公共行政改革，着力促进经济适度多元发展，各项事业持续进步。&lt;/p&gt;&lt;p&gt;　　澳门特区行政长官岑浩辉表示，明年将带领施政团队，以实施五年规划为主线，在全面落实2027年施政报告基础上，加强维护国家安全能力建设，持续推进行政改革，提升治理效能，加大力度推动经济适度多元发展和横琴粤澳深度合作区（以下简称“合作区”）建设，持续改善民生福祉，充分发挥内联外通优势，更好融入和服务国家发展大局。&lt;/p&gt;&lt;p&gt;　　坚持和完善行政主导，治理效能持续提升&lt;/p&gt;&lt;p&gt;　　10月5日，澳门特区政府行政法规《公众意见处理运作制度》生效，跨部门市民意见处理平台启用。相关措施实施首月，49个部门通过平台处理约4.3万宗意见，九成个案即时处理，市民评价“满意”或以上者超过八成。&lt;/p&gt;&lt;p&gt;　　一年来，特区政府坚持和完善行政主导，加强高层统筹领导机制作用，深入推进公共行政改革；加强与立法会的良性互动，建立协同立法机制，优化行政长官立法会答问方式；尊重司法机关依法独立行使审判权。&lt;/p&gt;&lt;p&gt;　　这一年，澳门特区政府文化体育局等一批重组部门亮相，澳门特区政府行政公职局、澳门特区政府市政署等部门精简领导职数20多个。&lt;/p&gt;&lt;p&gt;　　特区政府坚决维护国家主权、安全、发展利益，澳门特别行政区维护国家安全委员会及其秘书处组织运作的法律法规生效实施。&lt;/p&gt;&lt;p&gt;　　12月20日，澳门迎来回归祖国27周年纪念日。上午约8时，金莲花广场，中式队列步操首次亮相澳门回归纪念日升旗仪式。一年来，全民国家安全教育、“同圆航天梦  共襄复兴业”、“向国旗敬礼”等活动，不断增强澳门青少年的国家认同感和民族自豪感。&lt;/p&gt;&lt;p&gt;　　壮大多元产业，琴澳一体化加速推进&lt;/p&gt;&lt;p&gt;　　12月中旬，“益安风油精”等7款澳门注册中成药在横琴完成生产，即将销往海外，形成“琴澳研发+澳门注册+横琴生产+海外销售”产业链。&lt;/p&gt;&lt;p&gt;　　一年来，澳门积极落实经济适度多元发展规划，公布《政府引导基金管理制度》，设立澳门投资管理有限公司，首期规模200亿澳门元的政府引导基金正式运作，为产业多元发展提供支撑。&lt;/p&gt;&lt;p&gt;　　承办APEC第十三届旅游部长会议、获“亚洲最佳高端目的地”大奖、“2025年中国出境旅游者满意度十佳目的地”首位……澳门“世界旅游休闲中心”地位进一步巩固。&lt;/p&gt;&lt;p&gt;　　多元产业亮点频现：中医药大健康产业加快发展，截至9月，共有659项中成药注册。现代金融业持续发展，12月14日，“跨境支付通”（内地—澳门）上线；国家开发银行香港分行、新开发银行首次在澳门发行公募和私募债券。高新技术产业发展备受瞩目，澳门高科技企业在港上市，澳门科技大学澳门空间技术与应用研究院亮相中国航展。会展商贸及文化体育产业蓬勃发展，澳门再度获得国际性会展奖项。&lt;/p&gt;&lt;p&gt;　　12月12日，广珠（澳）高铁鹤洲至横琴段开工建设。合作区成立5年来，在横琴就业生活居住的澳门居民超3万人，澳资企业超8000户。&lt;/p&gt;&lt;p&gt;　　优化民生福祉，获得感幸福感不断增强&lt;/p&gt;&lt;p&gt;　　都市更新关乎城市发展，也连着民生福祉和治理效能等。特区政府设立由行政长官担任组长的“促进都市更新领导小组”，解决都市更新中的多样化问题。&lt;/p&gt;&lt;p&gt;　　2026年，澳门持续优化民生福祉——&lt;/p&gt;&lt;p&gt;　　1至9月，推出30项“就业+培训”专项计划，协助超8500人次获聘；“青年创业援助计划”延伸至合作区；7至9月，总体失业率和本地居民失业率分别为1.8%和2.3%，维持低位。&lt;/p&gt;&lt;p&gt;　　调升结婚、失业、疾病、丧葬及照顾者津贴，降低申请门槛，增设照顾者支援中心，增加2岁以下托额，推出“托儿所育儿支持计划”，建立独居和两老家庭长者资料库。&lt;/p&gt;&lt;p&gt;　　青年发展同样亮眼。9月公布的2025年国际学生评估项目（PISA）测评中，澳门学生在“计算问题解决能力测试”获得第一；“澳门青年大湾区职业之路资助计划”“青年创业援助计划”等积极支持青年参与粤港澳大湾区建设。&lt;/p&gt;&lt;p&gt;　　发挥制度优势，内联外通进一步深化&lt;/p&gt;&lt;p&gt;　　4月，岑浩辉率团访问葡萄牙、西班牙等欧洲四国及相关国际组织，举行46场活动，签署109项合作协议；8月底至9月初，率团访问新加坡、印度尼西亚、马来西亚及东盟秘书处，完成超370场商务配对，签署189份合作协议。&lt;/p&gt;&lt;p&gt;　　“两次访问向国际社会展现了澳门特色‘一国两制’成功实践取得的重大成就。”岑浩辉指出，“拼船出海”模式助力澳门及内地企业共拓葡西语、欧洲及东南亚市场。&lt;/p&gt;&lt;p&gt;　　澳门积极发挥“一国两制”制度优势，强化内联外通，更好融入和服务国家发展大局。&lt;/p&gt;&lt;p&gt;　　落实《澳门全面参与和助力“一带一路”建设五年工作清单（2024—2028年）》，深化与共建“一带一路”国家、葡语国家及相关国家刑事司法合作，支持澳门全面参与和助力“一带一路”建设第八次联席会议召开。&lt;/p&gt;&lt;p&gt;　　积极参与粤港澳大湾区建设，深化联游推广，推动业界开发大湾区联游产品；强化金融联通，截至9月底，12家澳门银行参与“跨境理财通”，开立账户数超3.2万个；推进大湾区人才培养，1至9月共3126人次通过“一试多证”，获内地、澳门及国际认可的技能证明。&lt;/p&gt;&lt;p&gt;　　一年来，澳门各项事业持续进步，进一步筑牢发展根基。前三季度，澳门本地生产总值达3162.2亿澳门元，同比增长2.9%；本年度入境旅客12月5日破4000万人次；截至9月底，财政储备资本7013.5亿澳门元，公共财政稳健。&lt;/p&gt;&lt;p&gt;　　“过去一年，澳门经受住了外部环境复杂多变的考验，锐意改革，聚力攻坚，实现‘三五’良好开局，为长远可持续发展奠定了坚实基础。”岑浩辉表示。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  富子梅&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 着力促进经济适度多元发展—— &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200082&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200082.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200082.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 澳门各项事业持续进步（濠江在线） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200082.html#[05版：港澳台侨] 澳门各项事业持续进步（濠江在线）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：港澳台侨] 展现新担当  实现新作为（观沧海）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200083.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 展现新担当  实现新作为（观沧海） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							张  烁&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　12月21日，习近平主席在中南海瀛台分别听取香港特区行政长官李家超、澳门特区行政长官岑浩辉述职报告。习近平主席的重要指示充分体现了中央对香港、澳门的高度重视、深切关怀与殷切期望，港澳社会各界深受鼓舞，对未来更加充满信心。&lt;/p&gt;&lt;p&gt;　　一年来，香港、澳门全面准确贯彻“一国两制”方针，坚定维护国家主权、安全、发展利益，坚持和完善行政主导，香港由治及兴的良好局面进一步巩固，澳门各项事业持续进步。香港发布首个五年规划，澳门发布“三五”规划，两份五年规划认真落实习近平主席重要指示精神，主动对接国家“十五五”规划，是“一国两制”成功实践迈出的又一重要步伐，对促进香港、澳门高质量发展具有“一规引未来”的里程碑意义。&lt;/p&gt;&lt;p&gt;　　这一年，规划指引前进方向。香港首个五年规划紧扣“国家所需、香港所长”，提出强化“四中心、一高地”建设，在巩固提升传统优势的同时，积极打造新优势、增强竞争力，使保持香港国际化特色与融入和服务国家发展大局相辅相成、相得益彰；澳门“三五”规划紧紧围绕国家赋予澳门“一中心、一平台、一基地”以及打造国际高端人才集聚高地的定位，对澳门未来5年乃至更长时期发展作出顶层设计和系统谋划，务实进取、重点突出、目标精准、举措有力，具有很强的针对性和可操作性。&lt;/p&gt;&lt;p&gt;　　这一年，港澳发展更上层楼。香港国际金融、航运、贸易中心地位稳固，创新科技产业生机勃勃，自由开放雄冠全球，营商环境世界一流，连续获评全球最自由经济体，世界竞争力排名升至全球第二，已成为全球最大跨境财富管理中心；澳门“一中心、一平台、一基地”建设扎实推进，经济适度多元发展不断取得新进展，人均地区生产总值位居世界前列。港澳与内地各领域交流合作不断深化，积极参与高质量共建“一带一路”和粤港澳大湾区建设，深度嵌入国家发展进程，更好融入和服务国家发展大局。&lt;/p&gt;&lt;p&gt;　　这一年，民生小事彰显温度。在香港，20家社区客厅每年服务约260万人次，“在校课后托管服务计划”减轻家长压力，“慢性疾病共同治理计划”已有逾26万名市民参加；在澳门，“2026至2035年长者服务十年行动计划”“托儿所育儿支援计划”呵护“一老一小”，失业、疾病、结婚及丧葬等津贴金额调升，“青年创业援助计划”持续推出。令人期待的是，香港首个五年规划明确提出2030年内基本解决劣质劏房、缩短公屋轮候时间至4年以下等“硬核”指标，有力回应市民急难愁盼；澳门“三五”规划将都市更新单列一章，并从教育、就业、住房、养老、扶贫等方面持续改善民生。&lt;/p&gt;&lt;p&gt;　　这一年，爱国热情激荡奔涌。“以国为荣，为国争光！”在“向国旗敬礼”主题活动中，当港澳青少年在首都北京怀着激动心情高举国旗、抒发心声，爱国热情感染了周围每一个人。“天宫课堂·港澳专场”太空授课活动中，首位来自香港的航天员黎家盈亲自授课，让港澳青少年深感自豪，立下报国之志。广大港澳同胞在爱国的旗帜下紧密团结在一起，汇聚成推动“一国两制”实践行稳致远的强大合力。前不久举行的香港特区新一届选委会选举，彰显“爱国者治港”原则下的优质民主，齐心协力拼经济、谋发展、惠民生、促改革的社会共识不断凝聚。&lt;/p&gt;&lt;p&gt;　　美好蓝图已绘就，奋进号角已吹响。有中央全力支持和伟大祖国作坚强后盾，香港、澳门特区政府和社会各界一定能以规划为导引，心往一处想、劲往一处使，全力将美好愿景变为生动现实，为以中国式现代化全面推进中华民族伟大复兴作出新贡献！ &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;张  烁&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200083&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200083.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200083.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 展现新担当  实现新作为（观沧海） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200083.html#[05版：港澳台侨] 展现新担当  实现新作为（观沧海）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：港澳台侨] 本版责编：张一夫</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200084.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本版责编：张一夫 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本期统筹：江  琳&lt;/p&gt;&lt;p&gt;　　版式设计：张丹峰 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200084&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200084.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200084.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本版责编：张一夫 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200084.html#[05版：港澳台侨] 本版责编：张一夫</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：广告] 中核工程  聚核能之力  护国泰民安</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200072.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中核工程  聚核能之力  护国泰民安 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent" style="text-align:center;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/a9bbb688-51aa-435b-a54f-625a23c078ec.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p&gt;　　60余年砥砺前行，从参与“两弹一艇”研制到牵头“华龙一号”及后续机型研发，中国核电工程有限公司（简称“中核工程”）始终坚持党的领导，以党建引领“有情怀的总包”建设，打赢一场又一场核工程发展攻坚战，形成“以创新型号开发为导向的研发设计能力和以研发设计为龙头的工程总承包能力”两大核心能力，成为我国目前唯一同时具备核电、核化工、核燃料等核工业全产业链研发设计能力的工程总承包企业。&lt;/p&gt;&lt;p&gt;　　破壁争先，走出自主核电进阶之路。中核工程已实现自主商用核电“四级跳”，锻造出具有完全知识产权的百万千瓦级三代核电技术“华龙一号”，打破国外技术垄断。持续迭代升级“华龙一号”后续机型，“华龙一号”2.0版示范项目已获核准落地。同步拓展“玲龙一号”小堆、百万千瓦级快堆、气冷微堆等型号研发，打造“大中小微”先进核能产品矩阵。中核工程廊坊研发基地建成投用，多领域研发中心相继落地，“玄武”“盘古”平台面向全球开放。&lt;/p&gt;&lt;p&gt;　　聚链成势，锻造核工程总包标杆。中核工程建立、完善EPCSM（设计、采购、建造、调试、制造）一体化协同管理体系，提供贯穿核电全生命周期的综合解决方案。累计总承包42台核电机组，18台已建成，15台高标准在建，9台已核准待建。从“华龙一号”全球首堆的高品质交付，到跻身全球核电工程总承包第一方阵，中核工程高质量推进“华龙一号”批量化建设，深度参与核聚变国际大科学项目，总承包国际热核聚变实验堆（ITER）主机核心安装任务。持续打造工程质量管理标杆，以卓越的工程交付能力领跑世界。&lt;/p&gt;&lt;p&gt;　　聚核能之力，护国泰民安。作为中核集团科技创新主体单位、国家核电研发设计建造的引领者，中核工程始终铭记核工业的使命责任，传承“两弹一星”精神，秉持“科技赋能  产业造福”的企业愿景，维护国家安全，服务国计民生。奋进“十五五”，中核工程将接续奋斗，谱写核工程高质量发展新篇章，坚定向建设国际一流核能工程公司迈进。&lt;/p&gt;&lt;p&gt;　　数据来源：中国核电工程有限公司&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200072&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200072.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200072.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中核工程  聚核能之力  护国泰民安 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200072.html#[06版：广告] 中核工程  聚核能之力  护国泰民安</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[07版：广告] 科技赋能文旅  传承历史文脉 锦绣中华科技嘉年华近日已启动</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200073.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 科技赋能文旅  传承历史文脉 锦绣中华科技嘉年华近日已启动 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 07 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent" style="text-align:center;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/acb09579-788b-4ace-ab37-89b815e8c4c2.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p&gt;　　2026年12月23日至2027年2月20日，锦绣中华科技嘉年华在深圳锦绣中华民俗村举办。本次活动由携程集团与深圳锦绣中华民俗村合作推出，依托园区中华历史场景、传统建筑与民俗文化资源，以机器人、无人机、人工智能互动等现代科技为载体，将非遗技艺、传统节庆、神话传说与国风场景融入游园体验。活动分为无人机光影表演、机器人互动、数字交互和国风巡游4个部分，面向中外游客，以科技化、互动式文化体验展现中华优秀传统文化魅力，也为入境游客感知中国文化、了解中国故事提供更加生动的窗口，助力入境旅游与文化体验深度融合。&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　无人机光影表演：令人赞叹的视觉体验&lt;/p&gt;&lt;p&gt;　　活动期间，园区安排无人机编队进行光影表演，表演以中华神话、传统节庆和生肖文化为题材，通过编队阵型变化和灯光效果，呈现女娲补天、生肖轮回等文化意象，将神话传说、节庆文化和生肖元素转化为夜间空中场景，为游客提供令人赞叹的视觉体验。&lt;/p&gt;&lt;p&gt;　　机器人互动：武术、诗词与年俗体验&lt;/p&gt;&lt;p&gt;　　机器人参与武术展示、诗词互动和主题巡游等环节。机器人武术表演将传统武术动作与智能设备结合，展示传统武术招式。在文武擂台区域，游客可与机器人对诗、切磋武艺。以生肖小羊为造型的四足机器人，组成巡游队伍穿行园区，与游客近距离互动。机器人现场书写福字、串糖葫芦，让游客体验年俗文化。此外，机器人还与真人演员共同表演鱼龙舞，展示民俗舞蹈。&lt;/p&gt;&lt;p&gt;　　数字交互：智能换装、点灯与生肖互动&lt;/p&gt;&lt;p&gt;　　围绕中华历史、姓氏文化、生肖文化和传统祈愿，园区设置多个数字互动项目。在AI藏经树装置处，游客可通过人工智能技术在屏幕中实现“一键换装”，体验历朝服饰，并拍照、录像留念。百家姓互动体验区融合传统文化与现代科技，游客输入自己的名字，系统会智能生成对应的中英文译名，并可一键点亮装置前方的灯牌，让自己的姓名跃然光影之间。巨型生肖羊装置与羊年主题呼应，可与游客语音对话并送上祝福。十二生肖花灯展示生肖年俗，供游客欣赏和选购。&lt;/p&gt;&lt;p&gt;　　国风巡游：经典角色与游客互动&lt;/p&gt;&lt;p&gt;　　活动结合园区场景和节庆安排，组织国风人物NPC（非玩家角色）与游客见面，包括孙悟空、女娲等神话角色，武则天、苏轼等历史人物，以及财神爷、月老等民俗形象。NPC演员通过真人扮演、主题巡游和互动交流等形式走进园区街巷，游客可与角色对谈、合影，了解相关历史故事、文学典故和民俗文化。&lt;/p&gt;&lt;p&gt;　　本次锦绣中华科技嘉年华活动将现代科技与传统文化相结合，通过无人机、机器人、人工智能等载体丰富游园体验，为入境游客提供更具吸引力的文化体验，推动传统文化更好地走向世界。&lt;/p&gt;&lt;p&gt;　　数据来源：携程集团&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200073&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200073.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200073.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 科技赋能文旅  传承历史文脉 锦绣中华科技嘉年华近日已启动 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200073.html#[07版：广告] 科技赋能文旅  传承历史文脉 锦绣中华科技嘉年华近日已启动</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：文化遗产] 楚帛书研究开启新篇章</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200074.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 楚帛书研究开启新篇章 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							李守奎&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　子弹库第一帛书蔡修涣摹本。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　国家文物局提供&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/f3446019-6f4d-4ac1-9625-0edd3e15c174.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　子弹库第一帛书。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　国家文物局提供&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/57d76bc6-abe4-4413-9025-bd6d8525e22c.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　2025年5月18日，长沙子弹库帛书第二卷、第三卷回归中国；2026年12月26日，子弹库第一帛书也宣布回归。至此，分散多处的楚帛书经过80年的离散漂泊终于团聚了。&lt;/p&gt;&lt;p&gt;　　这是中国的大事，也是世界文化史上的大事。国家衰弱时，重要的文化遗产大量流失海外，而今国家兴盛，重要的流失文物如愿回归。楚帛书的一出一入，见证中华民族的伟大复兴，它的回归也将开启楚帛书研究的新篇章。&lt;/p&gt;&lt;p&gt;　　楚帛书是国家瑰宝&lt;/p&gt;&lt;p&gt;　　1942年，长沙子弹库一座墓葬被掘开，出土的一个竹笈内有首次发现的图文并茂的帛书。收藏者、倒卖者闻风而动，最后大部分被蔡季襄购得。蔡氏对其清洗、揭剥和装裱，在逃难途中完成了《晚周缯书考证》，1945年印行，这是最早发布和研究楚帛书的专著，也是唯一保留装裱之前目验实物记忆的著作。&lt;/p&gt;&lt;p&gt;　　1946年，绝大部分帛书被带到美国，从此长期流落海外。很长时期内，国内研究者对楚帛书的研究只能根据蔡季襄的摹本和国外传入的照片进行，能够见到实物的学者少之又少。&lt;/p&gt;&lt;p&gt;　　为什么说楚帛书是国家瑰宝？&lt;/p&gt;&lt;p&gt;　　它是当时唯一的帛书实物。文字的载体有多种，最重要的是竹木和缯帛。但竹与帛等有机物难以保存，且缯帛精贵，数量稀少。迄今为止，先秦帛书实物只有此一件完整的帛书和一些残片。&lt;/p&gt;&lt;p&gt;　　它有复杂的图文结构。楚帛书是所发现出土文献中最早的“图书”。“图”与“书”同源，先秦古籍中有图的大都失传，人们只能根据文字描述“复原”。在出土文献中，楚帛书是最早发现的图文结构的实物。&lt;/p&gt;&lt;p&gt;　　它是当时文字最长的出土文献。甲骨文单篇最长不超过200字，金文最长不超过500字，当时的各类战国文字更加零碎，而第一帛书“三篇”是内容彼此关联的完整一体，严格来说应该是一篇，全文长达970字，前所未见。&lt;/p&gt;&lt;p&gt;　　楚帛书因其丰富且难解，令学者着迷。第一帛书四角有四棵颜色不同的大树，沿周边有十二神像和十二段短文，中间是两篇方向正反颠倒的长文。这一结构让人眼花缭乱，很长时间内不明所以。中间两篇正反颠倒的文字说的是什么，全篇彼此关系是什么，一直存在争议，很长时间内没有形成主流意见。&lt;/p&gt;&lt;p&gt;　　为什么会形成这种局面？&lt;/p&gt;&lt;p&gt;　　首先，文字释读经过一个漫长的渐进过程。楚帛书发现之初，战国文字研究十分薄弱，大部分文字不认识，文字释读也难有进展。楚文字释读的整体突破是在上世纪70年代楚系竹简陆续整理公布之后。&lt;/p&gt;&lt;p&gt;　　第二，楚帛书经过2000多年浸泡，出土时入手即碎。在揭剥与装裱过程中，文字残漶，行款错乱，人们所看到的装裱本已经不是实物的原貌。仅仅根据照片辨识，就更加困难。&lt;/p&gt;&lt;p&gt;　　第三，帛书中很多内容前所未知，缺少深入了解的文化背景。楚帛书内容融神话、天文、术数于一体，是楚国人对宇宙的认识，古书中留存极少。&lt;/p&gt;&lt;p&gt;　　随着楚简的大量发现，文字释读取得突破，现存少量疑难字基本上不再构成文本整体理解的障碍；出土文献的大量发现，使楚文化面貌日益清晰，尤其是清华简中《四时》《五纪》《参不韦》等大宗术数类文献与楚帛书共同构成一个丰富多彩的世界，彼此互证，对楚帛书的认识渐趋全面。&lt;/p&gt;&lt;p&gt;　　解开楚帛书的内容之谜&lt;/p&gt;&lt;p&gt;　　此前研究表明，帛书图文表现了古人的“宇宙模式”，四隅的大树是天地之间的四柱，中心两篇文字“颠倒书写，也是像其阴阳顺逆、转位加临，本身也是图的组成部分”。&lt;/p&gt;&lt;p&gt;　　出于对文本内容的不同理解，以八行短篇为开头还是以十三行长篇为开头，长期以来都有分歧。目前我们认为，根据清华简《筮法》的图文结构，其中的卦位图周边是四方、四色，上南下北，左东右西，因此，帛书应为以八行短篇开头，与《筮法》的方位完全相同。&lt;/p&gt;&lt;p&gt;　　装裱本短篇纵八列，横行的行款不齐，装裱本长篇的行款也出现了前六列各缺一字。我们找到拼接残缺的位置，结合残漶字释读与句式、韵列等，对中间部分进行了复原，使全文通释成为可能。&lt;/p&gt;&lt;p&gt;　　装裱本的短篇与长篇描绘了一个完整的创世过程。&lt;/p&gt;&lt;p&gt;　　短篇三章。第一章，伏羲娶妻成阴阳、成寒热、成上下、成天地；夫妻生四子为四神，四神运行成岁、成四时。这个由一到二、由二到四的世界尚不完备，还没有日月。&lt;/p&gt;&lt;p&gt;　　第二章日月产生，但天地分离动荡，无法有规律地运行。四神以五木补天，以四木定三天四极，这四木就是帛书四隅的四棵大树，也就是长篇所说的“天柱”。这样一个类似房子的“宇宙”就建构起来：四根天柱支撑在天地之间，上面是五木之精构成的天盖，下面是四极，日神在大树之间起落，十二月在大树之间运行，这样的宇宙秩序就是“天则”。&lt;/p&gt;&lt;p&gt;　　第三章是宇宙的进一步完善，十日并出，十二月神各行其是，四时相乱，四神又设立四门置闰防止月神运行越界，日月彼此相代，形成了朝夕昼夜。至此，空间“宇宙”完成，时间的岁、时、月、日与朝夕昼夜全部形成。&lt;/p&gt;&lt;p&gt;　　帛书旋转一圈，就可以阅读长篇。长篇也是三章，叙述了短篇天则的崩坏与新天则的重构。&lt;/p&gt;&lt;p&gt;　　第一章天象示警，李星、岁星出现，春夏秋冬等全部失常乱行。支撑在天地之间的四木动荡摧折，降落大地，于是山崩渊竭、天塌地陷。&lt;/p&gt;&lt;p&gt;　　第二章是救世的过程。混乱的根源是四神主导的世界的崩坏。于是在天地之间，不仅让四柱恢复，而且在中间再立一柱，这就构成了“五”的世界：天有五色木，地有五方，神有五正。这个新世界构成新的“天则”。&lt;/p&gt;&lt;p&gt;　　第三章是新秩序确立。帝告诫下民要遵守纲纪，“天象是则”，“天则”乃“下民之式”，必须按规则行事。&lt;/p&gt;&lt;p&gt;　　十二段短文是民当用之“纪纲”，十二月各月之宜忌就是“天则”的具体呈现。&lt;/p&gt;&lt;p&gt;　　至此，我们对楚帛书图文结构有了完整的理解：帛书的图画构成宇宙的模式。由四隅四边构成方形，象征大地，四柱通天地，日月运行有常。中间是宇宙的中心，被正反颠倒的两篇帛书占据，阅读全文需要旋转，象征四时运行。中间两篇是宇宙形成过程的完整描述。&lt;/p&gt;&lt;p&gt;　　楚帛书用文字表述了世界从一到二，从二到四，从四到五的完整创造过程，而且用图画表现了这个宇宙模式。&lt;/p&gt;&lt;p&gt;　　记载中国人的创世想象&lt;/p&gt;&lt;p&gt;　　人类从来不缺少对创世的思考与想象，中国人也不例外。早期人类对宇宙起源的想象大都以神话叙事的形式表现。楚帛书的再现，填补了中国没有完整创世神话的空白。&lt;/p&gt;&lt;p&gt;　　楚帛书的图画结构并非贞占工具，而是讲述了以式盘为代表的宇宙模式的形成过程。图文互助，相得益彰，是真正意义上供人阅读的“古书”，也是存世出土文献中最早发现的古书。&lt;/p&gt;&lt;p&gt;　　清华简中有术数类长篇文献，不仅很多内容可以与楚帛书互证，而且可以看到彼此的关联与衔接。楚帛书讲述的是从“一”到“五”世界建立的全部过程，清华简《五纪》详细描写“五纪”的内容与构建，《参不韦》则是“五型则”世界被破坏，帝命启补救的过程，在时间顺序上正好先后相承，内容也更加丰富，共同构成瑰丽斑斓的楚文化。&lt;/p&gt;&lt;p&gt;　　楚帛书展现出楚文化融入中华文化的进程。帛书短篇中伏羲是楚人的始祖神，与其四子主创了以“四”为主的宇宙秩序，这部分更多的是楚人自己的神话与传说。到了长篇中，伏羲与四神逐渐淡出，诸神融入天、帝、神、民的层级秩序，融合到中原文化中。帛书中伏羲神话传说的起源与演变，正是中华文化南北融合的真实写照。&lt;/p&gt;&lt;p&gt;　　楚帛书经过80年的海外漂泊，终于回归祖国。相信楚帛书的完整回归，将使相关信息更加完整，今后的研究大有可为。&lt;/p&gt;&lt;p&gt;　　（作者为清华大学出土文献研究与保护中心教授、中国文字学会会长）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;李守奎&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200074&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200074.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200074.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 楚帛书研究开启新篇章 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200074.html#[08版：文化遗产] 楚帛书研究开启新篇章</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：文化遗产] 残帛如何重续成书</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200075.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 残帛如何重续成书 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							周  旸&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　子弹库帛书是目前已知唯一的战国帛书，也是迄今发现最早、具有典籍意义的古书。而它本身，是极其脆弱的丝织品。&lt;/p&gt;&lt;p&gt;　　蚕丝的主要成分是丝素蛋白，水分、氧气、微生物都会对其造成损害。自1942年墓室开启后，历经数十年辗转、多次清洗揭剥，帛书的强度持续降低。&lt;/p&gt;&lt;p&gt;　　2025年5月，流失海外近80年的长沙子弹库战国帛书第二卷、第三卷回到祖国。当时回归的132件（组）残片，大的不过巴掌大，小的只剩几个笔画，整体糟朽，字口模糊。这些碎帛，要如何重续成书？&lt;/p&gt;&lt;p&gt;　　第一件事不是着手保护修复，而是对它进行现状评估。&lt;/p&gt;&lt;p&gt;　　专业力量迅速集结。残片先密封隔离、除虫防霉，切断可能随箱而入的生物风险；再静置观察、逐步适应新环境，避免又一次骤变。研究人员为它们定制专用保存容器、配套微环境设备，对保存条件、监测数据、操作记录逐项建档。截至目前，二、三卷残片保存稳定。&lt;/p&gt;&lt;p&gt;　　随后，对帛书进行全套检查，通过三维视频显微镜、扫描电镜、红外光谱、原子力显微镜、氨基酸分析等技术手段开展无损或微损检测。现状评估发现，帛书主体为桑蚕丝平纹织物，局部区域多层叠压，纤维已明显糟朽，力学强度大幅下降；色料为墨、朱砂与铁红，未见染料遗存。&lt;/p&gt;&lt;p&gt;　　接下来，就是要缀合残片。缀合不是拼图，拼图有图样可循，帛书的缀合则要复杂得多。先要看纤维的织造密度、经纬粗细、捻向是否一致，断口能否对合；再看字的墨色浓淡、笔势走向、字距行款、栏线位置能否接上。通过显微观察、多光谱成像与数字化比对技术，可以在完全不接触本体的情况下虚拟试排，把不可能的组合逐一排除。&lt;/p&gt;&lt;p&gt;　　有些残片叠压多层，需要对丝绸基底和墨书字迹进行协同加固，之后进行揭展。多模态光谱融合的字迹增强和智能识别技术的运用使隐匿字迹得以实体呈现。团队还系统整理了帛书的字形资料，逐步建立起专用字库，通过视觉识别与字形比对技术辅助缀合。遇到拼不上的地方，团队选择了“留白”，为后续的研究留有余地。&lt;/p&gt;&lt;p&gt;　　子弹库帛书的三卷，同出一墓、同批出境，三卷应视作一个有机整体，从文字、图像、材料工艺、篇章结构等不同角度开展多学科研究。&lt;/p&gt;&lt;p&gt;　　还应将其放回时空情境中加以研究。把楚帛书置于子弹库楚墓和长沙地区楚墓的大背景中，结合出土器物、墓葬信息和丧葬习俗，探讨它如何被制作、使用、随葬；也要与后期发现的马王堆帛书、帛画作比较，为楚汉之间的承接与变化寻找可比的坐标。&lt;/p&gt;&lt;p&gt;　　最后，要将历史档案、保护记录、研究资料汇到一处，建立统一的数字档案，分阶段推进帛书的专题研究、成果出版及展示传播。&lt;/p&gt;&lt;p&gt;　　当前，国内丝织品文物保护已形成较完整的技术链条：从出土现场的应急保护，到实验室的清洗、加固、揭展、修复，再到库房与展陈的预防性保护，方法规范、材料研发、技术标准与人才培养也在同步推进。&lt;/p&gt;&lt;p&gt;　　100多片残帛重续成书，靠的不是一次灵光一现的妙手回春，而是一整套科学严谨的保护修复，守住丝帛上的文字，让残损的文物回归为书。&lt;/p&gt;&lt;p&gt;　　（作者为浙江理工大学教授） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;周  旸&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200075&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200075.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200075.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 残帛如何重续成书 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200075.html#[08版：文化遗产] 残帛如何重续成书</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：文化遗产] 汽笛声里的老建筑（我家门口有文物）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200076.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 汽笛声里的老建筑（我家门口有文物） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							李  戈&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202612/27/4c439555-79b7-4018-9984-f224656861e6.jpg" class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　滨洲铁路桥与松花江特大桥并排跨江。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　李  戈供图&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/4c439555-79b7-4018-9984-f224656861e6.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt; 　　我家住在哈尔滨香坊区。老香坊人都知道，这片地方比哈尔滨城本身还老——中东铁路工程局最初就设在香坊，哈尔滨最早的火车站之一也在这里。&lt;/p&gt;&lt;p&gt;　　我从小听着火车声长大，却从没想过那些黄墙红顶的老房子和家门口的铁路有什么了不得。直到2015年，我作为实习记者参与了一次中东铁路建筑状况调查，才真正“认识”了这条陪了我20多年的铁路。&lt;/p&gt;&lt;p&gt;　　后来我一个人背着相机，从香坊一路走到松花江边，又沿着铁路线跑了几趟。十几年下来，我渐渐看到了很多变化。&lt;/p&gt;&lt;p&gt;　　变化最直观的，是江上那两座桥。老江桥的大名叫滨洲铁路桥，1903年通车，松花江上第一座跨江铁路钢梁桥，2013年列入全国重点文物保护单位。2014年4月，老桥停止通火车，2016年改造成中东铁路公园的步行观光桥。我走上桥面时，脚下仍是原来的钢轨，中段铺了一段透明玻璃步道，低头就能看见江水在百年前的铆钉和桁架之间流过。养护人员定期给钢梁除锈、给螺栓涂油，像给一位百岁老人做定期体检。站在桥上往下游看，不到60米处，哈齐高铁松花江特大桥并排跨江，动车轻盈地滑过去，和老桥的黑色钢架一前一后，像两代人站在同一条江边。&lt;/p&gt;&lt;p&gt;　　下桥走几步，就是中东铁路印象馆。馆舍建于1909年，展馆2017年正式对外开放，是我国以中东铁路历史文化为主题的最大展馆，馆藏文物1000余件。门前停着一台黑色蒸汽机车“黄继光号”，建设型5743号，车身上的漆被摸得发亮，常有孩子仰着头看。&lt;/p&gt;&lt;p&gt;　　我后来回了趟香坊，去看那座小时候天天路过却从没认真看过的火车站。现存站舍建于1925年，俄式折中主义风格，米黄色墙面，三个孟莎式绿屋顶，拱券窗上带着白色窗楣。它是哈尔滨第一座火车站，也是全国重点文物保护单位“中东铁路建筑群”的一员。站前广场铺着旧枕木和铁轨，欧式街灯亮起来时，整座老站像从旧照片里走了出来。&lt;/p&gt;&lt;p&gt;　　如今，中东铁路俱乐部旧址和西部线、东部线的不少建筑已经列入省级文物保护单位。一百多年了，我家门口这条铁路还在，夜深人静时，汽笛声仍会穿墙而来，平静地讲述着过去的故事。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;李  戈&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200076&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200076.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200076.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 汽笛声里的老建筑（我家门口有文物） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200076.html#[08版：文化遗产] 汽笛声里的老建筑（我家门口有文物）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：文化遗产] 百年民园  青春依旧（我家门口有文物）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200077.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 百年民园  青春依旧（我家门口有文物） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							龚相娟&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202612/27/b313ac15-0b42-4e0a-947b-633483152bb0.jpg" class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　民园广场。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　董彦微供图&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/b313ac15-0b42-4e0a-947b-633483152bb0.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt; 　　12月12日，民园广场。“纪念民园开放百年”系列活动之“我与民园”百姓口述故事分享会在此举行。&lt;/p&gt;&lt;p&gt;　　民园广场的前身，是民园体育场。它的故事，要先从一位英国人说起。&lt;/p&gt;&lt;p&gt;　　他叫埃里克·利迪尔，中文名李爱锐，1902年生于天津。1924年巴黎奥运会，他打破男子400米世界纪录，拿下金牌，人称“苏格兰飞人”。他的故事后来被拍成电影《烈火战车》。夺冠次年，23岁的李爱锐回到出生地天津，在新学书院（今天津市第十七中学）当了一名中学教师，教化学、数学，也带体育。他对学生的要求很朴素：书要读好，身体也要结实。&lt;/p&gt;&lt;p&gt;　　1925年，英租界工部局请他参与民园的改造。他从英国带来斯坦福桥球场的图纸，对跑道、灯光、看台一一提出建议。1926年，新的民园落成开放，成为亚洲首屈一指的综合性体育场。&lt;/p&gt;&lt;p&gt;　　“二战”爆发后，他把妻子和孩子送往加拿大，自己留了下来。1943年，他被日军关进潍县集中营。那里条件恶劣，他仍给年轻人讲科学知识，张罗体育活动。1945年，他病逝在集中营，年仅43岁。从出生到离世，他半辈子都奉献给了中国。&lt;/p&gt;&lt;p&gt;　　1956年，民园所在的区域改名“和平区”。第二年春天，中国白队落户天津，天津足球队由此创建，民园成了主场。两毛钱一张的球票一票难求，上千辆自行车在路边排成长龙，一个进球，欢呼声响彻五大道。后来天津队的主场迁往开发区，民园才退出了顶级联赛。&lt;/p&gt;&lt;p&gt;　　奖杯承载竞技体育的荣光，而一封信里写下的，是群众体育的日常。1993年初，天津一位叫张沛的基层健身辅导员，给当时的天津市体委写了一封信。信里讲述了义务指导群众健身遇到的难处，建议给他们类似教练员、裁判员那样的等级评定，还建议把“体育辅导员”改叫“体育指导员”。信很快转到原国家体委，引起群体司重视。当年年底，国家体委颁布《社会体育指导员技术等级制度》，次年6月10日起实施。一封普通的信，一个市民对体育的热爱，促成了一项制度延续至今。&lt;/p&gt;&lt;p&gt;　　天津足球队迁走以后，民园一度改作演唱会场地，后又闲置一些年。五大道寸土寸金，建楼、招商都是现成的选项，和平区选择了提升改造——把最好的位置留给百姓，向所有人敞开。&lt;/p&gt;&lt;p&gt;　　2012年，民园保护利用提升改造工程启动。2014年，改造后的民园广场亮相。名字没变，椭圆的形态没变，跑道保留升级，变的是功能：一座封闭的专业体育场，成了开放的“城市会客厅”。&lt;/p&gt;&lt;p&gt;　　一圈米色罗马式建筑，围出一个东西向的长椭圆。南北侧的三层楼并不高，但罗马柱一根挨着一根，视觉上把立面撑得高高的；东西两侧的廊道，以连续的拱券门“画”出一道美丽的弧线。如果路过这里，不用进去就能透过拱门望见里头的景致。拱券门、米色墙体、暖赭色屋顶，这一身罗马式样，搁在素有“万国建筑博览会”之称的五大道里，一点也不突兀。热闹很快又回来了，2026年，民园广场日均流量2.58万人次，假期里单日突破10万人次。&lt;/p&gt;&lt;p&gt;　　中间是8000平方米的草坪。平日里，大人小孩来到这里或坐或躺，晒晒太阳，惬意自在；赶上节假日，常举办活动，人挤得像开会。草坪东侧是下沉广场，小型音乐演出不断，观众就沿着一层层台阶席地而坐。再往外是400米的塑胶跑道。市民在这儿散步、慢跑。虽是露天广场，下雨也不必急——最外圈有宽阔的廊道可以停留，晚上常有人在此处跳舞。上楼可就餐、看剧，还可逛五大道历史博物馆、天津市体育博物馆。&lt;/p&gt;&lt;p&gt;　　跑道上有新的脚步，草坪上有欢快的笑声，建筑前有世界各地的游人……百年民园，焕发青春模样。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;龚相娟&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200077&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200077.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200077.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 百年民园  青春依旧（我家门口有文物） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200077.html#[08版：文化遗产] 百年民园  青春依旧（我家门口有文物）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：文化遗产] 归家的文物，展出了（上新了）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200078.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 归家的文物，展出了（上新了） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							阮可欣&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　大堡子山秦公大墓出土鸷鸟形金饰片。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/31617e75-56c6-4b7b-9efa-9fc03a001ae3.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　西周丰邢叔簋。&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202612/27/f2e72845-d7c9-4b73-8380-72f5d358de94.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　12月22日，“万里同归——新时代文物追索返还成果展”在中国国家博物馆启幕。近400件（套）回归文物，在2000平方米的展陈空间里，讲述百年回家路。39个典型案例全景呈现新时代流失文物追索返还的足迹。&lt;/p&gt;&lt;p&gt;　　党的十八大以来，已有数千件流失文物回到祖国。展厅中，多件文物系回归后首次公开亮相。北宋皇陵石像生头部离开故土已近30年，中方依据《北宋皇陵》专著中精确记录的位置与尺寸，经现场勘察与专业比对确认归属，2026年10月由澳大利亚国家美术馆返还。天龙山石窟第十七窟胁侍菩萨立像身躯，2026年9月在中美谅解备忘录框架下返还；同为从美国归来的西周丰邢叔簋，2023年由美国友人雷蒙德·金母子发现后主动联系中方、无条件捐赠。这些文物跨越离散岁月，如今重新聚首，沉默而庄严。&lt;/p&gt;&lt;p&gt;　　最引人注目的，当数2025年归来的子弹库帛书第二卷《五行令》、第三卷《攻守占》。漂泊海外79年，最终顺利回归祖国，标志着我国探索历史上流失文物回归新路径的突破。&lt;/p&gt;&lt;p&gt;　　万里同归，遗珍重光。文运同国运相牵，文脉同国脉相连，期盼更多漂泊的海外遗珍，早日踏上回家的路。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;阮可欣&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200078&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200078.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200078.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 归家的文物，展出了（上新了） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200078.html#[08版：文化遗产] 归家的文物，展出了（上新了）</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：文化遗产] 本版责编：阮可欣</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200079.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本版责编：阮可欣 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2026年12月27日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本版邮箱：ysbjs@peopledaily.cn&lt;/p&gt;&lt;p&gt;　　版式设计：蔡华伟 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2026-12-27 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30200079&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200079.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202612/27/content_30200079.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本版责编：阮可欣 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202612/27/content_30200079.html#[08版：文化遗产] 本版责编：阮可欣</guid>
+      <pubDate>Sun, 27 Dec 2026 09:43:08 +0800</pubDate>
+    </item>
+  </channel>
+</rss>
