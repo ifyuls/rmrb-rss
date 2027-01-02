@@ -1,0 +1,985 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
+  <channel>
+    <title>人民日报 - 每日全文订阅</title>
+    <link>https://paper.people.com.cn/</link>
+    <description>基于 Python 自动化高并发抓取的人民日报全版面全正文 RSS</description>
+    <docs>http://www.rssboard.org/rss-specification</docs>
+    <generator>python-feedgen</generator>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 01 Jan 2027 02:55:52 +0000</lastBuildDate>
+    <item>
+      <title>[01版：要闻] 国家主席习近平发表二〇二七年新年贺词</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201507.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 国家主席习近平发表二〇二七年新年贺词 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表二〇二七年新年贺词。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　新华社记者  燕  雁摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/3e9dff8c-3f01-4366-b5b9-633c7b6bcfeb.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　■ 2026年，我们锚定目标、稳扎稳打，“十五五”开局良好。高质量发展向新向优，城乡面貌发生可喜变化，人民生活水平有了新提高。新征程上的每一步，都凝结着大家辛勤的付出，积聚着奋发向上的力量，也成就着每个人的荣光和梦想&lt;/p&gt;&lt;p&gt;　　■ 幸福是每个人心中的美好向往，是点亮千家万户的那盏灯，需要大家一起创造和守护&lt;/p&gt;&lt;p&gt;　　■ 好日子不仅需要物质富足，还需要精神富有。中国气韵、现代气派、青春气质，让中华文化在守正创新中光彩熠熠&lt;/p&gt;&lt;p&gt;　　■ 汉字的“人”，是一个相互支撑的形状。中国愿同各国一起，立己达人、美美与共、同行大道，推动构建人类命运共同体&lt;/p&gt;&lt;p&gt;　　■ 打铁必须自身硬。我们隆重庆祝建党105周年，召开党的二十届五中全会，开展政绩观学习教育，以如磐初心和坚定意志把党锻造得更加坚强有力。伟大的精神历久弥新，英雄的故事代代相传。90年前，红军用双脚丈量出二万五千里漫漫征途。新时代的我们要勇担历史重任，不忘来路，坚守正路，走好新的长征路&lt;/p&gt;&lt;p&gt;　　■ 2027年将召开党的二十一大，为中国式现代化擘画宏伟蓝图。我们要团结一心、拼搏进取，扎扎实实做好各项工作，以实际行动迎接大会胜利召开。人民军队还将迎来百年华诞，要推进国防和军队现代化，努力建设世界一流军队&lt;/p&gt;&lt;p&gt;　　■ 常念乡音无改，最是故乡月明。中华儿女无论身在何方，血脉始终相连。祖国是港澳长期繁荣稳定的坚实依托，希望更多台湾同胞参与到两岸和平发展和祖国统一大业中来，欢迎海外侨胞常回家看看&lt;/p&gt;&lt;p&gt;　　■ 人间烟火里的温情，千万奋斗者的奉献，绘就了辞旧迎新的最美画卷&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　新华社北京12月31日电  新年前夕，国家主席习近平通过中央广播电视总台和互联网，发表了二〇二七年新年贺词。全文如下：&lt;/p&gt;&lt;p&gt;　　大家好！时序流转，岁华新至。我在北京向大家致以美好的祝福！&lt;/p&gt;&lt;p&gt;　　2026年，我们锚定目标、稳扎稳打，“十五五”开局良好。高质量发展向新向优，城乡面貌发生可喜变化，人民生活水平有了新提高。新征程上的每一步，都凝结着大家辛勤的付出，积聚着奋发向上的力量，也成就着每个人的荣光和梦想。&lt;/p&gt;&lt;p&gt;　　我国经济在风浪中顶压前行，彰显出强大活力和韧性，国内生产总值预计约148万亿元。科技创新和产业创新深度融合，关键核心技术接连突破。运载火箭海陆双双回收成功，“新新三样”擦亮中国名片。平陆运河通江达海，“六张网”建设如火如荼。我们持续推进绿色低碳转型，积极应对全球能源冲击，油价物价保持基本稳定。粮食生产再获丰收，田间稻菽香，神州谷满仓。&lt;/p&gt;&lt;p&gt;　　当前，人工智能迅猛发展，国产智算集群拔地而起，大模型迭代精进，AI日益走进人们生活。我到乌兰察布看了算力中心，塞外边城转型为草原“云谷”。我们举办世界人工智能大会，发起成立世界人工智能合作组织，统筹推动发展和治理，让科技更好为业赋能、为民造福。&lt;/p&gt;&lt;p&gt;　　幸福是每个人心中的美好向往，是点亮千家万户的那盏灯，需要大家一起创造和守护。就业就学怎么样、看病就医难不难、养老托育好不好，我一直惦念着。各方面共同努力，陆续出台了一系列助企纾困政策，千方百计解决就业问题，织密兜牢社会保障网。城市更新让老胡同老弄堂焕发新颜，乡村振兴给乡亲们带来更多实惠。今年，广西横州、重庆彭水、西藏吉隆等地遭受洪水、泥石流等自然灾害。前不久，甘肃会宁发生了地震。面对灾情，人民子弟兵冲锋在前，社会各界守望相助。要切实做好善后安置工作，关心关爱受灾群众，帮助大家恢复生产生活，确保温暖过冬、早日重建家园。&lt;/p&gt;&lt;p&gt;　　好日子不仅需要物质富足，还需要精神富有。文艺创作百花齐放，经典阅读浸润心灵，运动健身蔚然成风。电影、电视、短剧里有人生百味，也有家国大义。越来越多的外国友人品中餐、穿汉服、赏京剧，喜欢上中式美学。中国气韵、现代气派、青春气质，让中华文化在守正创新中光彩熠熠。&lt;/p&gt;&lt;p&gt;　　当今世界变乱交织。中俄美三国元首实现历史性会晤，发表和平宣言，为推动全球稳定、安全、发展发挥积极作用。我们在上合、金砖、G20等国际场合阐发中国主张，四大全球倡议汇聚广泛共识。国际上的新朋老友纷至沓来，亚太经合组织深圳会议发出共促繁荣的时代强音。汉字的“人”，是一个相互支撑的形状。中国愿同各国一起，立己达人、美美与共、同行大道，推动构建人类命运共同体。&lt;/p&gt;&lt;p&gt;　　我说过，打铁必须自身硬。我们隆重庆祝建党105周年，召开党的二十届五中全会，开展政绩观学习教育，以如磐初心和坚定意志把党锻造得更加坚强有力。伟大的精神历久弥新，英雄的故事代代相传。90年前，红军用双脚丈量出二万五千里漫漫征途。新时代的我们要勇担历史重任，不忘来路，坚守正路，走好新的长征路。&lt;/p&gt;&lt;p&gt;　　2027年将召开党的二十一大，为中国式现代化擘画宏伟蓝图。我们要团结一心、拼搏进取，扎扎实实做好各项工作，以实际行动迎接大会胜利召开。人民军队还将迎来百年华诞，要推进国防和军队现代化，努力建设世界一流军队。&lt;/p&gt;&lt;p&gt;　　常念乡音无改，最是故乡月明。中华儿女无论身在何方，血脉始终相连。祖国是港澳长期繁荣稳定的坚实依托，希望更多台湾同胞参与到两岸和平发展和祖国统一大业中来，欢迎海外侨胞常回家看看。&lt;/p&gt;&lt;p&gt;　　此刻，霞光渐隐，星河初现。从繁华都市到广袤乡村，无数家庭团聚在一起，亲朋围坐、孩子嬉闹、院落飘香。还有很多人正在为职责坚守、为事业打拼。人间烟火里的温情，千万奋斗者的奉献，绘就了辞旧迎新的最美画卷。&lt;/p&gt;&lt;p&gt;　　让我们带着热爱和期许，一起奔赴2027。祝祖国时和岁稔、物阜民丰！祝大家三阳开泰、四时呈祥，福气满满、喜气洋洋！&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201507&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201507.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201507.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 国家主席习近平发表二〇二七年新年贺词 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201507.html#[01版：要闻] 国家主席习近平发表二〇二七年新年贺词</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201508.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 习近平致信祝贺中国国际电视台开播10周年强调 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　贺  信&lt;/p&gt;&lt;p&gt;　　值此中国国际电视台开播10周年之际，我谨表示祝贺！向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候！&lt;/p&gt;&lt;p&gt;　　新起点上，希望你们以新时代中国特色社会主义思想为指导，践行联接中外、沟通世界的职责使命，加强国际传播能力建设，创新传播载体和方式，生动宣介中国式现代化建设成就，积极促进中外民心相通，展现可信、可爱、可敬的中国形象，为深化文明交流互鉴、推动构建人类命运共同体作出新贡献。&lt;/p&gt;&lt;p&gt;　　习近平    &lt;/p&gt;&lt;p&gt;　　2026年12月31日  &lt;/p&gt;&lt;p&gt;　　（新华社北京12月31日电）  &lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　新华社北京12月31日电  在中国国际电视台开播10周年之际，中共中央总书记、国家主席、中央军委主席习近平发来贺信表示祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候。&lt;/p&gt;&lt;p&gt;　　习近平在贺信中强调，新起点上，希望你们以新时代中国特色社会主义思想为指导，践行联接中外、沟通世界的职责使命，加强国际传播能力建设，创新传播载体和方式，生动宣介中国式现代化建设成就，积极促进中外民心相通，展现可信、可爱、可敬的中国形象，为深化文明交流互鉴、推动构建人类命运共同体作出新贡献。（贺信全文另发）&lt;/p&gt;&lt;p&gt;　　中国国际电视台（CGTN）开播10周年座谈会31日在京举行。会上宣读了习近平的贺信。中共中央政治局委员、中央宣传部部长李书磊出席并讲话。他表示，要深入学习贯彻习近平总书记重要贺信精神，切实增强做好国际传播工作的责任感使命感，深化主流媒体国际传播机制改革创新，加快推进数智化转型，建强国际传播人才队伍，提升用文化同世界对话的能力。&lt;/p&gt;&lt;p&gt;　　会上，中国国际电视台负责人和职工代表、外籍员工代表发言。&lt;/p&gt;&lt;p&gt;　　中国国际电视台是中央广播电视总台旗下的国际传播平台，成立于2016年12月31日，每天24小时不间断用85种语言面向全球播出。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 习近平致信祝贺中国国际电视台开播10周年强调 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201508&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201508.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201508.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201508.html#[01版：要闻] 加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 中俄两国元首互致新年贺电</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201509.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 中俄两国元首互致新年贺电 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 中俄两国总理互致新年贺电 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月31日电  2026年12月31日，国家主席习近平和俄罗斯总统普京互致新年贺电。&lt;/p&gt;&lt;p&gt;　　习近平代表中国政府和中国人民，向普京总统和俄罗斯人民致以诚挚祝贺和美好祝愿。习近平指出，2026年是中俄战略协作伙伴关系建立30周年和《中俄睦邻友好合作条约》签署25周年，两国关系继往开来，取得新的重要发展。这一年，中俄双边贸易额再创历史新高，能源合作稳步推进，新兴领域合作动能持续释放，“教育年”活动如火如荼，人员往来更加便利，中俄世代友好的社会基础和民意基础日益巩固。&lt;/p&gt;&lt;p&gt;　　习近平强调，2027年，我愿同普京总统继续保持密切交往，引领中俄关系始终沿着正确方向开拓进取、稳步前行，为增进两国人民福祉、促进世界发展进步作出新的贡献。&lt;/p&gt;&lt;p&gt;　　普京总统向习近平主席致以衷心的节日祝贺，祝中国人民幸福安康。普京表示，即将过去的一年，俄中关系取得丰硕成果。两国隆重庆祝《俄中睦邻友好合作条约》签署25周年和俄中战略协作伙伴关系建立30周年。我同习近平主席多次会晤，为两国重点领域合作指明新方向。俄中贸易额再创新高。“俄中教育年”顺利启动，有效增进两国人文交流。俄方将继续同中方一道，坚定不移持续巩固俄中全面战略协作伙伴关系。我期待同习近平主席以各种形式保持联系。&lt;/p&gt;&lt;p&gt;　　同日，国务院总理李强同俄罗斯总理米舒斯京互致新年贺电。李强表示，在习近平主席和普京总统战略引领下，中俄关系进入更有作为、更快发展的新阶段。中方愿同俄方一道落实好两国元首达成的重要共识，推动中俄关系与合作持续向前发展，更好惠及两国人民。米舒斯京表示，在双方共同努力下，俄中双边贸易额再创历史新高，重大合作项目取得丰硕成果，相信两国合作将迈上更高水平。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 中俄两国总理互致新年贺电 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201509&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201509.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201509.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 中俄两国元首互致新年贺电 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201509.html#[01版：要闻] 中俄两国元首互致新年贺电</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[01版：要闻] 全国政协举行新年茶话会</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201510.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 全国政协举行新年茶话会 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 习近平发表重要讲话&lt;/p&gt;&lt;p&gt;李强赵乐际蔡奇丁薛祥李希韩正出席  王沪宁主持 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 01 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　12月31日，全国政协在北京举行新年茶话会。中共中央总书记、国家主席、中央军委主席习近平在茶话会上发表重要讲话。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　新华社记者  岳月伟摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/1b982c58-22bf-4d75-a187-bd028be7dffc.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　12月31日，全国政协在北京举行新年茶话会。党和国家领导人习近平、李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希、韩正出席茶话会。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　新华社记者  谢环驰摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/f3cba476-ad76-4d54-9a74-00987d503426.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　新华社北京12月31日电  中国人民政治协商会议全国委员会12月31日上午在全国政协礼堂举行新年茶话会。党和国家领导人习近平、李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希、韩正等同各民主党派中央、全国工商联负责人和无党派人士代表、中央和国家机关有关方面负责人以及首都各族各界人士代表欢聚一堂，共迎2027年元旦。&lt;/p&gt;&lt;p&gt;　　中共中央总书记、国家主席、中央军委主席习近平发表重要讲话。（讲话全文见第二版）他强调，历史由人民书写，辉煌靠实干铸就。全党全国各族人民要更加紧密地团结起来，勠力同心、奋发进取，为以中国式现代化全面推进强国建设、民族复兴伟业而不懈奋斗。&lt;/p&gt;&lt;p&gt;　　习近平代表中共中央、国务院和中央军委，向各民主党派、工商联和无党派人士，向全国各族人民，向香港同胞、澳门同胞、台湾同胞和海外侨胞，向关心和支持中国现代化建设的各国朋友，致以美好祝福！&lt;/p&gt;&lt;p&gt;　　习近平指出，2026年是“十五五”开局之年。一年来，中共中央团结带领全党全国各族人民锐意进取、攻坚克难，顺利完成经济社会发展主要目标任务，推动党和国家事业取得新进展新成效。我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，改革开放不断深化，民生保障力度加大，社会大局保持稳定，实现“十五五”良好开局。这些工作和成效，增强了我们应变局、开新局的志气和底气，鼓舞了全国各族人民奋勇前进的决心和信心。&lt;/p&gt;&lt;p&gt;　　习近平强调，一年来，人民政协认真贯彻落实中共中央决策部署，聚焦“十五五”规划编制实施开展政治协商、民主监督、参政议政，为党和国家事业发展作出了新贡献。&lt;/p&gt;&lt;p&gt;　　习近平指出，2027年，中国共产党将召开第二十一次全国代表大会，这是党和国家政治生活中的一件大事。我们要坚持稳中求进工作总基调，统筹推进“五位一体”总体布局、协调推进“四个全面”战略布局，更好统筹国内国际两个大局，更好统筹发展和安全，推动经济持续向新向优向好发展，保持社会和谐稳定，以实际行动迎接中共二十一大胜利召开。&lt;/p&gt;&lt;p&gt;　　习近平强调，人民政协要聚焦党和国家中心任务履职尽责，发挥专门协商机构作用，加强思想政治引领，多献务实管用的良策，更加广泛地凝聚人心、凝聚共识、凝聚智慧、凝聚力量。&lt;/p&gt;&lt;p&gt;　　茶话会由中共中央政治局常委、全国政协主席王沪宁主持。他表示，要认真学习贯彻习近平总书记重要讲话精神，毫不动摇坚持中国共产党的全面领导和中共中央集中统一领导，坚持团结和民主两大主题，坚持聚焦党和国家中心任务履职尽责，发挥人民政协作为专门协商机构作用，汇聚强大正能量，画好最大同心圆，以实际行动迎接中共二十一大胜利召开，为全面建成社会主义现代化强国、以中国式现代化全面推进中华民族伟大复兴而不懈奋斗。&lt;/p&gt;&lt;p&gt;　　农工党中央主席何维代表各民主党派中央、全国工商联和无党派人士致辞，表示将更加紧密地团结在以习近平同志为核心的中共中央周围，坚守合作初心，发挥中国新型政党制度优势，为不断开创中国式现代化新局面作出新贡献。&lt;/p&gt;&lt;p&gt;　　文艺工作者现场表演了精彩的节目。最后，全场起立高唱《没有共产党就没有新中国》。会场内洋溢着喜庆祥和的节日气氛。&lt;/p&gt;&lt;p&gt;　　在京中共中央政治局委员、中央书记处书记，全国人大常委会、国务院部分领导同志，全国政协领导同志和曾任全国政协副主席的在京老同志出席茶话会。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 习近平发表重要讲话&lt;/p&gt;&lt;p&gt;李强赵乐际蔡奇丁薛祥李希韩正出席  王沪宁主持 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201510&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201510.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201510.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 全国政协举行新年茶话会 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201510.html#[01版：要闻] 全国政协举行新年茶话会</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 在全国政协新年茶话会上的讲话</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201511.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 在全国政协新年茶话会上的讲话 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; （2026年12月31日） &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							习近平&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;同志们，朋友们：&lt;/p&gt;&lt;p&gt;　　大家好！很高兴同大家欢聚一堂，畅叙友情、共商国是，一起辞旧迎新。&lt;/p&gt;&lt;p&gt;　　首先，我代表中共中央、国务院和中央军委，向各民主党派、工商联和无党派人士，向全国各族人民，向香港同胞、澳门同胞、台湾同胞和海外侨胞，向关心和支持中国现代化建设的各国朋友，致以美好祝福！&lt;/p&gt;&lt;p&gt;　　2026年是“十五五”开局之年。一年来，中共中央团结带领全党全国各族人民锐意进取、攻坚克难，顺利完成经济社会发展主要目标任务，推动党和国家事业取得新进展新成效。我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，改革开放不断深化，民生保障力度加大，社会大局保持稳定，实现“十五五”良好开局。预计全年经济增长4.6%左右，增速继续位居全球主要经济体前列，总量约148万亿元。我们隆重庆祝中国共产党成立105周年，召开中共二十届五中全会部署持之以恒推进全面从严治党，开展树立和践行正确政绩观学习教育。积极推进社会主义民主法治建设，巩固和发展最广泛的爱国统一战线。扎实做好宣传思想文化工作，持续加强生态文明建设，高质量推进国防和军队现代化。支持香港、澳门更好融入和服务国家发展大局。深化两岸交流合作，坚定不移推进祖国统一大业。积极推动落实四大全球倡议，推动构建人类命运共同体。这些工作和成效，增强了我们应变局、开新局的志气和底气，鼓舞了全国各族人民奋勇前进的决心和信心。&lt;/p&gt;&lt;p&gt;　　同志们、朋友们！&lt;/p&gt;&lt;p&gt;　　一年来，人民政协认真贯彻落实中共中央决策部署，聚焦“十五五”规划编制实施开展政治协商、民主监督、参政议政，为党和国家事业发展作出了新贡献。&lt;/p&gt;&lt;p&gt;　　同志们、朋友们！&lt;/p&gt;&lt;p&gt;　　2027年，中国共产党将召开第二十一次全国代表大会，这是党和国家政治生活中的一件大事。我们要坚持稳中求进工作总基调，统筹推进“五位一体”总体布局、协调推进“四个全面”战略布局，更好统筹国内国际两个大局，更好统筹发展和安全，推动经济持续向新向优向好发展，保持社会和谐稳定，以实际行动迎接中共二十一大胜利召开。&lt;/p&gt;&lt;p&gt;　　人民政协要聚焦党和国家中心任务履职尽责，发挥专门协商机构作用，加强思想政治引领，多献务实管用的良策，更加广泛地凝聚人心、凝聚共识、凝聚智慧、凝聚力量。&lt;/p&gt;&lt;p&gt;　　同志们、朋友们！&lt;/p&gt;&lt;p&gt;　　历史由人民书写，辉煌靠实干铸就。全党全国各族人民要更加紧密地团结起来，勠力同心、奋发进取，为以中国式现代化全面推进强国建设、民族复兴伟业而不懈奋斗。&lt;/p&gt;&lt;p&gt;　　谢谢大家！&lt;/p&gt;&lt;p&gt;　　（新华社北京12月31日电）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;习近平&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; （2026年12月31日） &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201511&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201511.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201511.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 在全国政协新年茶话会上的讲话 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201511.html#[02版：要闻] 在全国政协新年茶话会上的讲话</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 深入学习贯彻党的二十届五中全会精神</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201512.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 《求是》杂志发表习近平总书记重要文章 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 深入学习贯彻党的二十届五中全会精神 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月31日电  2027年1月1日出版的第1期《求是》杂志将发表中共中央总书记、国家主席、中央军委主席习近平的重要文章《深入学习贯彻党的二十届五中全会精神》。&lt;/p&gt;&lt;p&gt;　　文章指出，治国必先治党、治党务必从严、党强才能国强。我们党要长期执政，团结带领全国各族人民顺利推进中国式现代化，完成强国建设、民族复兴伟业，如果不正视党的建设面临的突出问题、以严实举措把党治理好建设强，那就不可能做到。持之以恒推进全面从严治党反映了全党的共同意志和全国人民的共同期盼，是势之必然的战略抉择，而决不是权宜之计，全党同志特别是各级领导干部务必想得深、悟得透、谋得远。&lt;/p&gt;&lt;p&gt;　　文章强调要进一步提高对持之以恒推进全面从严治党重要性紧迫性的认识，并对一些需要引起重视的问题旗帜鲜明地作出回答。针对“全面从严治党抓得这么紧为什么腐败问题还这么多”的问题，文章指出，党的十八大以来，管党治党不可谓不严，惩治腐败力度不可谓不大，但至今仍有不少干部被查处，这主要说明两点：一是我们党反腐败能力在提升、成效很显著；二是反腐败斗争形势严峻复杂，清除存量、遏制增量必须持续努力、久久为功。反腐败斗争永远在路上，没有休止符。只要坚持不懈抓，就一定能一步步实现海晏河清。&lt;/p&gt;&lt;p&gt;　　针对“全面从严治党是挫伤了干部积极性还是从根本上激发了干部积极性”的问题，文章指出，全面从严治党挫伤干部积极性的说法是站不住脚的。全面从严治党束缚的不是干部干事创业的手脚，而是乱伸乱动的手脚。全面从严治党的制度规矩既是“紧箍咒”，也是“护身符”。对腐败变质的干部进行严惩，也是对好干部的激励和保护。干部的积极性如果要靠放松约束、满足私利来激发，那就害莫大焉！&lt;/p&gt;&lt;p&gt;　　针对“全面从严治党是妨碍了经济社会发展还是保障和促进了经济社会发展”的问题，文章指出，党的十八大以来党和国家事业取得历史性成就、发生历史性变革，全面从严治党发挥了根本保障作用，“妨碍发展论”显然与事实不符。全面从严治党是扶正祛邪、清淤除障、纠偏治乱，坚决整治一切不正之风和腐败现象，保护的是公平竞争的市场环境，激发的是干事创业的正能量，阻止的是将不法利益掺杂其中、损害人民根本利益的有害经济行为。&lt;/p&gt;&lt;p&gt;　　针对“全面从严治党是损害了党的形象还是提升了党的形象”的问题，文章指出，全面从严治党是否损害党的形象，人民群众最有发言权。我们党的形象不是自我包装、自我美化出来的，而是在立党为公、执政为民的长期实践中树立起来的，是在不断坚持真理、修正错误中得到提升的。对党的队伍中的缺点错误有清醒认识，并敢于纠正，不文过饰非、讳疾忌医，这本身就是人民群众看重的一种好形象。通过全面从严治党，我们党得到革命性锻造、更加坚强有力，党心军心民心高度凝聚。人民群众看到我们党对腐败零容忍的态度和行动，对党更加信任、更加热爱、更加拥护了，党在人民群众中的形象进一步提升了。&lt;/p&gt;&lt;p&gt;　　针对“全面从严治党能不能始终充满信心”的问题，文章指出，一项工作有没有信心抓下去、抓成功，关键看相关决策是否行之有效、是否得民心顺民意。经过这些年努力，全面从严治党各方面有利条件在增加，全党的信心越来越足。面向未来，不管遇到什么难题，不管经受多大风浪考验，我们都要保持定力、坚定信心，一以贯之全面从严治党，不能有丝毫犹疑和退缩。否则，就会半途而废，甚至前功尽弃。&lt;/p&gt;&lt;p&gt;　　文章指出，要准确把握全会关于持之以恒推进全面从严治党的重点部署。第一，着力增强共产党人的党性。必须把增强党性作为全面从严治党的根本性任务，推动党员、干部把加强党性修养作为终身课题，强化对党忠诚教育，坚持用党的创新理论凝心铸魂，用党的优良传统和中华优秀传统文化涵养党性，在实践中锤炼党性，加强党性鉴别。第二，严格贯彻执行民主集中制。要完善党中央集中统一领导的体制机制、党中央重大决策部署落实机制，严格执行向党中央请示报告制度，确保党中央权威和集中统一领导。以规范“一把手”履职用权为重点，坚持和完善党内民主制度，完善党委（党组）议事规则和决策程序，全面提高各级领导班子科学决策、民主决策、依法决策水平。第三，充分发挥党的组织优势。要着眼于建设一支政治过硬、本领高强、作风优良、纪律严明的高素质干部队伍，提高选人用人质量，加强干部教育管理，推动干部树立和践行正确政绩观、保持干事创业精气神。体系化推进各层级各领域党组织建设，强化党组织政治功能和组织功能，确保党的组织体系上下贯通、执行有力。第四，持续强化正风肃纪。要紧紧围绕保持党同人民群众的血肉联系，走好新时代党的群众路线，把中央八项规定作为必须长期坚持的铁规矩、硬杠杠，推进作风建设常态化长效化。坚持把加强纪律建设作为全面从严治党的治本之策，严肃党的政治纪律和政治规矩并带动其他各项纪律全面从严，综合发挥纪律教育约束、保障激励作用。第五，始终保持党的肌体健康。要坚持不敢腐不能腐不想腐一体推进，保持反腐败高压态势，加强对权力运行的制约和监督，夯实崇廉拒腐思想根基，确保党不变质不变色不变味。&lt;/p&gt;&lt;p&gt;　　文章指出，要切实抓好《决定》部署的贯彻落实。深入学习贯彻全会精神，是当前和今后一个时期全党的重大政治任务。要统筹兼顾、突出重点、注重实效，把《决定》各项部署落实到位。要加强组织领导，深入学习贯彻新时代党建思想，持续在解决突出问题上下功夫，强化责任落实。&lt;/p&gt;&lt;p&gt;　　文章对做好岁末年初各项工作提出要求，强调要巩固拓展树立和践行正确政绩观学习教育成果，推动经济持续向新向优向好发展，抓实抓细民生保障和安全稳定。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 《求是》杂志发表习近平总书记重要文章 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201512&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201512.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201512.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 深入学习贯彻党的二十届五中全会精神 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201512.html#[02版：要闻] 深入学习贯彻党的二十届五中全会精神</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 新征程上的每一步，都凝结着大家辛勤的付出</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201513.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 新征程上的每一步，都凝结着大家辛勤的付出 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——习近平主席二〇二七年新年贺词启示录① &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报评论员&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　“新征程上的每一步，都凝结着大家辛勤的付出，积聚着奋发向上的力量，也成就着每个人的荣光和梦想。”&lt;/p&gt;&lt;p&gt;　　习近平主席在二〇二七年新年贺词中，深情回顾过去一年锚定目标、稳扎稳打的不平凡历程，深情点赞“千万奋斗者的奉献”。殷切话语，道出中国发展进步的内在逻辑，带给人们砥砺奋进的信心和力量。&lt;/p&gt;&lt;p&gt;　　人民是历史的创造者，是中国式现代化的主体。自成立以来，我们党深深植根人民、一切为了人民、紧紧依靠人民，创造了一个又一个举世瞩目的伟大成就。&lt;/p&gt;&lt;p&gt;　　新时代以来，我们之所以能书写两大奇迹新篇章，靠的就是亿万人民的浩瀚智慧和辛勤汗水。&lt;/p&gt;&lt;p&gt;　　走过不平凡的2026年，亿万人民在党中央坚强领导下凝心聚力、团结奋斗，顶风破浪、顶压前行，取得了来之不易的成绩。&lt;/p&gt;&lt;p&gt;　　在变乱交织的世界中，我们走得从容。&lt;/p&gt;&lt;p&gt;　　预计全年经济增长4.6%左右，增速继续位居全球主要经济体前列，折射中国经济大船的底盘更加稳固；粮食产量连续3年突破1.4万亿斤，稳稳托起中国人的三餐四季；“十五五”规划纲要确定的109项重大工程项目次第铺展，宏伟蓝图稳步变为美好现实。&lt;/p&gt;&lt;p&gt;　　“中国政策的连续性和可预期性本身就是当今世界的稀缺资源。”越来越多的人认识到，国际风云变幻中，中国是世界的“确定性基石”和“稳定性港湾”。&lt;/p&gt;&lt;p&gt;　　“风雨不动安如山”，中国共产党是风雨来袭时全体人民最可靠的主心骨。在以习近平同志为核心的党中央坚强领导下，亿万人民凝聚起守正创新、攻坚克难的磅礴力量。&lt;/p&gt;&lt;p&gt;　　人民永远是我们党最坚实的依托、最强大的底气。想人民之所想，行人民之所嘱，前进路上纵有千难万险，我们一定能够不断续写两大奇迹新篇章。&lt;/p&gt;&lt;p&gt;　　在推动经济向新向优发展中，我们走得坚定。&lt;/p&gt;&lt;p&gt;　　从超级计算机“灵晟”登顶全球榜单，到国产人工智能大模型引领开源生态，从中国火箭回收海陆双捷，到世纪工程平陆运河通江达海……&lt;/p&gt;&lt;p&gt;　　扑面而来的未来感化为中华大地上的日常。一张张“靓丽名片”见证中国式现代化的万千气象，见证科技创新和产业创新深度融合的丰硕成果。&lt;/p&gt;&lt;p&gt;　　亲历日新月异的发展进步，我们都有一个共同的感受——创新驱动是推动高质量发展行稳致远的关键密码，都有一个共同的体会——今天的中国站在创造未来的源头上。&lt;/p&gt;&lt;p&gt;　　推进中国式现代化，每一个人都是主角，每一份付出都弥足珍贵。今天，亿万人民在党的领导下焕发出前所未有的历史主动精神、历史创造精神，正在信心百倍书写着新时代中国发展的伟大历史。&lt;/p&gt;&lt;p&gt;　　锚定强国建设、民族复兴的目标不动摇，汇集亿万人民智慧和力量，中国向前发展就拥有最深厚的力量源泉。&lt;/p&gt;&lt;p&gt;　　在创造幸福生活的道路上，我们走得稳实。&lt;/p&gt;&lt;p&gt;　　生机勃发的发展图景，也连着千家万户的柴米油盐。学前教育花费更少了，社区食堂烟火更旺了，住房公积金用途更广了，身边的公园绿地更多了……这些变化可感可及，映照“小家”热气腾腾、“大家”蒸蒸日上。&lt;/p&gt;&lt;p&gt;　　从城市更新让老胡同老弄堂焕发新颜，到乡村振兴给乡亲们带来更多实惠；从社会保障网进一步织密扎牢，到在高质量发展中扎实推进共同富裕……沉甸甸的民生答卷，写在万家灯火、物阜民丰中。&lt;/p&gt;&lt;p&gt;　　实践表明，亿万人民对美好生活的向往与追求，是中国发展最大的内生动力，也是中国经济发展长期向好的深厚根基。坚持投资于物和投资于人紧密结合，在发展中保障和改善民生，我国发展空间广阔。&lt;/p&gt;&lt;p&gt;　　“幸福是每个人心中的美好向往，是点亮千家万户的那盏灯，需要大家一起创造和守护。”习近平主席的话语，既是对过往奋斗路的深刻总结，也是对前方奋进路的深刻昭示。&lt;/p&gt;&lt;p&gt;　　从历史深处走来，向壮阔未来前进。&lt;/p&gt;&lt;p&gt;　　让我们带着热爱和期许，一起拼搏、一起奋斗。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;本报评论员&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——习近平主席二〇二七年新年贺词启示录① &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201513&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201513.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201513.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 新征程上的每一步，都凝结着大家辛勤的付出 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201513.html#[02版：要闻] 新征程上的每一步，都凝结着大家辛勤的付出</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 汇聚海内外中华儿女团结奋进的磅礴力量</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201514.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 汇聚海内外中华儿女团结奋进的磅礴力量 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——习近平主席二〇二七年新年贺词引发海外华侨华人热烈反响 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　新年前夕，国家主席习近平发表二〇二七年新年贺词，海外华侨华人第一时间收听收看。他们对本报记者表示，新年贺词回望“十五五”开局之年的奋斗历程，展现中国式现代化的万千气象，饱含对海内外中华儿女的深情厚谊，激励大家从对幸福的美好向往中汲取奋进力量，共同谱写中国式现代化新篇章。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“家乡的变化是中国经济社会发展成就的生动缩影”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　“每次聆听习近平主席的新年贺词，总能让我感受到来自祖籍国的温暖。”泰国中华总商会主席林楚钦表示，习近平主席对百姓生活的牵挂、对国家未来发展的殷切期许，深深感染着海外中华儿女。过去一年，面对复杂严峻的外部环境，中国经济迎难而上，“十五五”实现良好开局，让广大华侨华人倍感振奋。“40多年来，每次回到家乡，都能感受到新的变化。从过去牵挂家乡亲人的衣食冷暖，到如今同乡亲们一道探讨产业发展、经贸合作，家乡的变化是中国经济社会发展成就的生动缩影。”&lt;/p&gt;&lt;p&gt;　　“习近平主席在新年贺词中提到甘肃会宁地震，要求做好善后安置工作，又欢迎海外侨胞常回家看看，让我这个远在海外的西北人格外感动。”沙特智慧宫语言公司董事长马永亮说，地震发生后，沙特中国西北总商会携手吉达分会，联合沙特吉达华商会开展爱心捐赠活动。“虽然身在海外，但我们始终心系中国、情牵家乡。对侨胞的关怀让我们更加深切地感受到，祖国永远是我们温暖而坚实的后盾。”&lt;/p&gt;&lt;p&gt;　　“‘不忘来路，坚守正路，走好新的长征路’，习近平主席的这番话让我感触很深。”法国华侨华人会主席郑金标说，2026年5月，他组织旅法侨界会长团，重走习近平主席与法国总统马克龙在法国西南部山区共同走过的路。7月底，他又组织会长团回国参访，见证中国日新月异的变化。“两条路，走下来感受很深，中法关系越走越实，中国发展越走越稳。”&lt;/p&gt;&lt;p&gt;　　“中华儿女无论身在何方，血脉始终相连。”亚洲地区中国统促会联合总会、阿联酋中国和平统一促进会会长陈志祥表示，习近平主席的深情寄语道出了海外侨胞最真切的家国情怀。旅居阿联酋20余年，他切身感受到中国国际影响力与日俱增。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“越来越多的中国创新成果为当地民众的生活带来便利”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　“习近平主席在新年贺词中谈到科技创新和产业创新深度融合，关键核心技术接连突破。身处海外的我们对此深感骄傲。”南非开普敦华星艺术团团长董钢表示，在南非，马路上行驶的中国品牌汽车越来越多，身边不少南非朋友都对中国汽车的智能化配置和过硬品质赞不绝口。“越来越多的中国创新成果为当地民众的生活带来便利，这让海外侨胞十分自豪。”&lt;/p&gt;&lt;p&gt;　　墨西哥尤卡坦半岛华人华侨联合会会长白义表示，聆听习近平主席的新年贺词，深切感受到中国经济的强大韧性和蓬勃的创新活力。过去一年，他亲历了中墨联合考古项目在玛雅遗址启动，看到越来越多当地学生走进中文课堂，也见证了中墨经贸往来日益密切、中国“智”造加速融入当地民众的日常生活。“新的一年，我们将继续发挥融通中外的优势，在深化中墨务实合作与文明互鉴中多做实事。”&lt;/p&gt;&lt;p&gt;　　巴基斯坦华侨华人协会会长喇杰廉说，不久前，巴基斯坦航天员齐尚·阿里成为首位到访中国空间站的外籍航天员，令无数巴基斯坦民众欢欣鼓舞。中餐申遗成功，更是在巴基斯坦掀起一股“中餐热”，许多当地民众纷纷在互联网上分享自己的中国美食记忆。“随着中国‘十五五’规划稳步实施、高水平对外开放不断扩大，相信中巴合作将结出更多硕果。我们将继续在各行各业努力奋斗，为深化中巴传统友好贡献力量。”&lt;/p&gt;&lt;p&gt;　　“中国气韵、现代气派、青春气质，让中华文化在守正创新中光彩熠熠。”习近平主席的这番话引起德国中欧文化艺术交流协会会长陈媛媛的强烈共鸣。近年来，协会将中国舞、中华民族服饰和非遗技艺等带到德国。看到当地民众为中国传统技艺由衷鼓掌，陈媛媛深切感受到，他们对中华文化的兴趣正从最初的好奇逐渐转向理解与欣赏。“从景德镇手工瓷业遗存列入《世界遗产名录》到中餐申遗成功，中华文化在海外的吸引力不断增强，正从‘被观看’变为‘被向往’，让我们倍感自豪与自信。”&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“一个强大的中国，为地区和平稳定带来希望”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　“身处中东，我们深知和平的珍贵。”伊朗华侨华人联合会执行会长曹海旺说，过去一年，地区局势动荡不安。2026年3月，形势最为严峻时，在中国政府和中国驻伊朗使领馆帮助下，大批侨胞顺利撤离伊朗。“中国在地区安全事务中发挥着越来越重要的协调作用。一个强大的中国，为地区和平稳定带来希望，也为世界发展繁荣贡献智慧和力量。”&lt;/p&gt;&lt;p&gt;　　奥地利华人总会荣誉会长郑成义表示，当前，国际形势变乱交织，世界经济复苏乏力，中国坚持和平发展，积极推动大国协调合作，为动荡的世界注入宝贵的稳定力量。“身在中东欧，我深切感受到，中国持续敞开大门，坚持互利共赢、共同发展，为包括中东欧国家在内的各国带来实实在在的合作机遇。”郑成义表示，新的一年里，自己将继续发挥融通中外优势，积极向当地社会讲清楚中国坚持开放合作、追求共同繁荣的立场，促进相互理解。&lt;/p&gt;&lt;p&gt;　　巴西中国和平统一促进会会长张小春表示，习近平主席倡导各国“立己达人、美美与共、同行大道”，为深化中国与巴西民间交流合作指明了方向。“海外侨胞既是中华文化的传承者，也是两国友好的促进者。新的一年，我们将把爱国热情转化为实际行动，推动两国经贸合作和人文交流不断走深走实，让两国人民共享发展成果。”&lt;/p&gt;&lt;p&gt;　　“‘常念乡音无改，最是故乡月明’，习近平主席的深情寄语，令身处千岛之国的我们倍感温暖。”印度尼西亚《国际日报》执行社长张文喜表示，过去一年，中国式现代化迈出坚实步伐，科技创新亮点纷呈，中华文化在守正创新中绽放独特魅力，让广大旅居印尼的华侨华人深感自豪。“作为海外华文媒体人，讲好中国故事、传播中华文化是我们矢志不渝的初心。新的一年，我们将继续用真实、立体的笔触展现新时代中国的蓬勃生机与和平理念，为推动中印尼友好合作、助力中华民族伟大复兴贡献更大力量。”&lt;/p&gt;&lt;p&gt;　　（本报巴黎、曼谷、柏林、迪拜、利雅得、伊斯兰堡、约翰内斯堡、墨西哥城、雅加达、里约热内卢12月31日电  记者尚凯元、张矜若、刘仲华、焦翔、任皓宇、赵益普、戴楷然、程是颉、曹师韵、陈海琪）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——习近平主席二〇二七年新年贺词引发海外华侨华人热烈反响 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201514&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201514.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201514.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 汇聚海内外中华儿女团结奋进的磅礴力量 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201514.html#[02版：要闻] 汇聚海内外中华儿女团结奋进的磅礴力量</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 在全国政协新年茶话会上的致辞</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201515.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 在全国政协新年茶话会上的致辞 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; （2026年12月31日） &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							农工党中央主席  何  维&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;同志们，朋友们：&lt;/p&gt;&lt;p&gt;　　值此辞旧迎新之际，我谨代表各民主党派中央、全国工商联和无党派人士，向伟大的中国共产党致以崇高的敬意！向全国各族人民，向港澳台同胞和海外侨胞致以美好的祝福！&lt;/p&gt;&lt;p&gt;　　2026年，极不平凡、极不寻常。&lt;/p&gt;&lt;p&gt;　　这一年，以习近平同志为核心的中共中央以强大战略定力、系统部署安排、扎实规划实施，团结带领全国各族人民锐意进取、奋勇拼搏，有效应对各种外部冲击和内部挑战，推动我国经济稳健前行、向新向优，实现“十五五”良好开局，续写“两大奇迹”新篇章。&lt;/p&gt;&lt;p&gt;　　这一年，中国共产党召开二十届五中全会，对持之以恒推进全面从严治党作出战略部署，彰显强党强国的历史主动。隆重庆祝中国共产党成立105周年，纪念中国工农红军长征胜利90周年、江泽民同志诞辰100周年、孙中山先生诞辰160周年。祖国统一大业大势不可阻挡，海内外中华儿女共增团结奋进的新力量。&lt;/p&gt;&lt;p&gt;　　这一年，元首外交开辟中国特色大国外交新境界，APEC深圳会议硕果累累，中俄美元首历史性会晤，为变乱交织的世界提供了和平发展的稳定性和确定性，为建设更加美好的世界确定了构建人类命运共同体的大方向。&lt;/p&gt;&lt;p&gt;　　这一年，各民主党派、无党派人士扎实开展“参政为公、实干为民”主题教育，工商联深入开展树立和践行正确政绩观学习教育，坚持不懈用习近平新时代中国特色社会主义思想凝心铸魂，聚焦服务“十五五”发展广泛调查研究、深入协商议政、积极建言献策、扎实开展民主监督，坚定做中国共产党的好参谋、好帮手、好同事。&lt;/p&gt;&lt;p&gt;　　同志们、朋友们！2027年我们将迎来举世瞩目的中共二十一大，迎来中国人民解放军建军100周年、香港回归30周年。我们将更加紧密地团结在以习近平同志为核心的中共中央周围，坚守合作初心，发挥中国新型政党制度优势，为不断开创中国式现代化新局面作出新贡献！&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;农工党中央主席  何  维&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; （2026年12月31日） &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201515&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201515.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201515.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 在全国政协新年茶话会上的致辞 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201515.html#[02版：要闻] 在全国政协新年茶话会上的致辞</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 全国政协举行新年茶话会</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201517.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 全国政协举行新年茶话会 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 习近平发表重要讲话&lt;/p&gt;&lt;p&gt;李强赵乐际蔡奇丁薛祥李希韩正出席  王沪宁主持 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　12月31日，全国政协在北京举行新年茶话会。中共中央总书记、国家主席、中央军委主席习近平在茶话会上发表重要讲话。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　新华社记者  岳月伟摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/1b982c58-22bf-4d75-a187-bd028be7dffc.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　12月31日，全国政协在北京举行新年茶话会。党和国家领导人习近平、李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希、韩正出席茶话会。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　新华社记者  谢环驰摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/f3cba476-ad76-4d54-9a74-00987d503426.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　新华社北京12月31日电  中国人民政治协商会议全国委员会12月31日上午在全国政协礼堂举行新年茶话会。党和国家领导人习近平、李强、赵乐际、王沪宁、蔡奇、丁薛祥、李希、韩正等同各民主党派中央、全国工商联负责人和无党派人士代表、中央和国家机关有关方面负责人以及首都各族各界人士代表欢聚一堂，共迎2027年元旦。&lt;/p&gt;&lt;p&gt;　　中共中央总书记、国家主席、中央军委主席习近平发表重要讲话。（讲话全文见第二版）他强调，历史由人民书写，辉煌靠实干铸就。全党全国各族人民要更加紧密地团结起来，勠力同心、奋发进取，为以中国式现代化全面推进强国建设、民族复兴伟业而不懈奋斗。&lt;/p&gt;&lt;p&gt;　　习近平代表中共中央、国务院和中央军委，向各民主党派、工商联和无党派人士，向全国各族人民，向香港同胞、澳门同胞、台湾同胞和海外侨胞，向关心和支持中国现代化建设的各国朋友，致以美好祝福！&lt;/p&gt;&lt;p&gt;　　习近平指出，2026年是“十五五”开局之年。一年来，中共中央团结带领全党全国各族人民锐意进取、攻坚克难，顺利完成经济社会发展主要目标任务，推动党和国家事业取得新进展新成效。我国经济稳健前行，动能向新、结构向优态势更趋明显，新质生产力引领带动作用增强，改革开放不断深化，民生保障力度加大，社会大局保持稳定，实现“十五五”良好开局。这些工作和成效，增强了我们应变局、开新局的志气和底气，鼓舞了全国各族人民奋勇前进的决心和信心。&lt;/p&gt;&lt;p&gt;　　习近平强调，一年来，人民政协认真贯彻落实中共中央决策部署，聚焦“十五五”规划编制实施开展政治协商、民主监督、参政议政，为党和国家事业发展作出了新贡献。&lt;/p&gt;&lt;p&gt;　　习近平指出，2027年，中国共产党将召开第二十一次全国代表大会，这是党和国家政治生活中的一件大事。我们要坚持稳中求进工作总基调，统筹推进“五位一体”总体布局、协调推进“四个全面”战略布局，更好统筹国内国际两个大局，更好统筹发展和安全，推动经济持续向新向优向好发展，保持社会和谐稳定，以实际行动迎接中共二十一大胜利召开。&lt;/p&gt;&lt;p&gt;　　习近平强调，人民政协要聚焦党和国家中心任务履职尽责，发挥专门协商机构作用，加强思想政治引领，多献务实管用的良策，更加广泛地凝聚人心、凝聚共识、凝聚智慧、凝聚力量。&lt;/p&gt;&lt;p&gt;　　茶话会由中共中央政治局常委、全国政协主席王沪宁主持。他表示，要认真学习贯彻习近平总书记重要讲话精神，毫不动摇坚持中国共产党的全面领导和中共中央集中统一领导，坚持团结和民主两大主题，坚持聚焦党和国家中心任务履职尽责，发挥人民政协作为专门协商机构作用，汇聚强大正能量，画好最大同心圆，以实际行动迎接中共二十一大胜利召开，为全面建成社会主义现代化强国、以中国式现代化全面推进中华民族伟大复兴而不懈奋斗。&lt;/p&gt;&lt;p&gt;　　农工党中央主席何维代表各民主党派中央、全国工商联和无党派人士致辞，表示将更加紧密地团结在以习近平同志为核心的中共中央周围，坚守合作初心，发挥中国新型政党制度优势，为不断开创中国式现代化新局面作出新贡献。&lt;/p&gt;&lt;p&gt;　　文艺工作者现场表演了精彩的节目。最后，全场起立高唱《没有共产党就没有新中国》。会场内洋溢着喜庆祥和的节日气氛。&lt;/p&gt;&lt;p&gt;　　在京中共中央政治局委员、中央书记处书记，全国人大常委会、国务院部分领导同志，全国政协领导同志和曾任全国政协副主席的在京老同志出席茶话会。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 习近平发表重要讲话&lt;/p&gt;&lt;p&gt;李强赵乐际蔡奇丁薛祥李希韩正出席  王沪宁主持 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201517&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201517.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201517.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 全国政协举行新年茶话会 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201517.html#[02版：要闻] 全国政协举行新年茶话会</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[02版：要闻] 加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201518.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 习近平致信祝贺中国国际电视台开播10周年强调 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 02 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　贺  信&lt;/p&gt;&lt;p&gt;　　值此中国国际电视台开播10周年之际，我谨表示祝贺！向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候！&lt;/p&gt;&lt;p&gt;　　新起点上，希望你们以新时代中国特色社会主义思想为指导，践行联接中外、沟通世界的职责使命，加强国际传播能力建设，创新传播载体和方式，生动宣介中国式现代化建设成就，积极促进中外民心相通，展现可信、可爱、可敬的中国形象，为深化文明交流互鉴、推动构建人类命运共同体作出新贡献。&lt;/p&gt;&lt;p&gt;　　习近平    &lt;/p&gt;&lt;p&gt;　　2026年12月31日  &lt;/p&gt;&lt;p&gt;　　（新华社北京12月31日电）  &lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　新华社北京12月31日电  在中国国际电视台开播10周年之际，中共中央总书记、国家主席、中央军委主席习近平发来贺信表示祝贺，向电视台全体同志和支持中国国际传播事业的外国专家、友人致以问候。&lt;/p&gt;&lt;p&gt;　　习近平在贺信中强调，新起点上，希望你们以新时代中国特色社会主义思想为指导，践行联接中外、沟通世界的职责使命，加强国际传播能力建设，创新传播载体和方式，生动宣介中国式现代化建设成就，积极促进中外民心相通，展现可信、可爱、可敬的中国形象，为深化文明交流互鉴、推动构建人类命运共同体作出新贡献。（贺信全文另发）&lt;/p&gt;&lt;p&gt;　　中国国际电视台（CGTN）开播10周年座谈会31日在京举行。会上宣读了习近平的贺信。中共中央政治局委员、中央宣传部部长李书磊出席并讲话。他表示，要深入学习贯彻习近平总书记重要贺信精神，切实增强做好国际传播工作的责任感使命感，深化主流媒体国际传播机制改革创新，加快推进数智化转型，建强国际传播人才队伍，提升用文化同世界对话的能力。&lt;/p&gt;&lt;p&gt;　　会上，中国国际电视台负责人和职工代表、外籍员工代表发言。&lt;/p&gt;&lt;p&gt;　　中国国际电视台是中央广播电视总台旗下的国际传播平台，成立于2016年12月31日，每天24小时不间断用85种语言面向全球播出。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 习近平致信祝贺中国国际电视台开播10周年强调 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201518&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201518.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201518.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201518.html#[02版：要闻] 加强国际传播能力建设创新传播载体和方式 展现可信可爱可敬的中国形象</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 带着热爱和期许，一起奔赴二〇二七</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201519.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt;带着热爱和期许，一起奔赴二〇二七&lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt;——习近平主席新年贺词鼓舞广大干部群众团结一心、拼搏进取&lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　左图：船舶行驶在平陆运河。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　樊绍光摄（影像中国）&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　右图：中共一大会址。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　资料图片&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/13bf68f9-b836-4bab-8ef1-45ceabd716c0.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　毛乌素沙地。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　新华社记者  连  振摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/a07f88e3-0640-4372-89f5-4c6a089c7d65.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　航行中的遵义舰。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　陈永辉摄（人民视觉）&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　本版图片均为AI修饰生成水彩画&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/ae7aefbc-4a28-45e4-b73f-e7c9fd7359ba.jpg" style="max-width: 100%;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　霞光渐隐，星河初现。2026年12月31日，一份温暖的祝福如约而至——习近平主席发表二〇二七年新年贺词。&lt;/p&gt;&lt;p&gt;　　一字一句，饱含深情。回首2026，“十五五”开局之年的步伐，扎实而坚定。创新成果持续涌现、大国工程如火如荼、城乡面貌不断改善、生活水平稳步提升……千万奋斗者辛勤付出，积聚起奋发向上的力量，成就着荣光和梦想，共同书写了新征程上不平凡的业绩。&lt;/p&gt;&lt;p&gt;　　“不忘来路，坚守正路，走好新的长征路。”殷殷嘱托，催人奋进。幸福是每个人心中的美好向往，需要大家一起创造和守护。让我们带着热爱和期许，一起奔赴2027，去打拼、去奋斗，去拥抱又一程壮丽璀璨。&lt;/p&gt;&lt;p&gt;　　——编  者  &lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　平陆运河工程师覃遂志——&lt;/p&gt;&lt;p&gt;　　守好船闸，护好黄金水道&lt;/p&gt;&lt;p&gt;　　本报记者  张云河&lt;/p&gt;&lt;p&gt;　　平陆运河马道枢纽，巨型船闸巍然矗立。晚上7点，趁轮值空当，广西平陆运河建设有限公司工程管理部工程师覃遂志和同事收看习近平主席发表新年贺词。&lt;/p&gt;&lt;p&gt;　　“习近平主席在新年贺词中提到‘平陆运河通江达海’，字里行间满是奋进力量！”覃遂志说，“对我来说，过去一年，是拼搏的一年。”&lt;/p&gt;&lt;p&gt;　　平陆运河建设阶段，覃遂志负责船闸金属结构制造管理，厂家散在各地，经常要出差驻厂。运河船闸金属结构标准极高，容不得半点马虎。“我长期蹲守在厂里，督促厂家理顺加工流程，紧盯制造和安装质量。”覃遂志说，在大家共同努力下，船闸金属结构高质量完工。&lt;/p&gt;&lt;p&gt;　　运河通航后，覃遂志的工作重心随之转变，从工程建设转到常态化运营保障上来。如今，他在马道枢纽负责船舶过闸巡检、船闸检修维护。值班室大屏上实时显示设备运行状态，他和同事们轮班盯守，保障船闸平稳有序运行。靠着十几年西江船闸调度经验，他很快摸熟马道枢纽运行操作规程。&lt;/p&gt;&lt;p&gt;　　“安全没有小事，每一次巡检、每一次调度，都要慎之又慎。”覃遂志说，“新的一年，我要继续扎根马道枢纽，踏实做好本职工作，守好船闸关口，护好平陆运河这条黄金水道。一方面，持续绷紧安全这根弦，密切关注设备运行，及时排查处置隐患，保障通航顺畅；另一方面，多带年轻人，引导他们规范作业、锤炼本领。”&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　河南社区卫生服务中心护师王莉——&lt;/p&gt;&lt;p&gt;　　把健康意识“种”进心里&lt;/p&gt;&lt;p&gt;　　本报记者  张文豪&lt;/p&gt;&lt;p&gt;　　整理便携式助诊包、协调人员分工……2026年最后一天，在河南鹤壁山城区红旗社区卫生服务中心，主管护师王莉准备好元旦假期健康宣讲工作后，和值班医护人员一起收看习近平主席发表新年贺词。&lt;/p&gt;&lt;p&gt;　　“就业就学怎么样、看病就医难不难、养老托育好不好，我一直惦念着。”习近平主席的这句话让大家备受鼓舞，也感到重任在肩。&lt;/p&gt;&lt;p&gt;　　“预防、医疗、保健、康复、健康教育，都是我们的日常工作。”王莉打了个比方，“我们就像辖区公共卫生的‘防疫哨兵’、慢性疾病的‘长期园丁’、居民健康的‘服务管家’。”&lt;/p&gt;&lt;p&gt;　　工作琐碎，但容不得丝毫马虎。65岁的李大爷血压一直偏高。王莉入户随访，老人却不上心，直摆手说不用管。直到李大爷查出左心室肥厚，王莉拿着报告一项项讲解，他才开始定时服药。如今，老人不仅血压稳定、身体好转，也改变了“生病才就医”的观点。在王莉看来，开展“治未病”工作之所以难，根子在于“没病不用管”的观念，要把健康意识尽早“种”进更多人心里。&lt;/p&gt;&lt;p&gt;　　接诊、入户时加强慢性病综合防控，完善防治康管全链条服务的同时，王莉和同事进机关、企业、学校、社区宣讲，引导科学健康生活方式的养成。“我们有多支家庭医生服务团队，辖区内一般人群签约服务覆盖率40%，重点人群签约率达到90%。”30年扎根基层健康服务，王莉2026年获评“中国好医生、中国好护士”荣誉称号。展望新的一年，她目标坚定，“我们会提升精细化服务的水平和质效，为健康中国建设贡献基层医务力量。”&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　景德镇陶瓷手艺人谢莉娟——&lt;/p&gt;&lt;p&gt;　　让优秀传统文化发扬光大&lt;/p&gt;&lt;p&gt;　　本报记者  姚雪青&lt;/p&gt;&lt;p&gt;　　江西景德镇浮梁县湘湖村，“快乐制造厂”陶瓷工作室里灯还亮着。工作室负责人谢莉娟听到习近平主席在新年贺词里提到“越来越多的外国友人品中餐、穿汉服、赏京剧，喜欢上中式美学”“让中华文化在守正创新中光彩熠熠”，眼里满是光彩，“传统文化的传承和创新，是我一辈子要做的事。”&lt;/p&gt;&lt;p&gt;　　2022年，谢莉娟从景德镇陶瓷大学毕业，跟随江西省工艺美术师孙立新学青花瓷绘画。2023年，习近平总书记来到陶阳里历史文化街区考察时强调：“老祖宗传下来的优秀传统文化，我们要继续攥在手里，与时俱进，让它发扬光大。”谢莉娟现场聆听总书记的嘱托，受到很大鼓舞。&lt;/p&gt;&lt;p&gt;　　2026年7月，景德镇申遗成功后，工作室更忙了。除了来自全国各地的游客，还有越来越多外国游客穿汉服、逛集市，他们不只来选购陶瓷产品，还对技艺感兴趣。谢莉娟也从创作、销售延伸到提供文化体验。&lt;/p&gt;&lt;p&gt;　　“2026年，我的陶瓷雕塑第一次走进加拿大市集，一个上午，30多件产品就销售一空；前不久，我制作陶瓷的视频还获得了百万浏览量。”谢莉娟说，喜欢中国传统文化的人越来越多，自己创作的热情也越来越高。&lt;/p&gt;&lt;p&gt;　　“中国气韵、现代气派、青春气质”。新的一年，谢莉娟打算把更多民间艺术的元素融入陶瓷里，还打算开设面向中小学生的手工课，“希望他们都能在心里种下一颗传统文化的种子”。&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　治沙模范殷玉珍——&lt;/p&gt;&lt;p&gt;　　为毛乌素沙地添新绿&lt;/p&gt;&lt;p&gt;　　本报记者  李祉瑶&lt;/p&gt;&lt;p&gt;　　结束了一天的巡林工作，治沙模范殷玉珍打开电视，准时收看习近平主席发表新年贺词。&lt;/p&gt;&lt;p&gt;　　“正如习近平主席在新年贺词中所说，汉字的‘人’，是一个相互支撑的形状。我和赛考斯也是这样：他的帮助给我力量，我用坚持回应他的信任。”殷玉珍感慨。&lt;/p&gt;&lt;p&gt;　　2026年9月，她听到习近平主席在美国讲述了赛考斯和自己的故事：“20多年前，一位名叫赛考斯的美国人资助中国治沙人殷玉珍种树。不久前，这位老人回到中国，亲眼看到当年的沙漠已经变成一片郁郁葱葱的森林。这个故事感动了许多中国民众，也是中美两国人民友好交往的范例。”&lt;/p&gt;&lt;p&gt;　　对殷玉珍而言，2026年格外难忘。5月，她通过网络寻找赛考斯：“当年你捐赠的5000美元，已种下这片绿色的森林。”8月，赛考斯和她一起，重回毛乌素沙地——半埋在黄沙里的地窨子，已变成整洁敞亮的院落；手指粗的树苗，也已长成10多米高的大树。两人共同种下一棵樟子松，为这片林子再添新绿。&lt;/p&gt;&lt;p&gt;　　从19岁来到这里，殷玉珍就守着同一个心愿：让沙地绿起来，让日子好起来。40余年间，她家周边7万余亩沙地得到治理，栽种树木超过800万棵。昔日风沙肆虐的沙窝，如今既能长树，还能产粮、结果。&lt;/p&gt;&lt;p&gt;　　“习近平主席在新年贺词中指出，‘新征程上的每一步，都凝结着大家辛勤的付出，积聚着奋发向上的力量，也成就着每个人的荣光和梦想。’我深受鼓舞。”殷玉珍说，“幸福是大家一起创造和守护的。治沙造林不是一个人的事，我们齐心协力，一棵接着一棵种、一代接着一代干，才能把绿色成果守住、延续下去。”&lt;/p&gt;&lt;p&gt;　　“我相信毛乌素沙地会增添更多绿色，人与自然和谐共生的故事也会不断续写。”谈及未来，殷玉珍充满信心。&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　中共一大纪念馆青年讲解员李博宁——&lt;/p&gt;&lt;p&gt;　　初心故事，讲给更多人听&lt;/p&gt;&lt;p&gt;　　本报记者  曹玲娟&lt;/p&gt;&lt;p&gt;　　中共一大纪念馆讲解员李博宁认真聆听了习近平主席发表新年贺词。“伟大的精神历久弥新，英雄的故事代代相传”，贺词中的这句话，她印象尤为深刻。作为中共一大纪念馆的一名青年党员讲解员，回望来路，她更体会到初心传承的分量。&lt;/p&gt;&lt;p&gt;　　2026年是中国共产党成立105周年。这一年，李博宁和同事们一道，坚守讲解岗位，在一件件文物前，把一个政党出发的故事，讲给来自各地的人听。&lt;/p&gt;&lt;p&gt;　　纪念馆序厅墙面，铭刻着中国共产党第一次全国代表大会通过的《中国共产党第一个纲领》。面对前来参观的一批批“红领巾”们，李博宁总会俯下身子，亲切形容：“纲领，其实就像我们班级的班规一样。”她用自己的生动讲解，叮嘱孩子们牢记总书记“做党和人民的红孩子，在新征程上跑好历史接力赛”的殷殷嘱托。&lt;/p&gt;&lt;p&gt;　　《时局图》展板前，常有外国观众驻足沉思。“很多外国参观者用‘震撼’形容自己的感受。”李博宁说，从百余年前火种的点燃到新时代的壮丽成就，她和同事们致力于让每一名参观者，在这里读懂“中国故事”，找到“中国答案”。&lt;/p&gt;&lt;p&gt;　　习近平主席在新年贺词中强调，新时代的我们要勇担历史重任，不忘来路，坚守正路，走好新的长征路。“新的一年，我将立足岗位、笃行不怠，持续传承和弘扬伟大建党精神，当好红色基因的传承者、红色文化的传播者。”李博宁说。&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　海军遵义舰主炮区队长王延伸——&lt;/p&gt;&lt;p&gt;　　深钻精研，锻造深蓝利刃&lt;/p&gt;&lt;p&gt;　　 本报记者  金正波&lt;/p&gt;&lt;p&gt;　　刚结束舰艇损管操演，海军遵义舰主炮区队长王延伸和战友们快步走进餐厅，整齐就座，集体收看习近平主席发表新年贺词。&lt;/p&gt;&lt;p&gt;　　“当听到习主席强调‘人民军队还将迎来百年华诞，要推进国防和军队现代化，努力建设世界一流军队’时，我心里一下子热了起来！”王延伸说，作为红色战舰遵义舰上的一员，他对这番话的分量有着更切身的体会。&lt;/p&gt;&lt;p&gt;　　入伍至今，王延伸在舰艇主炮岗位上干了10多年，装备操作、系统调试、应急故障排查样样熟练。他多次带领主炮区队在复杂海况下完成实弹射击，出色完成远海训练、比武考核等多项重大任务。&lt;/p&gt;&lt;p&gt;　　2026年，遵义舰成立“战法攻关小组”，舰长带领多部门专业干部、军士骨干，自编程序，实现快速精确解算主炮射击修正量的目标。王延伸作为重要骨干参与其中。经过多次主炮实弹射击训练的反复验证和修改，程序最终成形，将模糊的“变量”转化成了精确的“数据”。&lt;/p&gt;&lt;p&gt;　　几个月前，在上级组织的舰炮射击比武中，遵义舰再次成功验证该程序，射击效果达到预期。&lt;/p&gt;&lt;p&gt;　　“新的一年，我将带着班员深钻精研专业技能，让手中的舰炮成为更精准、更可靠的‘深蓝利刃’。”王延伸坚信，全舰官兵赓续英雄血脉，勠力同心，通过深度融入航母编队体系训练和多军兵种联合训练，遵义舰的作战能力将更上一个台阶，遵义舰官兵也将在新的长征路上续写新的荣光。&lt;/p&gt;&lt;p&gt;　　（朱雄滔参与采写）  &lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　留言板&lt;/p&gt;&lt;p&gt;　　习近平主席在新年贺词中指出，新征程上的每一步，都凝结着大家辛勤的付出。2026年是难忘的一年。在米兰冬奥会上，我收获了单板滑雪坡面障碍技巧金牌，在22岁生日当天为中国体育代表团赢得了米兰冬奥会首金。临近年尾，我荣获国际奥协最佳男运动员奖。新的一年，我会继续专注训练、挑战自我，认真对待每一场比赛，坚持内心所爱，勇敢奔赴目标。&lt;/p&gt;&lt;p&gt;　　——中国单板滑雪运动员、冬奥会冠军苏翊鸣&lt;/p&gt;&lt;p&gt;　　习近平主席在新年贺词中提到，科技创新和产业创新深度融合，关键核心技术接连突破。我深切感受到，新时代给了科研人员前所未有的广阔舞台。2026年，我所在的科研团队成功研制“九章四号”光量子计算原型机，再度刷新光量子信息技术世界纪录。新的一年，我和团队将继续聚焦量子计算关键核心技术，力争取得更多扎实成果。&lt;/p&gt;&lt;p&gt;　　——中国科学技术大学教授、“九章四号”研发团队技术负责人陆朝阳&lt;/p&gt;&lt;p&gt;　　习近平主席在新年贺词中提到，持续推进绿色低碳转型。我国已建成了世界规模最大的清洁能源供应体系。作为能源保供一线人员，我们团队负责气象预警等信息的归纳、分析和应急指挥等。平时多一分准备，设备就多一层保障，能源电力安全稳定供应就多了一分底气。&lt;/p&gt;&lt;p&gt;　　——中国华能集团有限公司运营监控与应急指挥中心职工景昊&lt;/p&gt;&lt;p&gt;　　习近平主席在新年贺词中提到，粮食生产再获丰收，田间稻菽香，神州谷满仓。俺们种粮人听着格外提气。2027年，俺打算继续扩大水肥一体化面积，把滴灌带铺得更密实些，浇水施肥跟着苗情走。俺还打算再跟着农技员提高田间管理能力，把地种得更精细，让产量再往上蹿一蹿。&lt;/p&gt;&lt;p&gt;　　——山东德州陵城区东于架村种粮大户于书雷&lt;/p&gt;&lt;p&gt;　　习近平主席在新年贺词中指出，人工智能迅猛发展，国产智算集群拔地而起，大模型迭代精进，AI日益走进人们生活。我们青年科研人员很有共鸣。人工智能飞速演进，新机遇与新挑战并存，我和团队正推进多模态神经基础模型研究，尝试在人工智能与脑科学的交叉方向上探出新路。新的一年，期待以不断革新的视角与方法迎接挑战，在前沿探索中打开更多可能。&lt;/p&gt;&lt;p&gt;　　——清华大学人工智能方向博士生、北京智源人工智能研究院类脑模型组成员燕鸿伟&lt;/p&gt;&lt;p&gt;　　习近平主席在新年贺词中提出，让科技更好为业赋能、为民造福。2026年，广西发生严重洪涝灾害，无人机作为新质生产力为灾区物资运输等提供了重要保障。不仅是应急救援，无人机正深度融入生产生活。我们将持续抓好合规培训，推动从业者安全作业，把低空技术转化为实实在在的生产力，服务产业发展、民生福祉。&lt;/p&gt;&lt;p&gt;　　——广西贵港无人机管理协会会长覃世界&lt;/p&gt;&lt;p&gt;　　习近平主席在新年贺词中强调，要切实做好善后安置工作，关心关爱受灾群众，帮助大家恢复生产生活，确保温暖过冬、早日重建家园。2026年，巴青县发生7.0级地震，受伤群众很快得到救治，我们和驻村工作队一起搭板房、拉电线、打水井。新的一年，我要带着全村一起干，把家园建好，把日子过好。&lt;/p&gt;&lt;p&gt;　　——西藏那曲巴青县玛如乡12村村委会主任卓玛加&lt;/p&gt;&lt;p&gt;　　习近平主席在新年贺词中指出，祖国是港澳长期繁荣稳定的坚实依托。我深有感触。过去一年，我和团队扎根深圳前海合作区，帮助跨境电商优化物流方案。频繁往返深圳香港，我愈发感到粤港澳大湾区人才、政策、办事效率的优势，为我们干事创业提供更多机遇。2027年是香港回归祖国30周年，我将用好大湾区资源，帮助更多企业开拓海外市场。&lt;/p&gt;&lt;p&gt;　　——香港青年创业者林焕枝  &lt;/p&gt;&lt;p&gt;　　（本报记者季芳、田先进、邵玉姿、王者、王昊男、祝佳祺、徐驭尧、吕绍刚采访整理）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt;——习近平主席新年贺词鼓舞广大干部群众团结一心、拼搏进取&lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201519&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201519.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201519.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt;带着热爱和期许，一起奔赴二〇二七&lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201519.html#[03版：要闻] 带着热爱和期许，一起奔赴二〇二七</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[03版：要闻] 本版责编：祁嘉润  郭雪岩  张安宇  陈  震  陶宇彬</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201520.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本版责编：祁嘉润  郭雪岩  张安宇  陈  震  陶宇彬 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 03 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本版统筹：林  琳  蒋雪婕  吕  莉&lt;/p&gt;&lt;p&gt;　　版式设计：蔡华伟&lt;/p&gt;&lt;p&gt;　　融媒合作：张世悬  余星馨 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201520&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201520.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201520.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本版责编：祁嘉润  郭雪岩  张安宇  陈  震  陶宇彬 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201520.html#[03版：要闻] 本版责编：祁嘉润  郭雪岩  张安宇  陈  震  陶宇彬</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] ​中华人民共和国主席令</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201521.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; ​中华人民共和国主席令 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;&lt;strong&gt;　　第九十二号&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　《中华人民共和国金融法》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日通过，现予公布，自2027年4月1日起施行。&lt;/p&gt;&lt;p&gt;　　中华人民共和国主席  习近平    &lt;/p&gt;&lt;p&gt;　　2026年12月31日  &lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　第九十三号&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　《中华人民共和国银行业监督管理法》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日修订通过，现予公布，自2027年4月1日起施行。&lt;/p&gt;&lt;p&gt;　　中华人民共和国主席  习近平    &lt;/p&gt;&lt;p&gt;　　2026年12月31日  &lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　第九十四号&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　《全国人民代表大会常务委员会关于修改〈中华人民共和国中国人民银行法〉的决定》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日通过，现予公布，自2027年4月1日起施行。&lt;/p&gt;&lt;p&gt;　　中华人民共和国主席  习近平    &lt;/p&gt;&lt;p&gt;　　2026年12月31日  &lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　第九十五号&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　《中华人民共和国国家消防救援人员法》已由中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日通过，现予公布，自2027年1月1日起施行。&lt;/p&gt;&lt;p&gt;　　中华人民共和国主席  习近平    &lt;/p&gt;&lt;p&gt;　　2026年12月31日  &lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　第九十六号&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　根据中华人民共和国第十四届全国人民代表大会常务委员会第二十六次会议于2026年12月31日的决定：&lt;/p&gt;&lt;p&gt;　　任命巴特尔为自然资源部部长。&lt;/p&gt;&lt;p&gt;　　中华人民共和国主席  习近平    &lt;/p&gt;&lt;p&gt;　　2026年12月31日  &lt;/p&gt;&lt;p&gt;　　（新华社北京12月31日电）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201521&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201521.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201521.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; ​中华人民共和国主席令 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201521.html#[04版：要闻] ​中华人民共和国主席令</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 用新的奋斗书写新的华章（社论）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201522.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 用新的奋斗书写新的华章（社论） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——元旦献词 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　历史掀开新的一页，征程吹响新的号角。&lt;/p&gt;&lt;p&gt;　　走过很不平凡的2026年，我们以奋斗作笔、以汗水为墨，在全面建设社会主义现代化国家的新征程上绘写精彩篇章，交出了一份举世瞩目的时代答卷。&lt;/p&gt;&lt;p&gt;　　这一年，我们统筹国内国际两个大局，推进中国式现代化取得新成就。&lt;/p&gt;&lt;p&gt;　　行至强国建设、民族复兴的关键一程，“十五五”规划擘画发展蓝图。在顶风破浪中稳健前行，社会大局保持稳定，经济持续向新向优向好，增速继续位居全球主要经济体前列。加强普惠性、基础性、兜底性民生建设，社会保障网进一步织密扎牢，在高质量发展中扎实推进共同富裕。&lt;/p&gt;&lt;p&gt;　　世界见证一个个中国时刻，一个负责任大国与世界的互动更加自信从容。中美、中俄元首年内均实现四次会晤，习近平主席主持中俄美元首历史上首次会晤，从深圳亚太经合组织领导人非正式会议到迈阿密二十国集团领导人峰会，中国理念一脉相承，中国方案引发共鸣。既当好“世界工厂”，也当好“世界市场”，“中国机遇2.0”带给世界更多“确定性红利”。&lt;/p&gt;&lt;p&gt;　　这一年，我们办好发展和安全两件大事，书写下“两大奇迹”新篇章。&lt;/p&gt;&lt;p&gt;　　从“九章四号”刷新光量子信息技术世界纪录，到中国火箭取得海陆回收双突破，从人工智能赋能千行百业，到机器人“进场打工”、机器狗“下乡务农”，以科技创新支撑和引领中国式现代化，今天的中国站在创造未来的源头上，“中国智造”已成为中国式现代化的又一亮丽名片。&lt;/p&gt;&lt;p&gt;　　全年粮食再获丰收，光伏超越煤电成为装机第一电源；“六张网”建设全面铺开，平陆运河通江达海；“平安”已成为中国之治的显著标志，“中国式安全感”圈粉世界……以完整产业体系和强大国内市场为战略依托，以新安全格局保障新发展格局，“风雨不动安如山”的底气更足。&lt;/p&gt;&lt;p&gt;　　这一年，我们把握强党强国历史主动，以中国共产党之治开创中国之治新境界。&lt;/p&gt;&lt;p&gt;　　热烈庆祝中国共产党成立105周年，隆重纪念中国工农红军长征胜利90周年，感悟伟大建党精神和伟大长征精神的传承，激励我们走好新的长征路。&lt;/p&gt;&lt;p&gt;　　党的二十届五中全会对持之以恒推进全面从严治党作出战略部署，“窑洞之问”的两个答案穿越时空、历久弥新。以习近平党建思想为指引，百年大党步履坚定、朝气蓬勃。扎实开展树立和践行正确政绩观学习教育，党的政治优势、组织优势不断转化为治理效能、发展势能。&lt;/p&gt;&lt;p&gt;　　大道如砥，凯歌以行。&lt;/p&gt;&lt;p&gt;　　回望过去一年的奋斗路，有风高浪急的重大挑战，更有战风斗雨的克难奋进、不惧风雨的勇毅笃行。实践再次表明，“两个确立”是我们战胜一切艰难险阻、应对一切不确定性的最大确定性、最大底气、最大保证。&lt;/p&gt;&lt;p&gt;　　向着伟大复兴的光明前景挺进，我们脚下的路越走越宽广、越走越坚定。有习近平总书记领航掌舵，有习近平新时代中国特色社会主义思想科学指引，没有任何力量能够阻挡中国人民追求美好生活的前进步伐。&lt;/p&gt;&lt;p&gt;　　实现中国式现代化是一个阶梯式递进、不断发展进步的历史过程。&lt;/p&gt;&lt;p&gt;　　关键时期、重要一年，标注奋斗坐标和时间分量。我们将召开党的二十一大，迎来人民军队建军百年，这是贯通历史与未来、承载光荣与梦想的重要节点。&lt;/p&gt;&lt;p&gt;　　置身变乱交织的世界，面对艰巨繁重的任务，要不断续写“两大奇迹”新篇章，尤需扛起新的责任、展现新的担当。&lt;/p&gt;&lt;p&gt;　　续写新篇章，我们要坚定信心、用好优势。&lt;/p&gt;&lt;p&gt;　　今天的中国，市场潜力巨大，产业体系完整，人才资源雄厚，基础设施完备，新动能增势强劲，经济发展基础稳、韧性强、后劲足的综合优势突出，这是我们穿越风雨、开拓新局的信心和定力所在。&lt;/p&gt;&lt;p&gt;　　坚持党中央集中统一领导，发挥中国特色社会主义制度优势，统筹抓当下、谋长远，一步一步坚定往前走，积小胜为大胜，定能把发展进步的主动权牢牢掌握在自己手中。&lt;/p&gt;&lt;p&gt;　　续写新篇章，我们要凝聚力量、团结奋斗。&lt;/p&gt;&lt;p&gt;　　“中国有坚定决心和能力维护民族大团结，各民族群众也都有着强烈的团结奋斗、共谋发展的意愿。”有国际人士这样认为。传承古老文明、历经苦难辉煌的中国人民，从来没有像今天这样紧密团结在一起，焕发出前所未有的创造活力，这是我们从胜利走向胜利的力量之源。&lt;/p&gt;&lt;p&gt;　　每个人都是中国式现代化的主角。前进路上纵然山高水长、哪怕千难万险，只要我们心往一处想、劲往一处使，汇集全体人民的智慧和力量，满腔热忱地投入中国式现代化建设中去，就没有什么困难不能战胜，没有什么梦想不能实现。&lt;/p&gt;&lt;p&gt;　　续写新篇章，我们要鼓足干劲、担当作为。&lt;/p&gt;&lt;p&gt;　　从打赢人类历史上规模最大的脱贫攻坚战，到稳居工业门类最齐全的世界制造业第一大国，新时代的伟大成就不是天上掉下来的，而是党和人民一道拼出来、干出来、奋斗出来的。实干兴邦，这是我们始终秉持的行动哲学。&lt;/p&gt;&lt;p&gt;　　历史机遇稍纵即逝，转型发展时不我待。时代之变、中国之进，呼唤只争朝夕的行动派、实干家。以历史主动精神克难关、战风险、迎挑战，以实干实绩推动高质量发展不断取得新成效，我们定能把宏伟愿景变成美好现实。&lt;/p&gt;&lt;p&gt;　　跨过万水千山，越过隘口雄关。每向前一步，就离梦想更进一步。&lt;/p&gt;&lt;p&gt;　　让我们更加紧密地团结在以习近平同志为核心的党中央周围，全面贯彻习近平新时代中国特色社会主义思想，深刻领悟“两个确立”的决定性意义，坚决做到“两个维护”，凝心聚力、拼搏进取，以实际行动迎接党的二十一大胜利召开，共同创造属于我们的荣光，共同书写中国式现代化新的华章。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——元旦献词 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201522&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201522.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201522.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 用新的奋斗书写新的华章（社论） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201522.html#[04版：要闻] 用新的奋斗书写新的华章（社论）</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 李强主持召开国务院常务会议</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201523.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 李强主持召开国务院常务会议 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 部署“两重”建设有关工作，听取安全生产治本攻坚三年行动收官情况汇报，研究新就业群体参加社会保险有关工作，听取深化供销合作社综合改革情况汇报 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月31日电  国务院总理李强12月31日主持召开国务院常务会议，部署“两重”建设有关工作，听取安全生产治本攻坚三年行动收官情况汇报，研究新就业群体参加社会保险有关工作，听取深化供销合作社综合改革情况汇报。&lt;/p&gt;&lt;p&gt;　　会议指出，要牢牢把握“两重”建设战略定位，加强与“十五五”规划重大工程和“六张网”建设统筹衔接，为推进中国式现代化夯实基础。要优化“两重”建设实施方式，强化部门间统筹协调，完善全链条管理，加快项目建设和资金拨付。要更好发挥“两重”建设带动作用，有效激发民间投资活力，在项目建设中积极吸纳就业、促进居民增收。要统筹推进硬投资和软建设，严格抓好工程质量管理，构建可持续运营和管护机制，不断释放“两重”建设综合效应。&lt;/p&gt;&lt;p&gt;　　会议指出，要进一步巩固安全生产治本攻坚三年行动成果，接续实施好深化治本攻坚行动。要在问题整治上持续发力，深化违规动火作业等“一件事”全链条治理，持续抓好烟花爆竹、矿山、交通运输、危化品等重点行业专项整治，严格规范外包安全管理，加强混合生产经营场所安全防范，坚决遏制重特大事故发生。要在从严监督上紧盯不放，持续“打非治违”，加强“行刑衔接”，压紧压实各方责任，守牢安全生产红线。要在源头治本上系统施策，推动企业分类建立安全生产标准化管理体系，规范安全生产行为，加快老旧设备淘汰退出和技术改造，努力将风险隐患消除在萌芽状态。&lt;/p&gt;&lt;p&gt;　　会议指出，随着新业态新模式快速发展，我国新就业群体规模不断扩大，已成为劳动力市场的重要组成部分。要深入实施就业优先战略，把促进高质量充分就业放在更加重要的位置，主动适应就业形态多样化发展趋势，积极稳妥推进新就业群体参加社会保险。要及时优化社会领域政策，进一步落实责任、完善措施、健全制度，更好保障劳动者权益。&lt;/p&gt;&lt;p&gt;　　会议指出，要准确把握供销合作社综合改革方向，坚守为农服务主责主业，更加聚焦农资供给、农业社会化服务、城乡商贸流通、再生资源回收利用等重点任务，创新体制机制，理顺社企关系，强化政策支持，推动供销合作事业持续健康发展。&lt;/p&gt;&lt;p&gt;　　会议还研究了其他事项。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 部署“两重”建设有关工作，听取安全生产治本攻坚三年行动收官情况汇报，研究新就业群体参加社会保险有关工作，听取深化供销合作社综合改革情况汇报 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201523&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201523.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201523.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 李强主持召开国务院常务会议 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201523.html#[04版：要闻] 李强主持召开国务院常务会议</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 公布《国务院关于修改和废止部分行政法规的决定》</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201524.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 李强签署国务院令 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 公布《国务院关于修改和废止部分行政法规的决定》 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月31日电  国务院总理李强日前签署国务院令，公布《国务院关于修改和废止部分行政法规的决定》，自公布之日起施行。&lt;/p&gt;&lt;p&gt;　　为全面有效贯彻实施《中华人民共和国生态环境法典》，确保生态环境法律制度体系逻辑统一、规则协调，国务院对涉及的行政法规开展集中清理。在2026年8月8日第一批次一揽子修改12部、废止3部行政法规的基础上，国务院对涉及的行政法规开展第二批次集中清理，决定对12部行政法规的部分条款予以修改，废止《建设项目环境保护管理条例》。&lt;/p&gt;&lt;p&gt;　　修改《防止拆船污染环境管理条例》、《排污许可管理条例》等行政法规，相关行政法规中引用的法律已被生态环境法典废止的，相应将引用的法律名称统一修改为生态环境法典；相关行政法规中关于生态环境保护管理要求、法律责任等具体事项的规定与生态环境法典不一致的，按照生态环境法典的规定作相应修改；落实生态环境法典相关制度要求，根据生态环境保护实际需要进一步补充完善相关管理措施；将相关行政法规中使用的基本概念表述与生态环境法典统一起来。&lt;/p&gt;&lt;p&gt;　　废止《建设项目环境保护管理条例》，更好适应高质量发展和生态文明建设的新要求。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 李强签署国务院令 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201524&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201524.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201524.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 公布《国务院关于修改和废止部分行政法规的决定》 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201524.html#[04版：要闻] 公布《国务院关于修改和废止部分行政法规的决定》</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 十四届全国人大常委会第二十六次会议在京闭幕</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201525.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 十四届全国人大常委会第二十六次会议在京闭幕 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 表决通过金融法、新修订的银行业监督管理法等  决定任命巴特尔为自然资源部部长&lt;/p&gt;&lt;p&gt;习近平签署主席令&lt;/p&gt;&lt;p&gt;决定十四届全国人大五次会议2027年3月5日在北京召开&lt;/p&gt;&lt;p&gt;赵乐际主持会议 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　本报北京12月31日电  （记者彭波）十四届全国人大常委会第二十六次会议31日下午在北京人民大会堂闭幕。会议经表决，通过了金融法、新修订的银行业监督管理法、关于修改中国人民银行法的决定、国家消防救援人员法；决定任命巴特尔为自然资源部部长。国家主席习近平分别签署第92、93、94、95、96号主席令。赵乐际委员长主持闭幕会。&lt;/p&gt;&lt;p&gt;　　常委会组成人员150人出席会议，出席人数符合法定人数。&lt;/p&gt;&lt;p&gt;　　会议表决通过了全国人大常委会关于提请审议国有资产法草案的议案、关于提请审议刑事诉讼法修正草案的议案、关于提请审议十四届全国人大五次会议关于第十五届全国人大代表名额和选举问题的决定草案的议案、关于提请审议香港特别行政区选举第十五届全国人大代表的办法草案的议案、关于提请审议澳门特别行政区选举第十五届全国人大代表的办法草案的议案，决定将上述五个草案提请十四届全国人大五次会议审议，并委托李鸿忠副委员长向十四届全国人大五次会议作说明。&lt;/p&gt;&lt;p&gt;　　会议表决通过了全国人大常委会关于召开十四届全国人大五次会议的决定。根据决定，十四届全国人大五次会议于2027年3月5日在北京召开。&lt;/p&gt;&lt;p&gt;　　会议表决通过了全国人大民族委员会、宪法和法律委员会、教育科学文化卫生委员会、外事委员会、华侨委员会分别提出的关于十四届全国人大四次会议主席团交付审议的代表提出的议案审议结果的报告。&lt;/p&gt;&lt;p&gt;　　会议表决通过了全国人大常委会代表资格审查委员会关于个别代表的代表资格的报告。&lt;/p&gt;&lt;p&gt;　　会议经表决，免去肖天亮的全国人大教育科学文化卫生委员会委员职务；免去王小鸣的全国人大农业与农村委员会委员职务。&lt;/p&gt;&lt;p&gt;　　会议还表决通过了其他任免案。&lt;/p&gt;&lt;p&gt;　　全国人大常委会副委员长李鸿忠、王东明、肖捷、丁仲礼、郝明金、蔡达峰、何维、武维华、铁凝、彭清华、张庆伟、洛桑江村、雪克来提·扎克尔，秘书长刘奇出席会议。&lt;/p&gt;&lt;p&gt;　　国务委员吴政隆，最高人民法院院长张军，最高人民检察院检察长应勇，国家监察委员会负责同志，全国人大各专门委员会成员，各省区市人大常委会负责同志，部分副省级城市人大常委会主要负责同志，部分全国人大代表，有关部门负责同志等列席会议。&lt;/p&gt;&lt;p&gt;　　闭幕会后，十四届全国人大常委会举行第二十六讲专题讲座，赵乐际委员长主持。十四届全国人大常委会委员、外事委员会委员胡晓犁作了题为《深入学习贯彻习近平外交思想  推动全国人大对外交往高质量发展》的讲座。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 表决通过金融法、新修订的银行业监督管理法等  决定任命巴特尔为自然资源部部长&lt;/p&gt;&lt;p&gt;习近平签署主席令&lt;/p&gt;&lt;p&gt;决定十四届全国人大五次会议2027年3月5日在北京召开&lt;/p&gt;&lt;p&gt;赵乐际主持会议 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201525&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201525.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201525.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 十四届全国人大常委会第二十六次会议在京闭幕 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201525.html#[04版：要闻] 十四届全国人大常委会第二十六次会议在京闭幕</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 贯彻党中央决策部署  立足人大职能职责抓好落实</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201526.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 赵乐际主持十四届全国人大常委会第二十六次会议闭幕会并作讲话强调 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 贯彻党中央决策部署  立足人大职能职责抓好落实 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　本报北京12月31日电  （记者彭波）全国人大常委会委员长赵乐际31日下午主持十四届全国人大常委会第二十六次会议闭幕会。在会议完成有关表决事项后，赵乐际作了讲话。&lt;/p&gt;&lt;p&gt;　　赵乐际说，本次会议共审议16件法律草案，通过其中4件。新制定的金融法，对全面加强金融监管、防范化解金融风险、推动金融高质量发展作出系统规范，是金融领域基础性、综合性、统领性法律。修改银行业监督管理法，重点解决监管对象覆盖不全、监管措施不足、风险处置机制不健全等突出问题。修改中国人民银行法，充实完善中央银行在基础管理、制定和执行货币政策、实施宏观审慎管理、维护金融稳定及检查监督等方面的职责。这3部法律的制定修改，健全完善了我国金融法律制度，对于提高金融服务实体经济质效、加快建设金融强国、坚持走好中国特色金融发展之路具有重要意义。制定国家消防救援人员法，有利于促进国家消防救援人员依法履职尽责，提高国家应急管理水平和防灾减灾救灾能力。&lt;/p&gt;&lt;p&gt;　　赵乐际指出，会议听取审议国务院关于财政卫生健康资金分配和使用、促进公立医院改革和发展工作、医疗保险工作、2025年度中央预算执行和其他财政收支审计查出问题整改情况等4个报告，听取审议国家监察委员会关于加强监察干部队伍建设工作情况的报告，听取审议全国人大常委会执法检查组关于检查旅游法、职业教育法、青藏高原生态保护法实施情况的3个报告。常委会组成人员充分肯定相关工作取得的成效，并提出改进完善的意见建议。会议听取审议法工委关于2026年备案审查工作情况的报告，这是常委会连续第10年听取审议相关报告，要认真总结经验，坚持和完善备案审查工作情况报告制度，强化审查纠错时效和刚性。会议听取审议预算工委关于2026年财政预算事项备案审查工作情况的报告，要继续抓好这项工作，进一步提升审查工作质效。&lt;/p&gt;&lt;p&gt;　　赵乐际指出，要深入学习贯彻党的二十届五中全会精神、中央经济工作会议精神，把思想和行动统一到党中央决策部署上来，坚定发展信心，增强大局观念，立足人大职能职责抓好贯彻落实，以实际行动迎接党的二十一大胜利召开。&lt;/p&gt;&lt;p&gt;　　赵乐际强调，会议作出关于召开十四届全国人大五次会议的决定。要按照党中央部署要求，周密细致做好各项筹备、组织和服务保障工作，确保大会顺利召开、安全有序、圆满成功。按照委员长会议原则通过的全国人大常委会2027年度工作要点和立法、监督、代表、外事工作计划，统筹安排明年各项工作。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 赵乐际主持十四届全国人大常委会第二十六次会议闭幕会并作讲话强调 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201526&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201526.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201526.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 贯彻党中央决策部署  立足人大职能职责抓好落实 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201526.html#[04版：要闻] 贯彻党中央决策部署  立足人大职能职责抓好落实</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 十四届全国人大常委会举行第七十九次委员长会议</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201527.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 十四届全国人大常委会举行第七十九次委员长会议 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 决定将金融法草案等交付常委会会议表决&lt;/p&gt;&lt;p&gt;赵乐际主持会议 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月31日电  （记者彭波）十四届全国人大常委会第七十九次委员长会议31日下午在北京人民大会堂举行。赵乐际委员长主持会议。&lt;/p&gt;&lt;p&gt;　　会议听取了全国人大宪法和法律委员会主任委员信春鹰作的关于国有资产法草案的议案代拟稿审议情况的汇报、关于刑事诉讼法修正草案的议案代拟稿审议情况的汇报、关于金融法草案修改稿审议情况的汇报、关于银行业监督管理法修订草案修改稿审议情况的汇报、关于修改中国人民银行法的决定草案修改稿审议情况的汇报、关于国家消防救援人员法草案修改稿审议情况的汇报，审议了有关草案表决稿等。&lt;/p&gt;&lt;p&gt;　　会议听取了全国人大常委会秘书长刘奇作的关于全国人大民族委员会、宪法和法律委员会、教育科学文化卫生委员会、外事委员会、华侨委员会5个专门委员会的代表议案审议结果报告等拟提请表决事项审议情况的汇报。&lt;/p&gt;&lt;p&gt;　　委员长会议决定，将上述草案等交付十四届全国人大常委会第二十六次会议闭幕会表决。&lt;/p&gt;&lt;p&gt;　　全国人大常委会副委员长李鸿忠、王东明、肖捷、丁仲礼、郝明金、蔡达峰、何维、武维华、铁凝、彭清华、张庆伟、洛桑江村、雪克来提·扎克尔出席会议。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 决定将金融法草案等交付常委会会议表决&lt;/p&gt;&lt;p&gt;赵乐际主持会议 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201527&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201527.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201527.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 十四届全国人大常委会举行第七十九次委员长会议 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201527.html#[04版：要闻] 十四届全国人大常委会举行第七十九次委员长会议</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 广告</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201529.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 广告 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/afcdebf0-3723-4ba0-8f5c-22c590a2ede8.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201529&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201529.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201529.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 广告 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201529.html#[04版：要闻] 广告</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[04版：要闻] 一版责编：许  诺  张帅祯  赵川博 二版责编：张彦春  宋  宇  高雨曦 四版责编：白之羽  刘静文  张雪妍</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201528.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 一版责编：许  诺  张帅祯  赵川博 二版责编：张彦春  宋  宇  高雨曦 四版责编：白之羽  刘静文  张雪妍 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 04 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201528&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201528.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201528.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 一版责编：许  诺  张帅祯  赵川博 二版责编：张彦春  宋  宇  高雨曦 四版责编：白之羽  刘静文  张雪妍 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201528.html#[04版：要闻] 一版责编：许  诺  张帅祯  赵川博 二版责编：张彦春  宋  宇  高雨曦 四版责编：白之羽  刘静文  张雪妍</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 十四届全国人大五次会议将于2027年3月5日在京召开</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201530.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 十四届全国人大五次会议将于2027年3月5日在京召开 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月31日电  十四届全国人大常委会第二十六次会议12月31日表决通过了关于召开十四届全国人大五次会议的决定。根据决定，十四届全国人大五次会议将于2027年3月5日在北京召开。&lt;/p&gt;&lt;p&gt;　　决定建议十四届全国人大五次会议的议程是：审议政府工作报告；审查2026年国民经济和社会发展计划执行情况与2027年国民经济和社会发展计划草案的报告、2027年国民经济和社会发展计划草案；审查2026年中央和地方预算执行情况与2027年中央和地方预算草案的报告、2027年中央和地方预算草案；审议全国人民代表大会常务委员会关于提请审议《中华人民共和国国有资产法（草案）》的议案；审议全国人民代表大会常务委员会关于提请审议《中华人民共和国刑事诉讼法（修正草案）》的议案；审议全国人民代表大会常务委员会关于提请审议《第十四届全国人民代表大会第五次会议关于第十五届全国人民代表大会代表名额和选举问题的决定（草案）》的议案；审议全国人民代表大会常务委员会关于提请审议《中华人民共和国香港特别行政区选举第十五届全国人民代表大会代表的办法（草案）》的议案；审议全国人民代表大会常务委员会关于提请审议《中华人民共和国澳门特别行政区选举第十五届全国人民代表大会代表的办法（草案）》的议案；审议全国人民代表大会常务委员会工作报告；审议最高人民法院工作报告；审议最高人民检察院工作报告。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201530&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201530.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201530.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 十四届全国人大五次会议将于2027年3月5日在京召开 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201530.html#[05版：要闻] 十四届全国人大五次会议将于2027年3月5日在京召开</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 2027年3月4日召开全国政协十四届五次会议</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201531.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 全国政协主席会议建议 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 2027年3月4日召开全国政协十四届五次会议 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月31日电  日前召开的政协第十四届全国委员会第五十九次主席会议，审议通过了关于召开政协第十四届全国委员会第五次会议的决定（草案），建议全国政协十四届五次会议于2027年3月4日在北京召开。会议还决定，2027年3月1日至2日召开全国政协十四届常委会第二十次会议，为召开全国政协十四届五次会议作准备。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 全国政协主席会议建议 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201531&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201531.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201531.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 2027年3月4日召开全国政协十四届五次会议 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201531.html#[05版：要闻] 2027年3月4日召开全国政协十四届五次会议</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201532.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　第十四届全国人民代表大会常务委员会第二十六次会议决定对《中华人民共和国中国人民银行法》作如下修改：&lt;/p&gt;&lt;p&gt;　　一、将第二条第二款修改为：“中国人民银行坚持党中央对金融工作的集中统一领导，贯彻落实党和国家路线方针政策、决策部署，统筹发展和安全，制定和执行货币政策，实施宏观审慎管理，引导金融服务实体经济。”&lt;/p&gt;&lt;p&gt;　　二、在第三条中增加一款，作为第二款：“宏观审慎管理目标是维护金融体系的整体健康与稳定，防范化解系统性金融风险。”&lt;/p&gt;&lt;p&gt;　　三、将第四条修改为：“中国人民银行履行下列职责：&lt;/p&gt;&lt;p&gt;　　“（一）发布与履行其职责有关的命令和规章；&lt;/p&gt;&lt;p&gt;　　“（二）依法制定和执行货币政策、信贷政策，实施宏观信贷调控；&lt;/p&gt;&lt;p&gt;　　“（三）发行人民币，管理人民币流通；&lt;/p&gt;&lt;p&gt;　　“（四）牵头建立宏观审慎政策框架，实施宏观审慎管理；&lt;/p&gt;&lt;p&gt;　　“（五）监督管理银行间债券市场、货币市场、外汇市场、票据市场并按照国务院规定监督管理黄金金融市场、有关衍生品市场；&lt;/p&gt;&lt;p&gt;　　“（六）实施外汇管理和跨境人民币管理，推进人民币国际化，持有、管理、经营国家外汇储备、黄金储备；&lt;/p&gt;&lt;p&gt;　　“（七）经理国库；&lt;/p&gt;&lt;p&gt;　　“（八）监督管理支付、清算体系，维护支付、清算系统的正常运行；&lt;/p&gt;&lt;p&gt;　　“（九）组织协调反洗钱工作，依法负责反洗钱的资金监测和监督管理；&lt;/p&gt;&lt;p&gt;　　“（十）监督管理征信业，主管信用评级行业并按照规定实施监督管理；&lt;/p&gt;&lt;p&gt;　　“（十一）按照规定负责金融科技相关工作，指导金融业网络安全和信息化工作；&lt;/p&gt;&lt;p&gt;　　“（十二）组织实施金融业综合统计、调查、分析和预测；&lt;/p&gt;&lt;p&gt;　　“（十三）作为国家的中央银行，依法从事有关的国际金融活动、国际信息交流和跨境监督管理合作，参与全球金融治理；&lt;/p&gt;&lt;p&gt;　　“（十四）法律、行政法规和国务院规定的其他职责。&lt;/p&gt;&lt;p&gt;　　“中国人民银行为履行职责，可以依照本法第四章的有关规定从事金融业务活动。”&lt;/p&gt;&lt;p&gt;　　四、将第五条和第六条合并，作为第五条，修改为：“中国人民银行就利率、汇率和国务院规定的其他重要事项作出的决定，报国务院批准后执行。&lt;/p&gt;&lt;p&gt;　　“中国人民银行就前款规定以外的其他有关货币政策事项作出决定后，即予执行，并报国务院备案。有关货币政策情况和金融业运行情况，由国务院依法向全国人民代表大会常务委员会报告。”&lt;/p&gt;&lt;p&gt;　　五、将第十条改为第八条，第二款修改为：“中国人民银行行长的人选，根据国务院总理的提名，由全国人民代表大会决定，全国人民代表大会闭会期间由全国人民代表大会常务委员会决定，由中华人民共和国主席任免。中国人民银行副行长由国务院任免。”&lt;/p&gt;&lt;p&gt;　　六、将第十四条改为第十二条，本条中的“不得在任何金融机构、企业、基金会兼职”修改为“不得违反规定在任何金融机构、企业、基金会兼职”。&lt;/p&gt;&lt;p&gt;　　七、将第十六条改为第十五条，修改为：“中华人民共和国的法定货币是人民币。人民币包括实物形式和数字形式。&lt;/p&gt;&lt;p&gt;　　“以人民币支付中华人民共和国境内的一切公共的和私人的债务，任何单位和个人不得拒收。”&lt;/p&gt;&lt;p&gt;　　八、将第二十条改为第十九条，修改为：“任何单位和个人不得制作、发售代币票券或者非法货币，以代替人民币在市场上流通。”&lt;/p&gt;&lt;p&gt;　　九、将第二十二条改为第二十一条，修改为：“中国人民银行及其分支机构设立人民币发行库。人民币发行基金的调拨，应当按照中国人民银行有关规定办理。任何单位和个人不得违反规定，动用人民币发行基金。”&lt;/p&gt;&lt;p&gt;　　十、将第二十三条改为第二十二条，第一款第一项修改为“（一）要求银行业金融机构按照规定交存存款准备金”。&lt;/p&gt;&lt;p&gt;　　第一款第二项修改为“（二）确定中央银行政策利率”。&lt;/p&gt;&lt;p&gt;　　第一款第四项修改为“（四）向银行业金融机构提供贷款”。&lt;/p&gt;&lt;p&gt;　　十一、将第二十六条改为第二十四条，修改为：“中国人民银行可以根据需要，为金融机构、其他国家和地区中央银行、国际组织等开立账户，但不得对其账户透支。”&lt;/p&gt;&lt;p&gt;　　十二、将第三十条改为第二十八条，修改为：“中国人民银行不得向地方政府、各级政府部门提供贷款，不得向银行业金融机构以外的其他单位和个人提供贷款，不得向任何单位和个人提供担保。但是，经国务院决定，中国人民银行可以向特定的金融机构、金融基础设施运营主体提供特种贷款。&lt;/p&gt;&lt;p&gt;　　“中国人民银行依法履行最后贷款人职责。”&lt;/p&gt;&lt;p&gt;　　十三、增加一条，作为第二十九条：“中国人民银行牵头建立宏观审慎政策框架，会同国务院有关部门制定宏观审慎政策，监测评估金融体系的整体稳健性，开展宏观审慎管理，防范处置系统性金融风险。”&lt;/p&gt;&lt;p&gt;　　十四、将第三十一条改为第三十条，修改为：“中国人民银行会同国务院有关部门对金融市场实施宏观调控和管理，监测金融市场运行情况，视情形采取逆周期、跨周期调节等措施，促进金融市场稳健发展，维护金融市场稳定。”&lt;/p&gt;&lt;p&gt;　　十五、增加一条，作为第三十一条：“中国人民银行对支付系统、基础征信系统实施监督管理，按照国务院规定对银行间市场金融基础设施实施监督管理，对具有系统重要性的金融基础设施实施宏观审慎管理。”&lt;/p&gt;&lt;p&gt;　　十六、增加一条，作为第三十二条：“中国人民银行依照法律、行政法规和国务院规定对非银行支付机构、清算机构及其他支付服务组织实施监督管理。”&lt;/p&gt;&lt;p&gt;　　十七、将第三十六条改为第三十三条，修改为：“中国人民银行负责依法制定金融业综合统计基础标准，组织实施金融业综合统计，会同国务院有关部门建设国家金融基础数据库，统一编制全国金融业综合统计数据、报表，并按照国家有关规定予以共享和公布。”&lt;/p&gt;&lt;p&gt;　　十八、将第三十二条第一款改为第三十四条，修改为：“中国人民银行有权对金融机构以及其他单位和个人的下列行为进行检查监督：&lt;/p&gt;&lt;p&gt;　　“（一）执行有关存款准备金、利率、再贷款规定的行为；&lt;/p&gt;&lt;p&gt;　　“（二）与中国人民银行特种贷款有关的行为；&lt;/p&gt;&lt;p&gt;　　“（三）执行有关人民币管理规定的行为；&lt;/p&gt;&lt;p&gt;　　“（四）执行中国人民银行有关宏观审慎管理规定的行为；&lt;/p&gt;&lt;p&gt;　　“（五）执行有关银行间债券市场、货币市场、外汇市场、票据市场、黄金金融市场及有关衍生品管理规定的行为；&lt;/p&gt;&lt;p&gt;　　“（六）接受中国人民银行委托，办理国库业务的行为；&lt;/p&gt;&lt;p&gt;　　“（七）执行中国人民银行有关支付、清算管理规定的行为；&lt;/p&gt;&lt;p&gt;　　“（八）中国人民银行监督管理的金融基础设施运营主体执行有关规定的行为；&lt;/p&gt;&lt;p&gt;　　“（九）执行有关反洗钱规定的行为；&lt;/p&gt;&lt;p&gt;　　“（十）执行有关征信业、信用评级行业管理规定的行为；&lt;/p&gt;&lt;p&gt;　　“（十一）执行中国人民银行有关金融科技、金融业网络安全和信息化规定的行为；&lt;/p&gt;&lt;p&gt;　　“（十二）执行中国人民银行有关统计规定的行为。”&lt;/p&gt;&lt;p&gt;　　十九、增加一条，作为第三十六条：“未经依法批准擅自设立支付清算、个人征信机构或者非法从事支付清算、个人征信、信用评级、银行间债券市场、货币市场、外汇市场、票据市场、黄金金融市场业务的，由中国人民银行或者法律、行政法规规定的有关部门予以取缔。”&lt;/p&gt;&lt;p&gt;　　二十、将第三十五条改为第三十七条，第一款中的“银行业金融机构”修改为“金融机构”，“资料”修改为“资料、数据”。&lt;/p&gt;&lt;p&gt;　　第二款修改为：“中国人民银行、国务院其他金融管理部门等有关部门加强监督管理合作和信息共享。”&lt;/p&gt;&lt;p&gt;　　二十一、增加一条，作为第三十八条：“中国人民银行对银行间市场、支付清算、互联网金融等所管理领域的相关自律组织的活动进行指导、监督和问责。”&lt;/p&gt;&lt;p&gt;　　二十二、将第三十九条改为第四十条，第二款修改为：“中国人民银行的亏损优先通过已提取的总准备金弥补，不足部分由中央财政拨款弥补。”&lt;/p&gt;&lt;p&gt;　　二十三、将第四十一条改为第四十二条，第一款中的“并编制年度报告，按照国家有关规定予以公布”修改为“按照国家有关规定编制年度报告并予以公布”。&lt;/p&gt;&lt;p&gt;　　二十四、将第四十六条改为第四十三条，修改为：“本法第三十四条所列行为违反有关规定，有关法律、行政法规有处罚规定的，依照其规定给予处罚；有关法律、行政法规未作处罚规定的，由中国人民银行责令改正，给予警告，没收违法所得，并处五十万元以下罚款；情节严重或者逾期不改正的，并处违法所得一倍以上十倍以下罚款；没有违法所得或者违法所得不足五十万元的，并处五十万元以上五百万元以下罚款；可以根据情形在职责范围内责令停止新增业务、缩减业务类型或者业务范围、暂停相关业务、停业整顿，直至吊销相关许可证，或者移送国务院其他金融管理部门依法予以处理；构成犯罪的，依法追究刑事责任。&lt;/p&gt;&lt;p&gt;　　“中国人民银行依照前款规定对金融机构或者其他单位进行处罚的，可以根据情形对负有直接责任的董事、监事、高级管理人员和其他直接责任人员给予警告，处五万元以上五十万元以下罚款；情节严重的，可以在职责范围内实施取消其任职资格、禁止其一定期限直至终身从事有关金融行业工作等处罚，或者移送国务院其他金融管理部门依法予以处理。”&lt;/p&gt;&lt;p&gt;　　二十五、将第四十二条和第四十三条合并，作为第四十四条，修改为：“伪造、变造人民币，出售、购买伪造、变造的人民币，或者明知是伪造、变造的人民币而运输、持有、使用，构成犯罪的，依法追究刑事责任；尚不构成犯罪的，由公安机关处十五日以下拘留、一万元以下罚款。&lt;/p&gt;&lt;p&gt;　　“伪造、变造正在流通的外币，出售、购买伪造、变造的正在流通的外币，或者明知是伪造、变造的正在流通的外币而运输、持有、使用的，依照前款规定处罚。”&lt;/p&gt;&lt;p&gt;　　二十六、将第四十四条改为第四十五条，修改为：“在宣传品、出版物或者其他商品上非法使用人民币图样的，中国人民银行应当责令改正，并销毁非法使用的人民币图样，没收违法所得，并处违法所得一倍以上十倍以下罚款；没有违法所得或者违法所得不足一万元的，并处一万元以上十万元以下罚款。”&lt;/p&gt;&lt;p&gt;　　二十七、将第四十五条改为第四十六条，修改为：“制作、发售代币票券或者非法货币，以代替人民币在市场上流通的，中国人民银行应当责令停止违法行为，没收违法所得，并处五十万元以下罚款。情节严重的，并处违法所得一倍以上十倍以下罚款；没有违法所得或者违法所得不足五十万元的，并处五十万元以上五百万元以下罚款。”&lt;/p&gt;&lt;p&gt;　　二十八、增加一条，作为第四十七条：“拒绝、阻碍中国人民银行工作人员依法行使检查监督职权的，由中国人民银行责令改正；拒不改正的，可以处十万元以上一百万元以下罚款。”&lt;/p&gt;&lt;p&gt;　　二十九、将第四十七条改为第四十八条，修改为：“当事人对行政处罚不服的，可以依法申请行政复议或者提起行政诉讼。”&lt;/p&gt;&lt;p&gt;　　三十、将第四十八条改为第四十九条，第一款修改为：“中国人民银行有下列行为之一的，对负有直接责任的主管人员和其他直接责任人员，依法给予处分；构成犯罪的，依法追究刑事责任：&lt;/p&gt;&lt;p&gt;　　“（一）违反本法第二十八条的规定提供贷款；&lt;/p&gt;&lt;p&gt;　　“（二）对单位和个人提供担保；&lt;/p&gt;&lt;p&gt;　　“（三）擅自动用人民币发行基金。”&lt;/p&gt;&lt;p&gt;　　三十一、将第五十条和第五十一条合并，作为第五十条，修改为：“中国人民银行的工作人员有下列行为之一的，依法给予处分；构成犯罪的，依法追究刑事责任：&lt;/p&gt;&lt;p&gt;　　“（一）违反规定实施行政许可、行政处罚；&lt;/p&gt;&lt;p&gt;　　“（二）违反规定进行检查、采取监督管理措施；&lt;/p&gt;&lt;p&gt;　　“（三）泄露或者向他人非法提供因履行职责知悉的国家秘密、工作秘密、商业秘密或者个人隐私、个人信息；&lt;/p&gt;&lt;p&gt;　　“（四）贪污受贿、徇私舞弊、滥用职权、玩忽职守的其他行为。”&lt;/p&gt;&lt;p&gt;　　三十二、增加一条，作为第五十二条：“中国人民银行发现违反本法的行为涉嫌犯罪的，应当依法将案件移送司法机关处理；发现公职人员涉嫌职务违法或者职务犯罪的，应当依法移送监察机关处理。”&lt;/p&gt;&lt;p&gt;　　三十三、增加一条，作为第五十四条：“在中华人民共和国境外从事金融活动违反本法规定，危害我国金融安全，扰乱境内金融秩序，损害我国公民、法人和其他组织合法权益的，依法追究法律责任。&lt;/p&gt;&lt;p&gt;　　“任何国家、地区或者国际组织违反国际法和国际关系基本准则，在货币、外汇、支付等金融领域对我国进行遏制、打压，对我国公民、法人和其他组织采取歧视性的禁止、限制或者其他类似措施的，我国有权采取阻断、反制等相应的措施。”&lt;/p&gt;&lt;p&gt;　　三十四、删去第九条、第二十五条、第三十二条第二款、第三十四条。&lt;/p&gt;&lt;p&gt;　　三十五、对部分条文顺序和其中的有关表述作以下修改：&lt;/p&gt;&lt;p&gt;　　（一）将第十八条改为第十七条，第一款中的“印制”修改为“制作”。&lt;/p&gt;&lt;p&gt;　　（二）将第二十七条改为第二十五条，第一款中的两处“银行业金融机构”修改为“金融机构”。&lt;/p&gt;&lt;p&gt;　　（三）将第二十八条改为第二十六条，本条中的“商业银行贷款”修改为“银行业金融机构贷款”。&lt;/p&gt;&lt;p&gt;　　（四）将第三十七条改为第十四条，本条中的“稽核、检查制度”修改为“内部审计、内部控制等制度”。&lt;/p&gt;&lt;p&gt;　　（五）将第三十八条改为第三十九条，第一款中的“实行”前增加“依法”。&lt;/p&gt;&lt;p&gt;　　（六）将第四十条改为第四十一条，本条中的“监督”前增加“财会”。&lt;/p&gt;&lt;p&gt;　　（七）将第四十九条改为第五十一条，本条中的“第三十条”修改为“第二十八条”，“依法给予行政处分”修改为“依法给予处分”。&lt;/p&gt;&lt;p&gt;　　（八）将第五十二条改为第五十三条，删去第一款中的“城市信用合作社”；第二款中的“信托投资公司”修改为“信托公司”，“财务公司”修改为“企业集团财务公司”。&lt;/p&gt;&lt;p&gt;　　本决定自2027年4月1日起施行。&lt;/p&gt;&lt;p&gt;　　《中华人民共和国中国人民银行法》根据本决定作相应修改并对条文顺序作相应调整，重新公布。&lt;/p&gt;&lt;p&gt;　　（新华社北京12月31日电）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201532&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201532.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201532.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201532.html#[05版：要闻] 全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 全国人大常委会举行宪法宣誓仪式</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201533.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 全国人大常委会举行宪法宣誓仪式 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月31日电  （记者彭波）十四届全国人大常委会31日下午在北京人民大会堂举行宪法宣誓仪式。全国人大常委会副委员长蔡达峰主持并监誓。&lt;/p&gt;&lt;p&gt;　　刚刚闭幕的十四届全国人大常委会第二十六次会议决定任命巴特尔为自然资源部部长。根据宪法和全国人大常委会关于实行宪法宣誓制度的决定，依法进行宪法宣誓。&lt;/p&gt;&lt;p&gt;　　全国人大机关、自然资源部有关负责同志参加了宣誓活动。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201533&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201533.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201533.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 全国人大常委会举行宪法宣誓仪式 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201533.html#[05版：要闻] 全国人大常委会举行宪法宣誓仪式</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 全国人民代表大会常务委员会关于召开第十四届全国人民代表大会第五次会议的决定</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201534.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 全国人民代表大会常务委员会关于召开第十四届全国人民代表大会第五次会议的决定 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　第十四届全国人民代表大会常务委员会第二十六次会议决定：中华人民共和国第十四届全国人民代表大会第五次会议于2027年3月5日在北京召开。建议会议的议程是：审议政府工作报告；审查2026年国民经济和社会发展计划执行情况与2027年国民经济和社会发展计划草案的报告、2027年国民经济和社会发展计划草案；审查2026年中央和地方预算执行情况与2027年中央和地方预算草案的报告、2027年中央和地方预算草案；审议全国人民代表大会常务委员会关于提请审议《中华人民共和国国有资产法（草案）》的议案；审议全国人民代表大会常务委员会关于提请审议《中华人民共和国刑事诉讼法（修正草案）》的议案；审议全国人民代表大会常务委员会关于提请审议《第十四届全国人民代表大会第五次会议关于第十五届全国人民代表大会代表名额和选举问题的决定（草案）》的议案；审议全国人民代表大会常务委员会关于提请审议《中华人民共和国香港特别行政区选举第十五届全国人民代表大会代表的办法（草案）》的议案；审议全国人民代表大会常务委员会关于提请审议《中华人民共和国澳门特别行政区选举第十五届全国人民代表大会代表的办法（草案）》的议案；审议全国人民代表大会常务委员会工作报告；审议最高人民法院工作报告；审议最高人民检察院工作报告。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201534&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201534.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201534.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 全国人民代表大会常务委员会关于召开第十四届全国人民代表大会第五次会议的决定 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201534.html#[05版：要闻] 全国人民代表大会常务委员会关于召开第十四届全国人民代表大会第五次会议的决定</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 全国人民代表大会常务委员会公告</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201535.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 全国人民代表大会常务委员会公告 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ［十四届］第二十一号 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　河南省第十四届人大常委会第二十八次会议补选王陆进为第十四届全国人民代表大会代表。重庆市第六届人大常委会第二十八次会议补选陈新武为第十四届全国人民代表大会代表。第十四届全国人民代表大会常务委员会第二十六次会议根据代表资格审查委员会提出的报告，确认王陆进、陈新武的代表资格有效。&lt;/p&gt;&lt;p&gt;　　北京市人大常委会决定罢免夏林茂的第十四届全国人民代表大会代表职务。上海市人大常委会决定罢免陈吉宁的第十四届全国人民代表大会代表职务。湖北省人大常委会决定罢免王忠林的第十四届全国人民代表大会代表职务。广东省人大常委会决定罢免覃伟中的第十四届全国人民代表大会代表职务。重庆市人大常委会决定罢免谢文辉的第十四届全国人民代表大会代表职务。云南省人大常委会决定罢免李先祥的第十四届全国人民代表大会代表职务。依照《中华人民共和国全国人民代表大会和地方各级人民代表大会代表法》的有关规定，夏林茂、陈吉宁、王忠林、覃伟中、谢文辉、李先祥的代表资格终止。依照《中华人民共和国全国人民代表大会和地方各级人民代表大会选举法》的有关规定，王忠林的第十四届全国人民代表大会环境与资源保护委员会副主任委员职务相应撤销。&lt;/p&gt;&lt;p&gt;　　第十四届全国人民代表大会代表郭大勇、黄蕾、徐凤秋因病去世。全国人民代表大会常务委员会对郭大勇、黄蕾、徐凤秋代表的去世表示哀悼。郭大勇、黄蕾、徐凤秋的代表资格自然终止。&lt;/p&gt;&lt;p&gt;　　截至目前，第十四届全国人民代表大会实有代表2832人。&lt;/p&gt;&lt;p&gt;　　特此公告。&lt;/p&gt;&lt;p&gt;　　全国人民代表大会常务委员会    &lt;/p&gt;&lt;p&gt;　　2026年12月31日 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ［十四届］第二十一号 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201535&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201535.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201535.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 全国人民代表大会常务委员会公告 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201535.html#[05版：要闻] 全国人民代表大会常务委员会公告</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 全国人民代表大会常务委员会免职名单</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201536.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 全国人民代表大会常务委员会免职名单 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　一、免去肖天亮的第十四届全国人民代表大会教育科学文化卫生委员会委员职务。&lt;/p&gt;&lt;p&gt;　　二、免去王小鸣的第十四届全国人民代表大会农业与农村委员会委员职务。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201536&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201536.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201536.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 全国人民代表大会常务委员会免职名单 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201536.html#[05版：要闻] 全国人民代表大会常务委员会免职名单</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 全国人民代表大会常务委员会决定任命的名单</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201537.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 全国人民代表大会常务委员会决定任命的名单 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　任命巴特尔为自然资源部部长。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201537&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201537.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201537.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 全国人民代表大会常务委员会决定任命的名单 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201537.html#[05版：要闻] 全国人民代表大会常务委员会决定任命的名单</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 全国人民代表大会常务委员会任免名单</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201538.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 全国人民代表大会常务委员会任免名单 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　一、任命谢勇为最高人民法院民事审判第一庭副庭长。&lt;/p&gt;&lt;p&gt;　　二、免去祝二军的最高人民法院第一巡回法庭副庭长、审判员职务。&lt;/p&gt;&lt;p&gt;　　三、免去马永欣、李桂顺（女）、高榉的最高人民法院审判员职务。&lt;/p&gt;&lt;p&gt;　　四、任命王颖鑫、刘斌、李庆伟、李骏、单立（女）、屈勇强、姜安安、黄彩丽（女）、曾凤（女）为最高人民法院审判员。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201538&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201538.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201538.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 全国人民代表大会常务委员会任免名单 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201538.html#[05版：要闻] 全国人民代表大会常务委员会任免名单</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 全国人民代表大会常务委员会任免名单</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201539.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 全国人民代表大会常务委员会任免名单 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　一、任命张建忠为最高人民检察院检察委员会委员。&lt;/p&gt;&lt;p&gt;　　二、免去缐杰（女）的最高人民检察院检察员职务。&lt;/p&gt;&lt;p&gt;　　三、任命马剑勇、刘丽娜（女）、何江恒、谷佳佳（女）、张婧（女）、赵亮、胡树新为最高人民检察院检察员。&lt;/p&gt;&lt;p&gt;　　（新华社北京12月31日电） &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201539&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201539.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201539.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 全国人民代表大会常务委员会任免名单 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201539.html#[05版：要闻] 全国人民代表大会常务委员会任免名单</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 国务院任免国家工作人员</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201540.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 国务院任免国家工作人员 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月31日电  国务院任免国家工作人员。&lt;/p&gt;&lt;p&gt;　　巴特尔兼任国家自然资源总督察。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201540&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201540.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201540.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 国务院任免国家工作人员 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201540.html#[05版：要闻] 国务院任免国家工作人员</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 国务院办公厅印发《关于开展第三次全国污染源普查的通知》</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201541.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 国务院办公厅印发《关于开展第三次全国污染源普查的通知》 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　新华社北京12月31日电  国务院办公厅日前印发《关于开展第三次全国污染源普查的通知》（以下简称《通知》）。根据《中华人民共和国生态环境法典》和《全国污染源普查条例》规定，国务院决定于2027年开展第三次全国污染源普查。&lt;/p&gt;&lt;p&gt;　　《通知》强调，全国污染源普查是重大的国情调查，是生态环境保护的重要基础性工作。开展第三次全国污染源普查，要坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，全面贯彻习近平生态文明思想，认真落实党中央、国务院决策部署，坚持依法普查、科学普查，实事求是、守正创新，掌握各类污染源的数量、行业和地区分布情况，摸清各类污染物的产生、排放和处理情况，为准确研判生态环境总体形势，全面落实精准科学依法治污，全面推进美丽中国建设提供坚实支撑。&lt;/p&gt;&lt;p&gt;　　《通知》明确，普查对象是中华人民共和国境内有污染源的单位和个体经营户。本次普查标准时点为2027年12月31日，时期资料为2027年度资料。2027年为普查准备阶段，2028年为全面普查阶段，2029年至2030年为总结发布阶段。&lt;/p&gt;&lt;p&gt;　　《通知》指出，各地区、各部门要按照“全国统一领导、部门分工协作、地方分级负责、各方共同参与”的原则，自上而下组织实施普查。为加强组织领导，根据《全国污染源普查条例》，成立国务院第三次全国污染源普查领导小组，负责领导和协调全国污染源普查工作。领导小组办公室日常工作由生态环境部承担。地方各级人民政府要认真组织好本行政区域的普查实施工作，及时采取措施解决普查工作中遇到的困难和问题。&lt;/p&gt;&lt;p&gt;　　《通知》要求，一是坚持依法普查。普查人员要如实搜集、报送普查资料，不得伪造、篡改普查资料。普查对象要按时、如实填报普查表，不得迟报、虚报、瞒报、拒报普查资料。二是确保数据质量。加强普查指导培训，规范普查工作流程，强化数据质量检查核查，切实防范和惩治统计造假、弄虚作假，确保普查数据真实准确、完整可信。三是创新方法手段。综合运用人工智能、大数据等技术手段，结合实际采取全面调查与抽样调查相结合的方法采集数据，减少入户调查频次，提高普查效率，切实减轻基层负担。四是加强宣传引导。广泛深入宣传第三次全国污染源普查的重要意义和要求，为普查工作顺利实施营造良好社会氛围。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201541&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201541.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201541.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 国务院办公厅印发《关于开展第三次全国污染源普查的通知》 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201541.html#[05版：要闻] 国务院办公厅印发《关于开展第三次全国污染源普查的通知》</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 十四届全国人大常委会第二十六次会议在京闭幕</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201542.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 十四届全国人大常委会第二十六次会议在京闭幕 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; 表决通过金融法、新修订的银行业监督管理法等  决定任命巴特尔为自然资源部部长&lt;/p&gt;&lt;p&gt;习近平签署主席令&lt;/p&gt;&lt;p&gt;决定十四届全国人大五次会议2027年3月5日在北京召开&lt;/p&gt;&lt;p&gt;赵乐际主持会议 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　本报北京12月31日电  （记者彭波）十四届全国人大常委会第二十六次会议31日下午在北京人民大会堂闭幕。会议经表决，通过了金融法、新修订的银行业监督管理法、关于修改中国人民银行法的决定、国家消防救援人员法；决定任命巴特尔为自然资源部部长。国家主席习近平分别签署第92、93、94、95、96号主席令。赵乐际委员长主持闭幕会。&lt;/p&gt;&lt;p&gt;　　常委会组成人员150人出席会议，出席人数符合法定人数。&lt;/p&gt;&lt;p&gt;　　会议表决通过了全国人大常委会关于提请审议国有资产法草案的议案、关于提请审议刑事诉讼法修正草案的议案、关于提请审议十四届全国人大五次会议关于第十五届全国人大代表名额和选举问题的决定草案的议案、关于提请审议香港特别行政区选举第十五届全国人大代表的办法草案的议案、关于提请审议澳门特别行政区选举第十五届全国人大代表的办法草案的议案，决定将上述五个草案提请十四届全国人大五次会议审议，并委托李鸿忠副委员长向十四届全国人大五次会议作说明。&lt;/p&gt;&lt;p&gt;　　会议表决通过了全国人大常委会关于召开十四届全国人大五次会议的决定。根据决定，十四届全国人大五次会议于2027年3月5日在北京召开。&lt;/p&gt;&lt;p&gt;　　会议表决通过了全国人大民族委员会、宪法和法律委员会、教育科学文化卫生委员会、外事委员会、华侨委员会分别提出的关于十四届全国人大四次会议主席团交付审议的代表提出的议案审议结果的报告。&lt;/p&gt;&lt;p&gt;　　会议表决通过了全国人大常委会代表资格审查委员会关于个别代表的代表资格的报告。&lt;/p&gt;&lt;p&gt;　　会议经表决，免去肖天亮的全国人大教育科学文化卫生委员会委员职务；免去王小鸣的全国人大农业与农村委员会委员职务。&lt;/p&gt;&lt;p&gt;　　会议还表决通过了其他任免案。&lt;/p&gt;&lt;p&gt;　　全国人大常委会副委员长李鸿忠、王东明、肖捷、丁仲礼、郝明金、蔡达峰、何维、武维华、铁凝、彭清华、张庆伟、洛桑江村、雪克来提·扎克尔，秘书长刘奇出席会议。&lt;/p&gt;&lt;p&gt;　　国务委员吴政隆，最高人民法院院长张军，最高人民检察院检察长应勇，国家监察委员会负责同志，全国人大各专门委员会成员，各省区市人大常委会负责同志，部分副省级城市人大常委会主要负责同志，部分全国人大代表，有关部门负责同志等列席会议。&lt;/p&gt;&lt;p&gt;　　闭幕会后，十四届全国人大常委会举行第二十六讲专题讲座，赵乐际委员长主持。十四届全国人大常委会委员、外事委员会委员胡晓犁作了题为《深入学习贯彻习近平外交思想  推动全国人大对外交往高质量发展》的讲座。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; 表决通过金融法、新修订的银行业监督管理法等  决定任命巴特尔为自然资源部部长&lt;/p&gt;&lt;p&gt;习近平签署主席令&lt;/p&gt;&lt;p&gt;决定十四届全国人大五次会议2027年3月5日在北京召开&lt;/p&gt;&lt;p&gt;赵乐际主持会议 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201542&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201542.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201542.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 十四届全国人大常委会第二十六次会议在京闭幕 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201542.html#[05版：要闻] 十四届全国人大常委会第二十六次会议在京闭幕</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[05版：要闻] 贯彻党中央决策部署  立足人大职能职责抓好落实</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201543.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;p&gt; 赵乐际主持十四届全国人大常委会第二十六次会议闭幕会并作讲话强调 &lt;/p&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 贯彻党中央决策部署  立足人大职能职责抓好落实 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 05 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　本报北京12月31日电  （记者彭波）全国人大常委会委员长赵乐际31日下午主持十四届全国人大常委会第二十六次会议闭幕会。在会议完成有关表决事项后，赵乐际作了讲话。&lt;/p&gt;&lt;p&gt;　　赵乐际说，本次会议共审议16件法律草案，通过其中4件。新制定的金融法，对全面加强金融监管、防范化解金融风险、推动金融高质量发展作出系统规范，是金融领域基础性、综合性、统领性法律。修改银行业监督管理法，重点解决监管对象覆盖不全、监管措施不足、风险处置机制不健全等突出问题。修改中国人民银行法，充实完善中央银行在基础管理、制定和执行货币政策、实施宏观审慎管理、维护金融稳定及检查监督等方面的职责。这3部法律的制定修改，健全完善了我国金融法律制度，对于提高金融服务实体经济质效、加快建设金融强国、坚持走好中国特色金融发展之路具有重要意义。制定国家消防救援人员法，有利于促进国家消防救援人员依法履职尽责，提高国家应急管理水平和防灾减灾救灾能力。&lt;/p&gt;&lt;p&gt;　　赵乐际指出，会议听取审议国务院关于财政卫生健康资金分配和使用、促进公立医院改革和发展工作、医疗保险工作、2025年度中央预算执行和其他财政收支审计查出问题整改情况等4个报告，听取审议国家监察委员会关于加强监察干部队伍建设工作情况的报告，听取审议全国人大常委会执法检查组关于检查旅游法、职业教育法、青藏高原生态保护法实施情况的3个报告。常委会组成人员充分肯定相关工作取得的成效，并提出改进完善的意见建议。会议听取审议法工委关于2026年备案审查工作情况的报告，这是常委会连续第10年听取审议相关报告，要认真总结经验，坚持和完善备案审查工作情况报告制度，强化审查纠错时效和刚性。会议听取审议预算工委关于2026年财政预算事项备案审查工作情况的报告，要继续抓好这项工作，进一步提升审查工作质效。&lt;/p&gt;&lt;p&gt;　　赵乐际指出，要深入学习贯彻党的二十届五中全会精神、中央经济工作会议精神，把思想和行动统一到党中央决策部署上来，坚定发展信心，增强大局观念，立足人大职能职责抓好贯彻落实，以实际行动迎接党的二十一大胜利召开。&lt;/p&gt;&lt;p&gt;　　赵乐际强调，会议作出关于召开十四届全国人大五次会议的决定。要按照党中央部署要求，周密细致做好各项筹备、组织和服务保障工作，确保大会顺利召开、安全有序、圆满成功。按照委员长会议原则通过的全国人大常委会2027年度工作要点和立法、监督、代表、外事工作计划，统筹安排明年各项工作。&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;p&gt; 赵乐际主持十四届全国人大常委会第二十六次会议闭幕会并作讲话强调 &lt;/p&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201543&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201543.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201543.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 贯彻党中央决策部署  立足人大职能职责抓好落实 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201543.html#[05版：要闻] 贯彻党中央决策部署  立足人大职能职责抓好落实</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：要闻] 做动荡世界的稳定力量</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201544.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 做动荡世界的稳定力量 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  王新萍  车  斌  刘玲玲&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　“当今世界变乱交织。中俄美三国元首实现历史性会晤，发表和平宣言，为推动全球稳定、安全、发展发挥积极作用。我们在上合、金砖、G20等国际场合阐发中国主张，四大全球倡议汇聚广泛共识。国际上的新朋老友纷至沓来，亚太经合组织深圳会议发出共促繁荣的时代强音。”二〇二七年新年贺词中，习近平主席回望2026年中国外交成就，表示中国愿同各国一起，立己达人、美美与共、同行大道，推动构建人类命运共同体。&lt;/p&gt;&lt;p&gt;　　2026年，从春日访华潮涌，到岁末多边峰会收官，四季流转里，会晤、出访、通话、函电往来不息，镌刻下一个负责任大国胸怀天下、携手各方同行大道的坚实足迹。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　（一）&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　2026年5月1日零时，深圳湾口岸。一辆满载24吨南非鲜苹果的货车顺利入关。这是中国宣布对53个非洲建交国全面实施零关税举措后全国首票进口货物。中国由此成为全球首个对所有非洲建交国和所有建交的最不发达国家实现单方面、全覆盖零关税待遇的主要经济体。&lt;/p&gt;&lt;p&gt;　　一车苹果，折射中国持续扩大高水平对外开放、同世界共享发展机遇的诚意。2026年4月，习近平主席同莫桑比克总统查波会谈时，谈到了这一举措。查波表示，零关税政策“将为非洲国家经济社会发展提供重要助力”。&lt;/p&gt;&lt;p&gt;　　查波总统是2026年首位访华的非洲国家元首。这一年，这样的“首”并非孤例：韩国总统李在明将中国作为新年首访目的地，苏林当选越南国家主席后第一时间到访中国，通伦连任老挝党中央总书记、国家主席后的首次出访也选择了中国。&lt;/p&gt;&lt;p&gt;　　纵贯2026年全年，从周边到欧美，从中亚、中东到非洲、拉美、大洋洲，访华名单越写越长。美国《福布斯》杂志网站说，中国几乎每天都铺着红地毯，迎接寻求更稳定发展环境的外国政要。“到中国去”，成为国际社会的“热现象”；“向东看”，成为浩浩荡荡的时代潮流。&lt;/p&gt;&lt;p&gt;　　持续涌动的“访华潮”表明，在这个充满不确定性的世界，中国越来越被视为独树一帜的“架桥者”“联结者”与“稳定力量”。在同中国的互动中，各国看重的是中国带来的确定性，寻求的是共享中国发展的机遇。&lt;/p&gt;&lt;p&gt;　　无论是来访还是出访，元首外交在频密往来中结出共促发展的丰硕成果。&lt;/p&gt;&lt;p&gt;　　这一年，中国同老挝构建新时代全天候命运共同体，同莫桑比克、孟加拉国、纳米比亚、多哥、加蓬构建新时代命运共同体，同博茨瓦纳、格鲁吉亚的关系分别提升为全面战略合作伙伴关系、全面战略伙伴关系，同加拿大推进构建新型战略伙伴关系……一个个新定位，为双边关系发展提供了战略指引。&lt;/p&gt;&lt;p&gt;　　一份份合作文件随之落地：中俄签署40余份，中韩签署15份，中国同乌拉圭签署10余份，中国和莫桑比克签署20余项，中塔签署10余项，中吉签署20余份，中埃签署30余份……从高质量共建“一带一路”、经贸投资到人工智能、绿色矿产、产供链、数字金融，发展机遇正转化为看得见、摸得着的成果。&lt;/p&gt;&lt;p&gt;　　中国机遇，从何而来？2026年1月27日，在会见来华进行正式访问的芬兰总理奥尔波时，习近平主席表示：“今年是中国‘十五五’开局之年，中国将继续推动高质量发展，扩大高水平对外开放。”&lt;/p&gt;&lt;p&gt;　　“十五五”规划，既是中国自身的发展蓝图，也为世界提供了一份“机遇清单”。&lt;/p&gt;&lt;p&gt;　　在深圳，澳大利亚总理阿尔巴尼斯发现，一家中国超市的货架上摆着200多种澳大利亚产品；在杭州，德国总理默茨同人形机器人零距离互动；在上海，爱尔兰总理马丁看到一家爱尔兰企业从几名员工发展到1400多名……开放、创新、合作，外国领导人眼中的中国机遇，恰与亚太经合组织“中国年”的三大优先领域相契合。&lt;/p&gt;&lt;p&gt;　　春华五载结秋实。“5年来，在各方共同努力下，全球发展倡议广泛践行，倡议合作项目在120多个国家落地生根、开花结果，书写了共促发展、合作共赢的新篇章。”习近平主席在致全球发展倡议5周年高级别对话会的贺信中这样强调。&lt;/p&gt;&lt;p&gt;　　“于道各努力，千里自同风。”从共享中国机遇到携手推进全球发展，共同发展之路越走越宽。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　（二）&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　2026年11月19日下午4时许，深圳。中俄美三国最高领导人有史以来第一次聚首。外媒热议，“这是全球外交的历史性时刻”。&lt;/p&gt;&lt;p&gt;　　“大国和则世界安，大国斗则世界乱。”怎样答好大国良性互动这道必答题？习近平主席提出4点看法：坚持相互尊重、坚持和平共处、坚持合作共赢、坚持对话协商。&lt;/p&gt;&lt;p&gt;　　会晤发表的《中俄美元首和平宣言》写道：“俄美领导人感谢中方主办此次历史性会晤。三国元首就当前国际形势深入交换了意见，致力于维护战略稳定和国际安全。”&lt;/p&gt;&lt;p&gt;　　来华出席亚太经合组织深圳会议的马来西亚总理安瓦尔对习近平主席说：“您非常成功地将特朗普总统和普京总统聚到了一起，我不知道世界上还有哪个人能够做到这一点。”&lt;/p&gt;&lt;p&gt;　　西班牙《起义报》把亚太经合组织深圳会议视为“2026年重要的外交舞台之一”，因为它“揭示了国际关系深层次的转变”，展现出国家能力还可以体现在“创造合法性、凝聚共识、建立被广泛接受的制度以及构建一个能让其他行为体找到合作理由的秩序上”。美国库恩基金会主席罗伯特·劳伦斯·库恩认为，秉持务实行事准则，找准利益交汇点，中国日益增强的国际话语权构成了一种独特的稳定力量。&lt;/p&gt;&lt;p&gt;　　政贵有恒。历史性时刻从来不是一蹴而就，而是久久为功、水到渠成。&lt;/p&gt;&lt;p&gt;　　中俄关系迎来新的历史节点。2026年是中俄战略协作伙伴关系建立30周年，也是《中俄睦邻友好合作条约》签署25周年。5月，普京总统开启第二十五次中国之行；2013年以来，两国元首会晤已约50次。11月在深圳再度会面时，习近平主席以两句诗为中俄关系作注：“中俄关系既‘风雨不动安如山’，又‘风物长宜放眼量’，为变乱交织的世界提供了更多稳定性和确定性”。&lt;/p&gt;&lt;p&gt;　　中美探索大国正确相处的新路。北京、华盛顿、深圳、迈阿密，中美元首一年内四次面对面会晤，构成了一条清晰的进程线：5月北京会晤，确立中美建设性战略稳定关系新定位；9月华盛顿会晤，赋予新定位“基于尊重、公平、对等”的新内涵，并达成八点成果共识；11月深圳会晤，同意制定建设性战略稳定关系行动计划；12月迈阿密会晤，重申坚持这一定位不动摇。四次会晤一脉相承，其意义不在于分歧的消失，而在于把竞争、分歧与合作纳入一个可管理、可预期的框架，为两个大国探索正确相处之道提供了一条以“稳定”为底色的实践路径。&lt;/p&gt;&lt;p&gt;　　睦邻之道，贵在“常见面，多走动”。习近平总书记2026年首次出访，选在了山水相连的社会主义友好邻邦朝鲜。6月9日上午，在位于平壤的朝鲜劳动党中央干部学校林地上，习近平总书记和金正恩总书记执锹培土、提水浇灌，种下一株枞树，寄寓中朝友谊生生不息。12月初，金正恩总书记来华进行国事访问，两党两国最高领导人一年之内实现互访。会谈中，习近平总书记强调，要“坚定维护各自战略利益和地区和平稳定大局”；金正恩总书记表示，愿“为维护地区乃至世界和平与安全作出更大贡献”。&lt;/p&gt;&lt;p&gt;　　睦邻之谊，成于立长约、固久远。2026年5月在北京，习近平主席同来华进行国事访问的塔吉克斯坦总统拉赫蒙签署《中塔永久睦邻友好合作条约》；8月在比什凯克，中吉两国元首也签下了这样一份条约，以法律形式固化双方世代友好理念。扎帕罗夫总统说：“吉尔吉斯斯坦最宝贵的优势就是与中国为邻。”&lt;/p&gt;&lt;p&gt;　　当今世界并不太平。中国始终站在和平一边，促和止战，倡导以对话化解分歧。&lt;/p&gt;&lt;p&gt;　　2026年以来，习近平主席先后提出维护和促进中东和平稳定四点主张、推动解决巴勒斯坦问题应坚持的四点原则、促进中东地区共同安全的四点倡议，层层递进，不断为中东长治久安贡献中国方案。&lt;/p&gt;&lt;p&gt;　　中国带头践行全球安全倡议，坚持走对话而不对抗、结伴而不结盟、共赢而非零和的新型安全之路，持续为动荡世界注入和平、稳定与正义的力量。国际舆论一致评价，中国在促进全球安全方面发挥了重要作用。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　（三）&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　开罗西南，吉萨高原。当地时间2026年9月2日，习近平主席和夫人彭丽媛在埃及总统塞西和夫人依缇萨尔陪同下参观大埃及博物馆。博物馆内，拉美西斯二世巨像巍然矗立；阶梯尽头，毗邻的金字塔群仿佛镶嵌在玻璃幕墙中，现代设计与古老文明叠印。&lt;/p&gt;&lt;p&gt;　　“中国和埃及同为文明古国和世界遗产大国，两大文明跨越时空持久双向奔赴，不断书写两国人民世代友好篇章。”习近平主席勉励双方弘扬平等、互鉴、对话、包容的文明观，践行全球文明倡议，共同推动不同文明包容共存、交流互鉴，为推动构建人类命运共同体汇聚更多文明力量。&lt;/p&gt;&lt;p&gt;　　这一年，文明的力量静水流深。&lt;/p&gt;&lt;p&gt;　　有国家相处的文明对话——&lt;/p&gt;&lt;p&gt;　　5月的北京，天坛祈年殿，习近平主席向来访的美国总统特朗普讲述“天坛和故宫同龄，寓意‘天圆地方’”“体现出民为邦本、本固邦宁的中国传统思想”。&lt;/p&gt;&lt;p&gt;　　9月的华盛顿，在美国国家档案馆，习近平主席表示，“承认和尊重彼此的不同，相互理解、相互借鉴，找到最大公约数，拉长合作清单，妥善管控分歧，两国关系就能行稳致远。”&lt;/p&gt;&lt;p&gt;　　国家不分大小，文明各有千秋。在北京，习近平主席同约旦国王阿卜杜拉二世会谈时指出，中约是“不同社会制度、不同大小国家合作共赢、交流互鉴的生动写照”。在比什凯克，库姆孜琴乐音飞扬，金雕敛翅立于驯鹰人臂弯，古老的游牧文明以独有的方式迎接远方的客人。&lt;/p&gt;&lt;p&gt;　　在长期深耕中国问题研究的西班牙知华讲堂基金会执行主席玛尔塔·蒙托罗看来，要真正理解中国，不能仅盯着经济指标，还必须审视中国如何构想其改革蓝图，如何解读自身的国际责任，以及其所倡导的国家间关系模式。从天坛古柏到白宫月季，从人民大会堂到天山脚下，平等相待、彼此欣赏，是国与国相处最深沉的文明底色。&lt;/p&gt;&lt;p&gt;　　有代代相传的人民友谊——&lt;/p&gt;&lt;p&gt;　　2026年新年伊始，习近平主席向2026年“中非人文交流年”开幕式致贺信，希望双方加强文明互鉴，密切人员往来特别是青年交往；5月，同俄罗斯总统普京共同出席“中俄教育年”开幕式并致辞，指出“教育是国与国之间连接民心、传承友谊的重要桥梁”；9月访美期间，在“5年5万”倡议目标提前两年半完成的基础上，宣布未来5年中方将邀请10万名美国青少年来华交流学习。&lt;/p&gt;&lt;p&gt;　　复信津巴布韦老战士、复信美国友人和青少年、复信法国国际学校中文班师生、复信澳大利亚青年学生……习近平主席亲力亲为，面向各国人民开展友好工作，为国与国关系健康发展夯实民意根基。&lt;/p&gt;&lt;p&gt;　　“国之交在于民相亲，民相亲在于心相通。”从书信往来到青春相约，人民友好的涓涓细流，正汇聚成奔涌不息的大河。&lt;/p&gt;&lt;p&gt;　　有治国理政的互学互鉴——&lt;/p&gt;&lt;p&gt;　　“摸到一条腿，就说这象是一个柱子；摸到肚子，就说象是一堵墙。但实际上不是完整的象。”2026年1月16日，接受18位驻华大使递交国书后，习近平主席讲起“盲人摸象”的典故，希望使节们全面地认识一个真实的中国。十几天后，时任英国首相斯塔默访华时复述这个故事，表示要通过更深入、更全面的接触，看清中国“这头大象”。&lt;/p&gt;&lt;p&gt;　　越来越多外国领导人前往中国各地，近距离观察中国式现代化，在实地参访中“看清全象”——&lt;/p&gt;&lt;p&gt;　　查波总统走进青海互助土族自治县班彦村，实地了解中国脱贫历程，感慨“耳听为虚，眼见为实”；&lt;/p&gt;&lt;p&gt;　　越共中央总书记、国家主席苏林乘高铁列车南下广西，一路10小时、2400多公里，感叹中国“区域协调发展做得非常好”；&lt;/p&gt;&lt;p&gt;　　老挝党中央总书记、国家主席通伦走进“绿水青山就是金山银山”理念发源地浙江安吉余村，称赞“千万工程”很了不起。&lt;/p&gt;&lt;p&gt;　　今天的中国，正在中国式现代化新征程上勇毅前行。“读懂中国”的热望，正化作携手同行的力量。&lt;/p&gt;&lt;p&gt;　　不久前，联合国教科文组织非遗大会首次在中国召开。从尼罗河畔到鹭岛之滨，中国与各国携手推动不同文明在交流互鉴中和合共生、美美与共，让世界文明百花园更加生机盎然。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　（四）&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　2026年11月，广东深圳国际交流中心，深远的挑檐层层舒展，宛若大鹏凌空欲飞。&lt;/p&gt;&lt;p&gt;　　“期待在我们共同努力下，亚太合作像大鹏一样展翅高飞、鹏程万里。”习近平主席主持亚太经合组织深圳会议并发表重要讲话，着眼历史大势与时代潮流，以“和衷共济、开放融通、开拓创新、包容发展”，勾勒出建设亚太共同体的清晰图景和实践路径。&lt;/p&gt;&lt;p&gt;　　亚太之治，关乎全球之治。当今世界百年变局加速演进，国际形势变乱交织，越是风高浪急，越需要校准航向、凝聚共识。2025年9月，习近平主席在上海合作组织天津峰会上郑重提出全球治理倡议，为弥补治理赤字、共创美好未来提供了时代方案。&lt;/p&gt;&lt;p&gt;　　一年多来，全球治理倡议从理念走向行动：160多个国家和国际组织支持响应，60多国踊跃加入“全球治理之友小组”，倡议核心要义写入二十国集团、上合组织、金砖国家等多边会议文件。&lt;/p&gt;&lt;p&gt;　　应者云集的背后，是元首外交的持续引领。2026年，从主场外交到多边峰会，习近平主席作出一系列重要论述，不断丰富全球治理的中国理念、中国方案，推动倡议在更多领域、更多平台落地生根。&lt;/p&gt;&lt;p&gt;　　为智能时代立规则。在2026世界人工智能大会暨人工智能全球治理高级别会议开幕式上，习近平主席直面时代之问，提出携手构建公正合理的全球人工智能治理体系，宣布进一步支持全球人工智能发展、推进全球人工智能能力建设的一系列举措。世界人工智能合作组织在上海应运而生。哈萨克斯坦总统托卡耶夫道出其中的价值基石：“我们高度认同构建人类命运共同体这一极具远见的理念，也认为这一理念在人工智能时代有着特殊的现实价值。”&lt;/p&gt;&lt;p&gt;　　为区域治理树标杆。“高质量共建‘一带一路’、践行全球发展倡议的优先区域”“践行全球安全倡议的重要平台”“同各方一道落实全球文明倡议”“就践行全球治理倡议开展示范性合作”，在上合组织比什凯克峰会上，习近平主席提出四个定位，为上合组织落实四大全球倡议标定坐标。在“上海合作组织+”会议上，习近平主席发出共同倡导平等有序的世界多极化的号召，提出以“上合行动”引领全球治理改革完善，为上合组织朝着全球引领性力量跃升注入新动能。&lt;/p&gt;&lt;p&gt;　　为全球南方合作聚力。新德里，金砖会场的会议桌围成大同心圆。金砖国家领导人新德里会晤期间，习近平主席提出金砖国家要做“促进创新发展的先锋”“维护和平稳定的先锋”“推动文明互鉴的先锋”“改革完善全球治理的先锋”，涵盖发展、安全、文明、治理四大维度。既为金砖指方向，也为金砖担责任。2027年，金砖将迎来第四个“中国年”，中国将再次接过主席国的重任。习近平主席郑重宣布，中方愿以此为契机，同各方凝聚共识、开创未来，开启金砖合作第三个“金色十年”，共创繁荣进步的光明前景。与会各方热切期待下一个“中国年”推动金砖合作迈上新台阶、展现新作为、开创新局面。&lt;/p&gt;&lt;p&gt;　　为全球经济治理开方。当地时间2026年12月14日至15日，二十国集团领导人第二十一次峰会在美国迈阿密举行。习近平主席围绕“增长和去监管”“能源富足”“创新”不同议题发表重要讲话，为全球经济把脉开方，为共创清洁美丽的世界、引领创新向有利于全人类的方向发展贡献中国智慧和中国方案。为世界经济谋增长，为全球治理谋动力，为各国人民谋福祉。作为二十国集团重要成员，中国始终以鲜明的理念主张和务实的行动举措，在世界经济承压时传递信心，在国际分歧加剧时凝聚共识，在全球治理变革时坚守公道，在地缘冲突延宕时守护和平，携手各方完善全球治理、共促全球发展。&lt;/p&gt;&lt;p&gt;　　联合国前秘书长古特雷斯表示，在习近平主席坚强领导下，无论国际形势多么困难复杂，中国始终坚定支持多边主义、支持联合国事业、推动国际合作，为世界树立了榜样。&lt;/p&gt;&lt;p&gt;　　大鹏之动，非一羽之轻；众翼齐举，方能御风而行。“中国愿同各方一道，践行共商共建共享的全球治理观，以信心汇聚力量，以合作破解难题，推动落实全球治理倡议，为变乱交织的世界注入更多确定性和正能量，携手迈向人类命运共同体。”&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  王新萍  车  斌  刘玲玲&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201544&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201544.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201544.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 做动荡世界的稳定力量 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201544.html#[06版：要闻] 做动荡世界的稳定力量</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：要闻] 逐梦冰雪盛会  共赴青春之约（大冬会来了）</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201545.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 逐梦冰雪盛会  共赴青春之约（大冬会来了） &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;&#13;
+							本报记者  门杰伟&#13;
+							&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　火种盆中，火焰跃动，仿若心跳；冰面之上，表演者翩然滑行，划出银亮弧线；夜空中，无人机矩阵变换，主题烟花次第绽放，映亮观众面庞……&lt;/p&gt;&lt;p&gt;　　2026年12月31日晚6时，吉林长春肆季南河岸线公园灯火璀璨，长春2027第33届世界大学生冬季运动会（以下简称“长春大冬会”）火种分发仪式在此举行。辞旧迎新的节点上，这场融合冰雪与青春的仪式，将长春大冬会火种“知识之火”分发至长春、吉林两市，也为1月1日的火炬传递活动拉开序幕。&lt;/p&gt;&lt;p&gt;　　作为继北京冬奥会、哈尔滨亚冬会之后，我国承办的又一项国际性综合性冰雪赛事，长春大冬会将于2027年1月15日至25日在吉林省长春市、吉林市举行，共设置12个大项97个小项，分为长春市主赛区和吉林市分赛区。&lt;/p&gt;&lt;p&gt;　　以测促改、以练备赛。目前，短道速滑、花样滑冰、越野滑雪等多个项目已完成全项目全流程演练，高山滑雪等其他项目的测试赛也将陆续开展。&lt;/p&gt;&lt;p&gt;　　赛场之上精益求精，赛场之下暖意涌动。“经过多次实景模拟演练，我们已经熟练掌握服务流程。”长春金融高等专科学校志愿者王梓钰说，她被分派到长春龙嘉国际机场服务，将为前来参赛的运动员提供出站指引、路线引导等服务。&lt;/p&gt;&lt;p&gt;　　本届大冬会从约12万名报名者中，筛选8100名赛事志愿者，设置外语、礼仪、医务、通用四大类共96个岗位，可提供15个语种服务。长春大冬会执委会志愿者工作部还组建了一支9000人的城市志愿者队伍。&lt;/p&gt;&lt;p&gt;　　赛事的热度，正从场馆向城市全域蔓延。城市街巷，赛事主题标识、主题海报随处可见，赛事吉祥物“吉冰”“吉雪”憨态可掬；轨道之上，点缀着冰雪花纹与长春大冬会会徽的大冬会主题有轨电车在城市间穿梭；长春市推出长春大冬会“放心游”20条服务保障措施，吉林市出台大冬会服务保障措施12条，共同守护游客体验。&lt;/p&gt;&lt;p&gt;　　值得一提的是，自新雪季开幕以来，第十届吉林冰雪产业国际博览会以“吉林雪街”模式同步启幕，全省9条特色雪街联动开街，冰雪装备展区、非遗文创市集、冰雪演艺活动串联起运动体验与消费场景。从“吉林造”冰雪装备到特色民俗文创，从冰雪餐饮到休闲体验，冷资源持续释放热效应。&lt;/p&gt;&lt;p&gt;　　“在家门口参与这场国际盛会的保障工作，再细碎的活儿都要做好。”长春市滑冰馆馆长王鹏介绍，这两天冰壶赛场制冰进入倒计时，工作人员对制冰的水温、冰温、高度、节奏和移动速度都力求完美。&lt;/p&gt;&lt;p&gt;　　皑皑冰雪之上，跃动的火种、青春的身影、热闹的街区，正共同汇聚成迎接盛会的澎湃动能，静待世界大学生运动员共赴这场冰雪之约。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;本报记者  门杰伟&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201545&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201545.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201545.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 逐梦冰雪盛会  共赴青春之约（大冬会来了） &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201545.html#[06版：要闻] 逐梦冰雪盛会  共赴青春之约（大冬会来了）</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：要闻] 刚果（布）总统萨苏将访华</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201546.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 刚果（布）总统萨苏将访华 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　本报北京12月31日电  外交部发言人12月31日宣布：应国家主席习近平邀请，刚果共和国总统德尼·萨苏—恩格索将于2027年1月5日至11日对中国进行国事访问。 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201546&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201546.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201546.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 刚果（布）总统萨苏将访华 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201546.html#[06版：要闻] 刚果（布）总统萨苏将访华</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：要闻] 汇聚海内外中华儿女团结奋进的磅礴力量</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201547.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 汇聚海内外中华儿女团结奋进的磅礴力量 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; ——习近平主席二〇二七年新年贺词引发海外华侨华人热烈反响 &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　新年前夕，国家主席习近平发表二〇二七年新年贺词，海外华侨华人第一时间收听收看。他们对本报记者表示，新年贺词回望“十五五”开局之年的奋斗历程，展现中国式现代化的万千气象，饱含对海内外中华儿女的深情厚谊，激励大家从对幸福的美好向往中汲取奋进力量，共同谱写中国式现代化新篇章。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“家乡的变化是中国经济社会发展成就的生动缩影”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　“每次聆听习近平主席的新年贺词，总能让我感受到来自祖籍国的温暖。”泰国中华总商会主席林楚钦表示，习近平主席对百姓生活的牵挂、对国家未来发展的殷切期许，深深感染着海外中华儿女。过去一年，面对复杂严峻的外部环境，中国经济迎难而上，“十五五”实现良好开局，让广大华侨华人倍感振奋。“40多年来，每次回到家乡，都能感受到新的变化。从过去牵挂家乡亲人的衣食冷暖，到如今同乡亲们一道探讨产业发展、经贸合作，家乡的变化是中国经济社会发展成就的生动缩影。”&lt;/p&gt;&lt;p&gt;　　“习近平主席在新年贺词中提到甘肃会宁地震，要求做好善后安置工作，又欢迎海外侨胞常回家看看，让我这个远在海外的西北人格外感动。”沙特智慧宫语言公司董事长马永亮说，地震发生后，沙特中国西北总商会携手吉达分会，联合沙特吉达华商会开展爱心捐赠活动。“虽然身在海外，但我们始终心系中国、情牵家乡。对侨胞的关怀让我们更加深切地感受到，祖国永远是我们温暖而坚实的后盾。”&lt;/p&gt;&lt;p&gt;　　“‘不忘来路，坚守正路，走好新的长征路’，习近平主席的这番话让我感触很深。”法国华侨华人会主席郑金标说，2026年5月，他组织旅法侨界会长团，重走习近平主席与法国总统马克龙在法国西南部山区共同走过的路。7月底，他又组织会长团回国参访，见证中国日新月异的变化。“两条路，走下来感受很深，中法关系越走越实，中国发展越走越稳。”&lt;/p&gt;&lt;p&gt;　　“中华儿女无论身在何方，血脉始终相连。”亚洲地区中国统促会联合总会、阿联酋中国和平统一促进会会长陈志祥表示，习近平主席的深情寄语道出了海外侨胞最真切的家国情怀。旅居阿联酋20余年，他切身感受到中国国际影响力与日俱增。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“越来越多的中国创新成果为当地民众的生活带来便利”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　“习近平主席在新年贺词中谈到科技创新和产业创新深度融合，关键核心技术接连突破。身处海外的我们对此深感骄傲。”南非开普敦华星艺术团团长董钢表示，在南非，马路上行驶的中国品牌汽车越来越多，身边不少南非朋友都对中国汽车的智能化配置和过硬品质赞不绝口。“越来越多的中国创新成果为当地民众的生活带来便利，这让海外侨胞十分自豪。”&lt;/p&gt;&lt;p&gt;　　墨西哥尤卡坦半岛华人华侨联合会会长白义表示，聆听习近平主席的新年贺词，深切感受到中国经济的强大韧性和蓬勃的创新活力。过去一年，他亲历了中墨联合考古项目在玛雅遗址启动，看到越来越多当地学生走进中文课堂，也见证了中墨经贸往来日益密切、中国“智”造加速融入当地民众的日常生活。“新的一年，我们将继续发挥融通中外的优势，在深化中墨务实合作与文明互鉴中多做实事。”&lt;/p&gt;&lt;p&gt;　　巴基斯坦华侨华人协会会长喇杰廉说，不久前，巴基斯坦航天员齐尚·阿里成为首位到访中国空间站的外籍航天员，令无数巴基斯坦民众欢欣鼓舞。中餐申遗成功，更是在巴基斯坦掀起一股“中餐热”，许多当地民众纷纷在互联网上分享自己的中国美食记忆。“随着中国‘十五五’规划稳步实施、高水平对外开放不断扩大，相信中巴合作将结出更多硕果。我们将继续在各行各业努力奋斗，为深化中巴传统友好贡献力量。”&lt;/p&gt;&lt;p&gt;　　“中国气韵、现代气派、青春气质，让中华文化在守正创新中光彩熠熠。”习近平主席的这番话引起德国中欧文化艺术交流协会会长陈媛媛的强烈共鸣。近年来，协会将中国舞、中华民族服饰和非遗技艺等带到德国。看到当地民众为中国传统技艺由衷鼓掌，陈媛媛深切感受到，他们对中华文化的兴趣正从最初的好奇逐渐转向理解与欣赏。“从景德镇手工瓷业遗存列入《世界遗产名录》到中餐申遗成功，中华文化在海外的吸引力不断增强，正从‘被观看’变为‘被向往’，让我们倍感自豪与自信。”&lt;/p&gt;&lt;p&gt;&lt;strong&gt;　　“一个强大的中国，为地区和平稳定带来希望”&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;　　“身处中东，我们深知和平的珍贵。”伊朗华侨华人联合会执行会长曹海旺说，过去一年，地区局势动荡不安。2026年3月，形势最为严峻时，在中国政府和中国驻伊朗使领馆帮助下，大批侨胞顺利撤离伊朗。“中国在地区安全事务中发挥着越来越重要的协调作用。一个强大的中国，为地区和平稳定带来希望，也为世界发展繁荣贡献智慧和力量。”&lt;/p&gt;&lt;p&gt;　　奥地利华人总会荣誉会长郑成义表示，当前，国际形势变乱交织，世界经济复苏乏力，中国坚持和平发展，积极推动大国协调合作，为动荡的世界注入宝贵的稳定力量。“身在中东欧，我深切感受到，中国持续敞开大门，坚持互利共赢、共同发展，为包括中东欧国家在内的各国带来实实在在的合作机遇。”郑成义表示，新的一年里，自己将继续发挥融通中外优势，积极向当地社会讲清楚中国坚持开放合作、追求共同繁荣的立场，促进相互理解。&lt;/p&gt;&lt;p&gt;　　巴西中国和平统一促进会会长张小春表示，习近平主席倡导各国“立己达人、美美与共、同行大道”，为深化中国与巴西民间交流合作指明了方向。“海外侨胞既是中华文化的传承者，也是两国友好的促进者。新的一年，我们将把爱国热情转化为实际行动，推动两国经贸合作和人文交流不断走深走实，让两国人民共享发展成果。”&lt;/p&gt;&lt;p&gt;　　“‘常念乡音无改，最是故乡月明’，习近平主席的深情寄语，令身处千岛之国的我们倍感温暖。”印度尼西亚《国际日报》执行社长张文喜表示，过去一年，中国式现代化迈出坚实步伐，科技创新亮点纷呈，中华文化在守正创新中绽放独特魅力，让广大旅居印尼的华侨华人深感自豪。“作为海外华文媒体人，讲好中国故事、传播中华文化是我们矢志不渝的初心。新的一年，我们将继续用真实、立体的笔触展现新时代中国的蓬勃生机与和平理念，为推动中印尼友好合作、助力中华民族伟大复兴贡献更大力量。”&lt;/p&gt;&lt;p&gt;　　（本报巴黎、曼谷、柏林、迪拜、利雅得、伊斯兰堡、约翰内斯堡、墨西哥城、雅加达、里约热内卢12月31日电  记者尚凯元、张矜若、刘仲华、焦翔、任皓宇、赵益普、戴楷然、程是颉、曹师韵、陈海琪）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; ——习近平主席二〇二七年新年贺词引发海外华侨华人热烈反响 &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201547&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201547.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201547.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 汇聚海内外中华儿女团结奋进的磅礴力量 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201547.html#[06版：要闻] 汇聚海内外中华儿女团结奋进的磅礴力量</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[06版：要闻] 全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201548.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 06 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt;　　第十四届全国人民代表大会常务委员会第二十六次会议决定对《中华人民共和国中国人民银行法》作如下修改：&lt;/p&gt;&lt;p&gt;　　一、将第二条第二款修改为：“中国人民银行坚持党中央对金融工作的集中统一领导，贯彻落实党和国家路线方针政策、决策部署，统筹发展和安全，制定和执行货币政策，实施宏观审慎管理，引导金融服务实体经济。”&lt;/p&gt;&lt;p&gt;　　二、在第三条中增加一款，作为第二款：“宏观审慎管理目标是维护金融体系的整体健康与稳定，防范化解系统性金融风险。”&lt;/p&gt;&lt;p&gt;　　三、将第四条修改为：“中国人民银行履行下列职责：&lt;/p&gt;&lt;p&gt;　　“（一）发布与履行其职责有关的命令和规章；&lt;/p&gt;&lt;p&gt;　　“（二）依法制定和执行货币政策、信贷政策，实施宏观信贷调控；&lt;/p&gt;&lt;p&gt;　　“（三）发行人民币，管理人民币流通；&lt;/p&gt;&lt;p&gt;　　“（四）牵头建立宏观审慎政策框架，实施宏观审慎管理；&lt;/p&gt;&lt;p&gt;　　“（五）监督管理银行间债券市场、货币市场、外汇市场、票据市场并按照国务院规定监督管理黄金金融市场、有关衍生品市场；&lt;/p&gt;&lt;p&gt;　　“（六）实施外汇管理和跨境人民币管理，推进人民币国际化，持有、管理、经营国家外汇储备、黄金储备；&lt;/p&gt;&lt;p&gt;　　“（七）经理国库；&lt;/p&gt;&lt;p&gt;　　“（八）监督管理支付、清算体系，维护支付、清算系统的正常运行；&lt;/p&gt;&lt;p&gt;　　“（九）组织协调反洗钱工作，依法负责反洗钱的资金监测和监督管理；&lt;/p&gt;&lt;p&gt;　　“（十）监督管理征信业，主管信用评级行业并按照规定实施监督管理；&lt;/p&gt;&lt;p&gt;　　“（十一）按照规定负责金融科技相关工作，指导金融业网络安全和信息化工作；&lt;/p&gt;&lt;p&gt;　　“（十二）组织实施金融业综合统计、调查、分析和预测；&lt;/p&gt;&lt;p&gt;　　“（十三）作为国家的中央银行，依法从事有关的国际金融活动、国际信息交流和跨境监督管理合作，参与全球金融治理；&lt;/p&gt;&lt;p&gt;　　“（十四）法律、行政法规和国务院规定的其他职责。&lt;/p&gt;&lt;p&gt;　　“中国人民银行为履行职责，可以依照本法第四章的有关规定从事金融业务活动。”&lt;/p&gt;&lt;p&gt;　　四、将第五条和第六条合并，作为第五条，修改为：“中国人民银行就利率、汇率和国务院规定的其他重要事项作出的决定，报国务院批准后执行。&lt;/p&gt;&lt;p&gt;　　“中国人民银行就前款规定以外的其他有关货币政策事项作出决定后，即予执行，并报国务院备案。有关货币政策情况和金融业运行情况，由国务院依法向全国人民代表大会常务委员会报告。”&lt;/p&gt;&lt;p&gt;　　五、将第十条改为第八条，第二款修改为：“中国人民银行行长的人选，根据国务院总理的提名，由全国人民代表大会决定，全国人民代表大会闭会期间由全国人民代表大会常务委员会决定，由中华人民共和国主席任免。中国人民银行副行长由国务院任免。”&lt;/p&gt;&lt;p&gt;　　六、将第十四条改为第十二条，本条中的“不得在任何金融机构、企业、基金会兼职”修改为“不得违反规定在任何金融机构、企业、基金会兼职”。&lt;/p&gt;&lt;p&gt;　　七、将第十六条改为第十五条，修改为：“中华人民共和国的法定货币是人民币。人民币包括实物形式和数字形式。&lt;/p&gt;&lt;p&gt;　　“以人民币支付中华人民共和国境内的一切公共的和私人的债务，任何单位和个人不得拒收。”&lt;/p&gt;&lt;p&gt;　　八、将第二十条改为第十九条，修改为：“任何单位和个人不得制作、发售代币票券或者非法货币，以代替人民币在市场上流通。”&lt;/p&gt;&lt;p&gt;　　九、将第二十二条改为第二十一条，修改为：“中国人民银行及其分支机构设立人民币发行库。人民币发行基金的调拨，应当按照中国人民银行有关规定办理。任何单位和个人不得违反规定，动用人民币发行基金。”&lt;/p&gt;&lt;p&gt;　　十、将第二十三条改为第二十二条，第一款第一项修改为“（一）要求银行业金融机构按照规定交存存款准备金”。&lt;/p&gt;&lt;p&gt;　　第一款第二项修改为“（二）确定中央银行政策利率”。&lt;/p&gt;&lt;p&gt;　　第一款第四项修改为“（四）向银行业金融机构提供贷款”。&lt;/p&gt;&lt;p&gt;　　十一、将第二十六条改为第二十四条，修改为：“中国人民银行可以根据需要，为金融机构、其他国家和地区中央银行、国际组织等开立账户，但不得对其账户透支。”&lt;/p&gt;&lt;p&gt;　　十二、将第三十条改为第二十八条，修改为：“中国人民银行不得向地方政府、各级政府部门提供贷款，不得向银行业金融机构以外的其他单位和个人提供贷款，不得向任何单位和个人提供担保。但是，经国务院决定，中国人民银行可以向特定的金融机构、金融基础设施运营主体提供特种贷款。&lt;/p&gt;&lt;p&gt;　　“中国人民银行依法履行最后贷款人职责。”&lt;/p&gt;&lt;p&gt;　　十三、增加一条，作为第二十九条：“中国人民银行牵头建立宏观审慎政策框架，会同国务院有关部门制定宏观审慎政策，监测评估金融体系的整体稳健性，开展宏观审慎管理，防范处置系统性金融风险。”&lt;/p&gt;&lt;p&gt;　　十四、将第三十一条改为第三十条，修改为：“中国人民银行会同国务院有关部门对金融市场实施宏观调控和管理，监测金融市场运行情况，视情形采取逆周期、跨周期调节等措施，促进金融市场稳健发展，维护金融市场稳定。”&lt;/p&gt;&lt;p&gt;　　十五、增加一条，作为第三十一条：“中国人民银行对支付系统、基础征信系统实施监督管理，按照国务院规定对银行间市场金融基础设施实施监督管理，对具有系统重要性的金融基础设施实施宏观审慎管理。”&lt;/p&gt;&lt;p&gt;　　十六、增加一条，作为第三十二条：“中国人民银行依照法律、行政法规和国务院规定对非银行支付机构、清算机构及其他支付服务组织实施监督管理。”&lt;/p&gt;&lt;p&gt;　　十七、将第三十六条改为第三十三条，修改为：“中国人民银行负责依法制定金融业综合统计基础标准，组织实施金融业综合统计，会同国务院有关部门建设国家金融基础数据库，统一编制全国金融业综合统计数据、报表，并按照国家有关规定予以共享和公布。”&lt;/p&gt;&lt;p&gt;　　十八、将第三十二条第一款改为第三十四条，修改为：“中国人民银行有权对金融机构以及其他单位和个人的下列行为进行检查监督：&lt;/p&gt;&lt;p&gt;　　“（一）执行有关存款准备金、利率、再贷款规定的行为；&lt;/p&gt;&lt;p&gt;　　“（二）与中国人民银行特种贷款有关的行为；&lt;/p&gt;&lt;p&gt;　　“（三）执行有关人民币管理规定的行为；&lt;/p&gt;&lt;p&gt;　　“（四）执行中国人民银行有关宏观审慎管理规定的行为；&lt;/p&gt;&lt;p&gt;　　“（五）执行有关银行间债券市场、货币市场、外汇市场、票据市场、黄金金融市场及有关衍生品管理规定的行为；&lt;/p&gt;&lt;p&gt;　　“（六）接受中国人民银行委托，办理国库业务的行为；&lt;/p&gt;&lt;p&gt;　　“（七）执行中国人民银行有关支付、清算管理规定的行为；&lt;/p&gt;&lt;p&gt;　　“（八）中国人民银行监督管理的金融基础设施运营主体执行有关规定的行为；&lt;/p&gt;&lt;p&gt;　　“（九）执行有关反洗钱规定的行为；&lt;/p&gt;&lt;p&gt;　　“（十）执行有关征信业、信用评级行业管理规定的行为；&lt;/p&gt;&lt;p&gt;　　“（十一）执行中国人民银行有关金融科技、金融业网络安全和信息化规定的行为；&lt;/p&gt;&lt;p&gt;　　“（十二）执行中国人民银行有关统计规定的行为。”&lt;/p&gt;&lt;p&gt;　　十九、增加一条，作为第三十六条：“未经依法批准擅自设立支付清算、个人征信机构或者非法从事支付清算、个人征信、信用评级、银行间债券市场、货币市场、外汇市场、票据市场、黄金金融市场业务的，由中国人民银行或者法律、行政法规规定的有关部门予以取缔。”&lt;/p&gt;&lt;p&gt;　　二十、将第三十五条改为第三十七条，第一款中的“银行业金融机构”修改为“金融机构”，“资料”修改为“资料、数据”。&lt;/p&gt;&lt;p&gt;　　第二款修改为：“中国人民银行、国务院其他金融管理部门等有关部门加强监督管理合作和信息共享。”&lt;/p&gt;&lt;p&gt;　　二十一、增加一条，作为第三十八条：“中国人民银行对银行间市场、支付清算、互联网金融等所管理领域的相关自律组织的活动进行指导、监督和问责。”&lt;/p&gt;&lt;p&gt;　　二十二、将第三十九条改为第四十条，第二款修改为：“中国人民银行的亏损优先通过已提取的总准备金弥补，不足部分由中央财政拨款弥补。”&lt;/p&gt;&lt;p&gt;　　二十三、将第四十一条改为第四十二条，第一款中的“并编制年度报告，按照国家有关规定予以公布”修改为“按照国家有关规定编制年度报告并予以公布”。&lt;/p&gt;&lt;p&gt;　　二十四、将第四十六条改为第四十三条，修改为：“本法第三十四条所列行为违反有关规定，有关法律、行政法规有处罚规定的，依照其规定给予处罚；有关法律、行政法规未作处罚规定的，由中国人民银行责令改正，给予警告，没收违法所得，并处五十万元以下罚款；情节严重或者逾期不改正的，并处违法所得一倍以上十倍以下罚款；没有违法所得或者违法所得不足五十万元的，并处五十万元以上五百万元以下罚款；可以根据情形在职责范围内责令停止新增业务、缩减业务类型或者业务范围、暂停相关业务、停业整顿，直至吊销相关许可证，或者移送国务院其他金融管理部门依法予以处理；构成犯罪的，依法追究刑事责任。&lt;/p&gt;&lt;p&gt;　　“中国人民银行依照前款规定对金融机构或者其他单位进行处罚的，可以根据情形对负有直接责任的董事、监事、高级管理人员和其他直接责任人员给予警告，处五万元以上五十万元以下罚款；情节严重的，可以在职责范围内实施取消其任职资格、禁止其一定期限直至终身从事有关金融行业工作等处罚，或者移送国务院其他金融管理部门依法予以处理。”&lt;/p&gt;&lt;p&gt;　　二十五、将第四十二条和第四十三条合并，作为第四十四条，修改为：“伪造、变造人民币，出售、购买伪造、变造的人民币，或者明知是伪造、变造的人民币而运输、持有、使用，构成犯罪的，依法追究刑事责任；尚不构成犯罪的，由公安机关处十五日以下拘留、一万元以下罚款。&lt;/p&gt;&lt;p&gt;　　“伪造、变造正在流通的外币，出售、购买伪造、变造的正在流通的外币，或者明知是伪造、变造的正在流通的外币而运输、持有、使用的，依照前款规定处罚。”&lt;/p&gt;&lt;p&gt;　　二十六、将第四十四条改为第四十五条，修改为：“在宣传品、出版物或者其他商品上非法使用人民币图样的，中国人民银行应当责令改正，并销毁非法使用的人民币图样，没收违法所得，并处违法所得一倍以上十倍以下罚款；没有违法所得或者违法所得不足一万元的，并处一万元以上十万元以下罚款。”&lt;/p&gt;&lt;p&gt;　　二十七、将第四十五条改为第四十六条，修改为：“制作、发售代币票券或者非法货币，以代替人民币在市场上流通的，中国人民银行应当责令停止违法行为，没收违法所得，并处五十万元以下罚款。情节严重的，并处违法所得一倍以上十倍以下罚款；没有违法所得或者违法所得不足五十万元的，并处五十万元以上五百万元以下罚款。”&lt;/p&gt;&lt;p&gt;　　二十八、增加一条，作为第四十七条：“拒绝、阻碍中国人民银行工作人员依法行使检查监督职权的，由中国人民银行责令改正；拒不改正的，可以处十万元以上一百万元以下罚款。”&lt;/p&gt;&lt;p&gt;　　二十九、将第四十七条改为第四十八条，修改为：“当事人对行政处罚不服的，可以依法申请行政复议或者提起行政诉讼。”&lt;/p&gt;&lt;p&gt;　　三十、将第四十八条改为第四十九条，第一款修改为：“中国人民银行有下列行为之一的，对负有直接责任的主管人员和其他直接责任人员，依法给予处分；构成犯罪的，依法追究刑事责任：&lt;/p&gt;&lt;p&gt;　　“（一）违反本法第二十八条的规定提供贷款；&lt;/p&gt;&lt;p&gt;　　“（二）对单位和个人提供担保；&lt;/p&gt;&lt;p&gt;　　“（三）擅自动用人民币发行基金。”&lt;/p&gt;&lt;p&gt;　　三十一、将第五十条和第五十一条合并，作为第五十条，修改为：“中国人民银行的工作人员有下列行为之一的，依法给予处分；构成犯罪的，依法追究刑事责任：&lt;/p&gt;&lt;p&gt;　　“（一）违反规定实施行政许可、行政处罚；&lt;/p&gt;&lt;p&gt;　　“（二）违反规定进行检查、采取监督管理措施；&lt;/p&gt;&lt;p&gt;　　“（三）泄露或者向他人非法提供因履行职责知悉的国家秘密、工作秘密、商业秘密或者个人隐私、个人信息；&lt;/p&gt;&lt;p&gt;　　“（四）贪污受贿、徇私舞弊、滥用职权、玩忽职守的其他行为。”&lt;/p&gt;&lt;p&gt;　　三十二、增加一条，作为第五十二条：“中国人民银行发现违反本法的行为涉嫌犯罪的，应当依法将案件移送司法机关处理；发现公职人员涉嫌职务违法或者职务犯罪的，应当依法移送监察机关处理。”&lt;/p&gt;&lt;p&gt;　　三十三、增加一条，作为第五十四条：“在中华人民共和国境外从事金融活动违反本法规定，危害我国金融安全，扰乱境内金融秩序，损害我国公民、法人和其他组织合法权益的，依法追究法律责任。&lt;/p&gt;&lt;p&gt;　　“任何国家、地区或者国际组织违反国际法和国际关系基本准则，在货币、外汇、支付等金融领域对我国进行遏制、打压，对我国公民、法人和其他组织采取歧视性的禁止、限制或者其他类似措施的，我国有权采取阻断、反制等相应的措施。”&lt;/p&gt;&lt;p&gt;　　三十四、删去第九条、第二十五条、第三十二条第二款、第三十四条。&lt;/p&gt;&lt;p&gt;　　三十五、对部分条文顺序和其中的有关表述作以下修改：&lt;/p&gt;&lt;p&gt;　　（一）将第十八条改为第十七条，第一款中的“印制”修改为“制作”。&lt;/p&gt;&lt;p&gt;　　（二）将第二十七条改为第二十五条，第一款中的两处“银行业金融机构”修改为“金融机构”。&lt;/p&gt;&lt;p&gt;　　（三）将第二十八条改为第二十六条，本条中的“商业银行贷款”修改为“银行业金融机构贷款”。&lt;/p&gt;&lt;p&gt;　　（四）将第三十七条改为第十四条，本条中的“稽核、检查制度”修改为“内部审计、内部控制等制度”。&lt;/p&gt;&lt;p&gt;　　（五）将第三十八条改为第三十九条，第一款中的“实行”前增加“依法”。&lt;/p&gt;&lt;p&gt;　　（六）将第四十条改为第四十一条，本条中的“监督”前增加“财会”。&lt;/p&gt;&lt;p&gt;　　（七）将第四十九条改为第五十一条，本条中的“第三十条”修改为“第二十八条”，“依法给予行政处分”修改为“依法给予处分”。&lt;/p&gt;&lt;p&gt;　　（八）将第五十二条改为第五十三条，删去第一款中的“城市信用合作社”；第二款中的“信托投资公司”修改为“信托公司”，“财务公司”修改为“企业集团财务公司”。&lt;/p&gt;&lt;p&gt;　　本决定自2027年4月1日起施行。&lt;/p&gt;&lt;p&gt;　　《中华人民共和国中国人民银行法》根据本决定作相应修改并对条文顺序作相应调整，重新公布。&lt;/p&gt;&lt;p&gt;　　（新华社北京12月31日电）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;p&gt; （2026年12月31日第十四届全国人民代表大会常务委员会第二十六次会议通过） &lt;/p&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201548&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201548.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201548.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201548.html#[06版：要闻] 全国人民代表大会常务委员会关于修改《中华人民共和国中国人民银行法》的决定</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[07版：广告] 贵州茅台  推动高质量发展 酿造高品质生活</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201504.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 贵州茅台  推动高质量发展 酿造高品质生活 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 07 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent" style="text-align:center;"&gt;&lt;img src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/59d5672e-e64d-47e8-a17b-09f4a4fcea64.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p&gt;　　一元复始，万象更新。2027年新程开启，未来可期。&lt;/p&gt;&lt;p&gt;　　刚刚过去的2026年，茅台秉持“质量是生命之魂”理念，传承传统酿造技艺，弘扬工匠精神，深化“时空法”匠心质量管理模式，持续完善全产业链、全生命周期质量管理体系，加强酿造机理研究和关键工艺技术创新，推动传统酿造经验与现代科学技术深度融合，不断夯实高质量发展的品质根基。&lt;/p&gt;&lt;p&gt;　　坚持以消费者为中心，茅台深入推进“全面向C”战略，锚定“渠道转型、服务跃升”主线，以“i茅台”为服务中台打造运营大脑，实施市场、产品、品牌、用户精细化运营。推动渠道商从坐商向授权品牌运营商转型，共建良性合规可持续的渠道生态。深化与消费者平等尊重、情感交互的关系，推动服务从“有覆盖”升级为“有温度、可感知”，将满足消费者需求的各项举措融入产品、营销和服务各环节，提供公平、便捷、优质的消费体验。&lt;/p&gt;&lt;p&gt;　　在推动自身高质量发展的同时，茅台积极践行社会责任。持续开展教育助学，“中国茅台·国之栋梁”希望工程圆梦行动累计捐资超15亿元，助力28万名学子圆梦大学；以产业发展助力乡村全面振兴，通过良种培育、技术帮扶、订单收购等方式带动农户增收；坚持生态优先、绿色发展，联动云贵川三省相关方开展生态守护公益行动，发布“赤水河守护者计划”，凝聚多方力量，共同守护流域生态环境。&lt;/p&gt;&lt;p&gt;　　立足中华优秀传统文化，不断拓展国际交流合作空间。茅台深挖二十四节气、东方传统色彩等传统文化内涵，推动中华优秀传统文化创造性转化、创新性发展。坚持以酒为媒、文明互鉴，依托国际活动、海外渠道，布局海外文化体验场景，向世界讲好中国白酒匠心故事。2026年，茅台举办第二届赤水河论坛，启动“全球酒业可持续发展伙伴计划”，推动中外酒业深化交流，搭建相知相通的桥梁。&lt;/p&gt;&lt;p&gt;　　从赤水河畔走向世界，茅台始终将自身发展融入经济社会发展大局，在传承中坚守，在创新中前行，以实际行动践行“酿造高品质生活”的使命。&lt;/p&gt;&lt;p&gt;　　2027年，茅台将继续以品质立身、以创新赋能、以文化铸魂、以责任致远，坚定不移推动高质量发展，在满足人民美好生活需要、促进经济社会可持续发展中展现民族品牌的责任与担当。&lt;/p&gt;&lt;p&gt;　　数据来源：贵州茅台&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201504&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201504.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201504.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 贵州茅台  推动高质量发展 酿造高品质生活 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201504.html#[07版：广告] 贵州茅台  推动高质量发展 酿造高品质生活</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：副刊] 文艺气象·足迹</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201505.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 文艺气象·足迹 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p class="not-indent" style="text-align:center;"&gt;&lt;img _src="../../../pic/202701/01/62d45cbd-20ec-4e52-ab85-dc6e3fa9b202.jpg" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/62d45cbd-20ec-4e52-ab85-dc6e3fa9b202.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202701/01/5b82b271-3d09-493b-9ab9-a2b7813d483d.jpg" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/5b82b271-3d09-493b-9ab9-a2b7813d483d.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202701/01/3bdcab50-4b86-40be-bbe0-b1a330d8582b.jpg" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/3bdcab50-4b86-40be-bbe0-b1a330d8582b.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202701/01/22a0a715-fe1e-4c64-8f19-fe490f185d20.jpg" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/22a0a715-fe1e-4c64-8f19-fe490f185d20.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202701/01/7b2ee7c3-7088-4c4e-a029-90897c8a4552.jpg" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/7b2ee7c3-7088-4c4e-a029-90897c8a4552.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202701/01/064c9d7d-d610-46d3-b3f1-93888a779c95.jpg" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/064c9d7d-d610-46d3-b3f1-93888a779c95.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202701/01/57c834d9-021c-47d7-a69a-38970b3410f0.jpg" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/57c834d9-021c-47d7-a69a-38970b3410f0.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202701/01/3f966af3-efa1-449e-aad2-4cc507642b3f.jpg" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/3f966af3-efa1-449e-aad2-4cc507642b3f.jpg" style="max-width:100%;"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202701/01/c5b08883-10db-476b-8372-98270a6e33eb.jpg" class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　图片从上至下依次为电视文艺晚会《长征颂歌》剧照、电视剧《伟大的长征》海报、电影《欢迎来龙餐馆》海报、电影《给阿嬷的情书》海报（局部）、电视剧《主角》海报、电视剧《太平年》剧照、长篇小说《咸的玩笑》封面、舞剧《龟兹》剧照、AI音乐短片《过来人》剧照。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　资料图片&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/c5b08883-10db-476b-8372-98270a6e33eb.jpg" style="max-width: 100%; margin-bottom: 105px;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p class="not-indent patt" style="max-width:100%;"&gt;&lt;img _src="../../../pic/202701/01/f870ad26-61c9-47f7-9500-e3c9de7d6168.jpg" class="picture-illustrating not-indent patt" data-original-title="&amp;lt;p&amp;gt;　　在云南陇川县举行的景颇族目瑙纵歌节活动上，身着民族服饰的姑娘跳起欢快的舞步。&amp;lt;/p&amp;gt;&amp;lt;p&amp;gt;　　桂金再摄&amp;lt;/p&amp;gt;" data-toggle="tooltip" html="true" placement="bottom" src="https://paper.people.com.cn/rmrb/pc/pic/202701/01/f870ad26-61c9-47f7-9500-e3c9de7d6168.jpg" style="max-width: 100%; margin-bottom: 63px;" trigger="hover focus"/&gt;&lt;/p&gt;&lt;p&gt;　　日月其迈，步履不停。回首刚刚过去的一年，我们为美好生活而努力奋斗，也在精神世界里收获一次次共鸣与感动。读书、追剧、观影、看短视频，为一部部文艺作品而沉浸而开怀而激动的时刻，成为这一年的难忘记忆。&lt;/p&gt;&lt;p&gt;　　以“足迹”为名，本版盘点2026年文艺收获，推选10部（种）年度作品，透过它们，感受绵延不绝的创作接力，回味情感、审美与思想的静水流深，读懂“新时代呼唤更多为人民喜闻乐见的优秀作品”的郑重嘱托。足迹，不只留在大地上，更刻在心灵深处，不只见证着过往，更延伸向未来。&lt;/p&gt;&lt;p&gt;　　——编  者&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　年度作品  &lt;/p&gt;&lt;p&gt;　　电视文艺晚会《长征颂歌》&lt;/p&gt;&lt;p&gt;　　以声乐、舞蹈、戏剧与影像的复合调度，把一段艰苦卓绝的历史转化为可视、可听、可感的审美现场。历史的庄严与当下的情感在同一时空里对话，宏大的精神命题获得真切的艺术质感，雄浑而不失细腻，思想、艺术、技术浑然一体。&lt;/p&gt;&lt;p&gt;　　——张颐武（北京大学中文系教授）  &lt;/p&gt;&lt;p&gt;　　电视剧《伟大的长征》&lt;/p&gt;&lt;p&gt;　　完整再现长征历程，深刻诠释共产党人坚不可摧的革命意志和理想信念。鲜活的人物群像和传神的审美意象，铸就了悲壮崇高的史诗品格。以史实筑牢根基，以信仰灌注灵魂，以诗性升华主题，为革命历史剧精品化探索提供重要启示。&lt;/p&gt;&lt;p&gt;　　——李京盛（国家广播电视总局广电阅评组专家）  &lt;/p&gt;&lt;p&gt;　　电视剧《太平年》&lt;/p&gt;&lt;p&gt;　　秉持历史唯物主义精神提炼史实、明晰立意，通过极具江南韵致的影像讲述故事、展现景观，以充满张力的表演塑造人物、传递情感。十年磨一剑，终成史诗性大剧，堪称长期主义创作的典范。&lt;/p&gt;&lt;p&gt;　　——胡智锋（中国文联副主席、北京师范大学艺术与传媒学院院长）&lt;/p&gt;&lt;p&gt;　　电视剧《主角》&lt;/p&gt;&lt;p&gt;　　又一部从小说到剧集的成功改编，展现了长剧在当下不可替代的价值。主人公忆秦娥的逆袭之路，足以鼓舞心怀梦想的普通人。传统戏曲在市场大潮中的风流云转，以及秦腔艺术扎根乡土的生命力，淋漓尽致地呈现于观众面前。&lt;/p&gt;&lt;p&gt;　　——李星文（中国文艺评论家协会副主席）  &lt;/p&gt;&lt;p&gt;　　电影《欢迎来龙餐馆》&lt;/p&gt;&lt;p&gt;　　在经典电影美学和当代世界认知之间实现高超平衡。异域同天的视角，流畅跌宕的剧情，温暖悲悯的人物，质朴博大的主旨，既是中国文艺全球化叙事的突破，也是世界电影格局里战争题材的新表达。&lt;/p&gt;&lt;p&gt;　　——左  衡（中国电影资料馆研究员）  &lt;/p&gt;&lt;p&gt;　　电影《给阿嬷的情书》&lt;/p&gt;&lt;p&gt;　　在扎实的生活积累和现实观察基础上，以朴素真诚的叙事，借助侨批表达潮汕文化的人间深情和家国厚意，体现了电影美学以人性、人情、人物为本的初心，显示出“深入生活、精耕细作”的创作真谛。&lt;/p&gt;&lt;p&gt;　　——尹  鸿（清华大学新闻与传播学院教授、中国电影家协会副主席）&lt;/p&gt;&lt;p&gt;　　长篇小说《咸的玩笑》&lt;/p&gt;&lt;p&gt;　　以松弛幽默的笔触绘世情，用举重若轻的叙事写命运。“大家都辛苦了”，一句朴素的心疼，戳中无数读者。生活这道题，咸亦可，淡亦无妨，难在笑对。《咸的玩笑》，向认真生活的普通人致敬。&lt;/p&gt;&lt;p&gt;　　——潘凯雄（中国作家协会小说委员会副主任）  &lt;/p&gt;&lt;p&gt;　　舞剧《龟兹》&lt;/p&gt;&lt;p&gt;　　以史润舞，以舞绎史。作品用曼妙舞姿，将一段被史册简化、被风沙掩埋的文明交融史重新呈现于舞台；翻转的手腕与灵动的指尖，凝练为剧中经典语汇“龟兹手”，成为具有辨识度的当代文化符号。&lt;/p&gt;&lt;p&gt;　　——金  浩（中国艺术研究院舞蹈研究所研究员）  &lt;/p&gt;&lt;p&gt;　　民歌新编&lt;/p&gt;&lt;p&gt;　　（《尕连手》《目瑙纵歌》等）&lt;/p&gt;&lt;p&gt;　　只要接通当代审美，来自民间的旋律依然能焕发勃勃生机。这些作品没有套上流行的外衣，而是守住传统音乐的腔韵和筋骨，又共情了当下听众的心声与律动。创作者有诚意、有功力，大众自然会用传唱投票。&lt;/p&gt;&lt;p&gt;　　——张  萌（中国文联音乐艺术中心主任）  &lt;/p&gt;&lt;p&gt;　　AI超创&lt;/p&gt;&lt;p&gt;　　（《持械入宋》《“八号”小战士》《过来人》等）&lt;/p&gt;&lt;p&gt;　　人工智能打破传统影视工业壁垒，激活想象力，催生一批爆款作品，不仅成为全民共创的生动注脚，也预示着以个体叙事为代表的分众化浪潮到来。讲好微视听故事，AI是工具，剧本立意、人文洞察是内核，规范版权与价值导向是必答题。&lt;/p&gt;&lt;p&gt;　　——赵  晖（中国传媒大学教授、中国电视艺术家协会微短剧专业委员会副会长）&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　每一本书，都要给文学提供新的营养&lt;/p&gt;&lt;p&gt;　　刘震云&lt;/p&gt;&lt;p&gt;　　一年时间，《咸的玩笑》发行120万册，这是我没有想到的。《咸的玩笑》与我之前的《一句顶一万句》《我不是潘金莲》《一日三秋》不同，它的哲学含量更高，有些段落还是文言文，说起来并不好读。读者对这些探索的认可，给了我写好下一部作品的勇气。&lt;/p&gt;&lt;p&gt;　　互联网，使我能马上看到读者的反馈。许多反馈，也是我写这本书时没有想到的。&lt;/p&gt;&lt;p&gt;　　譬如，有人留言，“书中写了一群‘认真活着’的小人物。他们谈不上悲壮，甚至有点滑稽，可正是这种滑稽让人心疼。书名里那个‘咸’——不是苦，不是甜，是咸。咸是汗水，是泪水，是饭菜里必不可少的味道。人生就是这么咸，你得咽下去。”&lt;/p&gt;&lt;p&gt;　　再譬如，“书里每个人都比别人多认真了一点，而这个‘多一点’，恰是他们悲剧的根源，也是他们可爱的所在。我们身边其实全是这样的人——那个非要把一句玩笑话掰扯清楚的同事，那个跟菜市场摊主为一毛钱理论半天的邻居。以前我觉得他们‘轴’，读完这本书，我忽然觉得，他们才是真正活明白的人。因为他们至少在乎过，哪怕在乎的东西在别人看来一文不值。”&lt;/p&gt;&lt;p&gt;　　又譬如，“书里那些人物的困境，没有一个是‘戏剧性’的——没有车祸，没有绝症，没有突然的倾家荡产。有的只是日复一日的琐碎、误解、将就、忍让。一个人的危机从来不是什么大风大浪，而是你在某一天忽然发现，自己已经很久没有为任何事情真正激动过了。”“最打动我的是那些‘闲笔’：谁家门口的树什么时候发芽，谁的自行车铃铛坏了多久没修。这些细节不构成情节，却构成了生活本身。所谓‘咸的玩笑’，大概就是这样——你以为那些闲笔是多余的，其实它们才是正文。”“合上书那一刻，窗外刚好有人在吵架。那一瞬我觉得，书还没结束。”&lt;/p&gt;&lt;p&gt;　　我想说的是，这些有见识的话，不仅在说一本书，还说出了文学与生活关系的真谛。这也是一种哲学。&lt;/p&gt;&lt;p&gt;　　李敬泽先生前不久说过一个观点，文学需要重新定义，文学不能空转，文学需要新的语法。他说的是文学需要不断“破形式之执，立精神之核”，诚哉斯言。我的理解还有，不但文学需要重新定义，作者写每一本书，都需要重新定义，都要跟过去的作品不同：每一本书，都要给文学提供新的营养，而不是利用文学新写一本书。&lt;/p&gt;&lt;p&gt;　　扯几句书外的话。不写书的时候，我爱四处走走。在路上，我经常会遇到一些生活的温暖。譬如，这年夏天，我在重庆街头排号吃豌杂面，同桌大哥的面上来了，他用重庆话对我说：“刚才聊天，听出你是外地人，出门的人不容易，你先吃吧。”我说：“大哥，听老板念号，我的面也快到了，你赶紧吃吧。”大哥：“那我先吃了。”大哥身边竖着一根扁担，我知道他是位棒棒大哥。这种温暖，会带来人心的滋养。而人心的滋养，对于作者创作时的潜心，是非常重要的。&lt;/p&gt;&lt;p&gt;　　在街上，地铁上，高铁列车上，常常会有人过来与我聊天，聊到我的作品，有的说几句鼓励的话，也有人会指出我在书中有哪些地方写得不足。指出不足，就会引起我的反思，对我接下来的写作大有裨益。&lt;/p&gt;&lt;p&gt;　　谢谢每一位读了《咸的玩笑》的朋友，以及你们那些有见识的话。这些话，也许你们是随意一说，但对我就是一盏灯，会照亮我前行的路。&lt;/p&gt;&lt;p&gt;　　（作者为作家）&lt;/p&gt;&lt;p&gt;　　&lt;/p&gt;&lt;p&gt;　　让世界听懂中国心声&lt;/p&gt;&lt;p&gt;　　丁  刚&lt;/p&gt;&lt;p&gt;　　随着中国的全球影响力不断提升，世界愈发想要读懂中国。而中国，也愈发需要向世界讲述，中国人是如何看待这个世界的。2026年，几部中国影片正是载着这样的心愿，走向了更远的地方。&lt;/p&gt;&lt;p&gt;　　其中最值得一提的，当数《欢迎来龙餐馆》。它入围第九十九届奥斯卡最佳国际影片十五强短名单，是15部入围影片中唯一的华语片，也是中国内地选送影片首次跻身这一奖项短名单。&lt;/p&gt;&lt;p&gt;　　若只论票房，这部电影跟之前的一些中国电影比，在北美的表现算不上突出。可是，当我们把目光从西方移开，投向非西方世界，便会看到另一番值得珍视的意味。卡塔尔《新阿拉伯人报》评价此片“把阿拉伯人呈现为战争中的邻居、伙伴和朋友”；叙利亚的博主则说，从这部电影里，他看见了真正的中国。&lt;/p&gt;&lt;p&gt;　　中国电影走出去，最值得细细琢磨的变化，正藏在这里。&lt;/p&gt;&lt;p&gt;　　《给阿嬷的情书》亦是如此。它讲的是潮汕人的故事，写侨批，写下南洋，写一个家族远渡重洋的记忆。切口很窄，若没有一定的中国传统文化功底，未必能真正读懂。然而，影片的海外票房已达1.19亿元，其中东南亚超过7000万元。它也是新加坡2026年华语片票房冠军、马来西亚年度中文电影票房冠军，印尼的华裔观众动容于片中“做人要有情有义”的道理，动容于华人一代代艰辛打拼的记忆。这份共鸣的根，深藏于中国人的传统价值观之中。&lt;/p&gt;&lt;p&gt;　　《八仙！》也是如此。神话出自中国，且是极具中国特色的描述，但“凡人做不凡事”“仙从来不是身份，而是选择”这层意思，无需太多翻译。只要对中国改革开放以来的发展有所了解，便能懂得中国人是怎样一步步走向世界的。&lt;/p&gt;&lt;p&gt;　　从这几部影片的全球放映经历中，还可以看到一条暗线。受全球地缘政治的影响，也伴随着全球南方国家影响力的上升，中国电影所面对的市场出现了分化。过去好莱坞电影全球通吃，如今全球文化市场走向多样化，观众分出了各自的场域，叙事也分出了各自的体系。&lt;/p&gt;&lt;p&gt;　　非西方观众看《欢迎来龙餐馆》，看的是战火之中普通人如何守住一口饭、一个家。徐福不拿枪，拿的是炒勺。这样的活法，他们再熟悉不过。&lt;/p&gt;&lt;p&gt;　　西方主流院线则不然。他们习惯了超级英雄与奇观，习惯以异域的眼光去凝视他者。若给他们看一个中国厨师在中东的战火硝烟中与当地人相互扶持的故事，他们的第一反应或许是警惕。同一句“好好吃饭”，在非西方世界读作生存的尊严，在西方却可能被解读为回避政治。况且，电影产业中有影响力的发行公司、影评体系与社交媒体生态，仍掌握在西方手中。一部影片在全球南方引起共鸣，未必就能在西方赢得更多赞誉。这很正常。&lt;/p&gt;&lt;p&gt;　　世界电影市场在变，中国电影也在变。但变中有不变，那就是做好自己的事情，拍好自己的片子。这个“好”，不仅是更充分地展现中国的人文景色和发展成就，更要以中国故事来体现中国人的价值观、中国人的初心与追求。走出去是结果，而不是前提。先要想清楚：中国人如何看这个世界，如何理解战争与和平，如何面对苦难与日子，个人、家庭与国家又是怎样的关系。把这些问题拍成有血有肉的人物，根便扎住了。根深了，叶自然会茂。&lt;/p&gt;&lt;p&gt;　　通过电影，把中国人的所思所想、对未来的期许讲给世界，让世界能够理解、听得懂，既是对世界和平发展的贡献，更是中国电影工作者肩负的责任。&lt;/p&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;p style="margin-top: 15px; white-space: normal;"&gt;　　AI超创，分水岭在“第四天”&lt;/p&gt;&lt;p style="white-space: normal;"&gt;　　王琨喆&lt;/p&gt;&lt;p style="white-space: normal;"&gt;　　在发布音乐短片《过来人》前，我按照惯例让AI（人工智能）工具评估一下，它劝我不要发，因为我以往的抒情性作品大多没流量。&lt;/p&gt;&lt;p style="white-space: normal;"&gt;　　那时，我的“古人开麦”系列AI音乐短片已经做了7期。李白和杜甫、项羽和刘邦……每期两个人上台，用说唱的形式表达观点，数据都不错。这回，我想变一变，让古人们坐到一起，用抒情的旋律同今人聊聊自己当年怎么渡过难关。&lt;/p&gt;&lt;p style="white-space: normal;"&gt;　　虽然有AI的“警告”，但内心的直觉和“不想再等”的冲动，还是促使我将《过来人》发布了。没想到，数据一下子爆了。不仅账号本身的订阅用户喜欢，还破圈触达了更大范围的受众，反响之热烈，击破了AI之前的分析。&lt;/p&gt;&lt;p style="white-space: normal;"&gt;　　一部片子有多少人看，后台记得一清二楚；可一部片子给下一部留下了什么，后台数据却没有这一栏。我自己清楚，要是没有过去十几年拍片子的经验，要是没尝试那些没多少人看的抒情作品，我可能也写不出《过来人》。“厚积薄发”，在AI浪潮下依然管用。&lt;/p&gt;&lt;p style="white-space: normal;"&gt;　　AI工具更新迭代越来越快，今天很麻烦的一道工序，下个月可能鼠标一点就能完成，但10个不同版本的镜头，用哪一版，怎么剪辑，判断仍然起到决定性作用——试验和研发的单次成本会越来越便宜，创作者的审美和判断力会越来越金贵，而审美和判断力正是在不断的尝试中积累而来。&lt;/p&gt;&lt;p style="white-space: normal;"&gt;　　技术的进步，让创作难度指数级降低，也导致产量泛滥。一部短片原本10天出片，在AI协助下，3天就可以做好。工期和成本节省了，一些创作者就马不停蹄地奔赴下一个“行活”，或者在流量焦虑下维持高频产出，AI技术为创作“省下”的资源，并没有真正反哺到创作中。&lt;/p&gt;&lt;p style="white-space: normal;"&gt;　　有一阵子，我发现AI生成的画面越来越稳，镜头像是架在滑轨上一样，以至于我不得不一遍遍提醒它，加一点手持摄影的晃动感。这种分寸，AI还拿捏不到。&lt;/p&gt;&lt;p style="white-space: normal;"&gt;　　新工具在手，人人都在摸索。在时代潮头把握新技术，研究新能力，获得新思维，才有机会做出超越以往行业水平的新内容。回到前面所说，10天的工作量，3天干完，值得高兴，但分水岭取决于第四天，是选择继续高产，还是修炼内功，是跟随浪潮，还是投入新的研发新的赛道，不同的决定，带来不同的创作底色。舍得花时间花精力在精品打磨上，AI超创才能走得更远更稳。&lt;/p&gt;&lt;p style="white-space: normal;"&gt;　　（作者为AI影像创作者）&lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201505&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201505.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201505.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 文艺气象·足迹 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201505.html#[08版：副刊] 文艺气象·足迹</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+    <item>
+      <title>[08版：副刊] 本版责编：董  阳  胡妍妍  任飞帆  张明瑟</title>
+      <link>https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201506.html</link>
+      <description>&lt;div class="article"&gt;
+&lt;h3&gt;&lt;/h3&gt;
+&lt;h1&gt;&lt;p&gt; 本版责编：董  阳  胡妍妍  任飞帆  张明瑟 &lt;/p&gt;&lt;/h1&gt;
+&lt;h2&gt;&lt;/h2&gt;
+&lt;p class="sec"&gt;
+&lt;!-- &lt;span class="origin"&gt;人民日报&lt;/span&gt;&#13;
+							&lt;span class="date"&gt;(2020年02月06日 01版)&lt;/span&gt; --&gt;
+&lt;span class="date"&gt;&#13;
+								《人民日报》（&lt;span class="newstime"&gt;2027年01月01日&lt;/span&gt; 第 08 版）&#13;
+							&lt;/span&gt;
+&lt;/p&gt;
+
+&lt;div id="ozoom"&gt;
+&lt;!--enpcontent--&gt;&lt;p&gt; 　　版式设计：张芳曼 &lt;/p&gt;&lt;!--/enpcontent--&gt;&lt;!--enpproperty &lt;date&gt;2027-01-01 00:00:00:0&lt;/date&gt;&lt;author&gt;&lt;/author&gt;&lt;subtitle&gt;&lt;/subtitle&gt;&lt;introtitle&gt;&lt;/introtitle&gt;&lt;keyword&gt;&lt;/keyword&gt;&lt;paperarticleid&gt;30201506&lt;/paperarticleid&gt;&lt;channel&gt;1&lt;/channel&gt;&lt;nodeid&gt;0&lt;/nodeid&gt;&lt;nodename&gt;&lt;/nodename&gt;&lt;url&gt;http://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201506.html&lt;/url&gt;&lt;urlpad&gt;http://paper.people.com.cn/rmrb/pad/content/202701/01/content_30201506.html&lt;/urlpad&gt;&lt;siteid&gt;1&lt;/siteid&gt;&lt;paperid&gt;1921&lt;/paperid&gt;&lt;title&gt;&lt;p&gt; 本版责编：董  阳  胡妍妍  任飞帆  张明瑟 &lt;/p&gt;&lt;/title&gt;&lt;liability&gt;&lt;/liability&gt;/enpproperty--&gt;
+&lt;/div&gt;
+&lt;/div&gt;</description>
+      <guid isPermaLink="false">https://paper.people.com.cn/rmrb/pc/content/202701/01/content_30201506.html#[08版：副刊] 本版责编：董  阳  胡妍妍  任飞帆  张明瑟</guid>
+      <pubDate>Fri, 01 Jan 2027 10:55:52 +0800</pubDate>
+    </item>
+  </channel>
+</rss>
